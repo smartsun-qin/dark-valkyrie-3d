@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>How combat works · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="How combat works in The Lost Storm: damage, critical strikes, armour, resistances, mana, stagger, experience, magic and rare packs, and the first boss." />
+    <link rel="canonical" href="https://theloststorm.com/guide/combat/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/combat/" />
+    <meta property="og:title" content="How combat works · The Lost Storm guide" />
+    <meta property="og:description" content="How combat works in The Lost Storm: damage, critical strikes, armour, resistances, mana, stagger, experience, magic and rare packs, and the first boss." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How combat works · The Lost Storm guide" />
+    <meta name="twitter:description" content="How combat works in The Lost Storm: damage, critical strikes, armour, resistances, mana, stagger, experience, magic and rare packs, and the first boss." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Combat","item":"https://theloststorm.com/guide/combat/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/combat/#article","headline":"How combat works · The Lost Storm guide","description":"How combat works in The Lost Storm: damage, critical strikes, armour, resistances, mana, stagger, experience, magic and rare packs, and the first boss.","url":"https://theloststorm.com/guide/combat/","mainEntityOfPage":"https://theloststorm.com/guide/combat/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/" aria-current="page">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Guide</p>
+<h1>How combat works</h1>
+<p class="lede">What decides how hard you hit, how much of it you take, and why some fights go badly.</p>
+</header>
+<section id="damage" aria-labelledby="damage-title">
+<h2 id="damage-title">Damage</h2>
+<p>Every skill you use starts from your weapon. A hit rolls a number in your weapon's damage range, adds your Damage bonus, and takes the share of that the skill uses. Some skills add a little damage of their own on top. Then the hit may be a critical strike.</p>
+<p>So a better weapon makes every skill stronger, spells included. "Damage" on the tree and on gear is a bonus to all of it; "damage for weapon skills" or "damage for lightning skills" counts only for that kind of skill.</p>
+<p>You start with a 2 to 4 damage range of your own, and every level adds a little to it. Your weapon adds far more.</p>
+<h3>Critical strikes</h3>
+<p>A critical strike multiplies the hit. You start with a 6% chance and a ×1.6 multiplier. Chance stops counting at 50%; the multiplier has no cap.</p>
+</section>
+<section id="defence" aria-labelledby="defence-title">
+<h2 id="defence-title">Armour and resistances</h2>
+<p>Armour takes a share off every hit you take: armour ÷ (armour + S). Against a foe of level 15 or lower S is 100, so 100 armour takes off 50%; every level the foe has past that adds 9 to S. Past 75% each point counts for less, and no amount takes off 85%.</p>
+<div class="table"><table><thead><tr><th scope="col">Armour</th><th scope="col" class="num">Against level 10</th><th scope="col" class="num">Against level 30</th><th scope="col" class="num">Against level 50</th></tr></thead>
+<tbody>
+<tr><th scope="row">50</th><td class="num">33%</td><td class="num">18%</td><td class="num">11%</td></tr>
+<tr><th scope="row">100</th><td class="num">50%</td><td class="num">30%</td><td class="num">19%</td></tr>
+<tr><th scope="row">250</th><td class="num">71%</td><td class="num">52%</td><td class="num">38%</td></tr>
+<tr><th scope="row">500</th><td class="num">81%</td><td class="num">68%</td><td class="num">55%</td></tr>
+<tr><th scope="row">1000</th><td class="num">83%</td><td class="num">79%</td><td class="num">71%</td></tr>
+<tr><th scope="row">2000</th><td class="num">84%</td><td class="num">83%</td><td class="num">80%</td></tr>
+</tbody></table></div>
+<p>Storm, frost, fire and shadow resistance take a further share off hits of that kind, after armour. They stop at 75%. The storm hits you will meet are Collected, Struck Hour and Death Burst; the frost ones are Held Moment, Slowed Hour and Held Hours. Ember Spitters deal fire with Ember Spit. Cave Shades deal shadow with Dive. Physical hits only check armour. Each storm tier subtracts 20% from each resistance before the cap.</p>
+<p>Life is the other half of staying alive. You start with 100 and gain 12 with every level.</p>
+<h3>Life leech</h3>
+<p>Leech heals you for a share of the damage you actually deal. Ordinary enemies give the full amount. Magic and rare enemies give 50% of that healing. Bosses and Descent Wardens give 25%.</p>
+<p>Leech and life on hit share a pool of up to 5% of your maximum life. It refills in one second. At 3,000 life, that is 150 life per second. Excess healing is lost. Regeneration and flasks work separately.</p>
+</section>
+<section id="mana" aria-labelledby="mana-title">
+<h2 id="mana-title">Mana</h2>
+<p>Skills cost mana; Cleave and Dodge Roll cost none. You start with 50, gain 4 with every level, and regain 3 a second. The mana flask on 2 refills it faster. A spell build runs out of mana long before it runs out of cooldowns, so mana on gear and on the tree matters to it.</p>
+</section>
+<section id="stagger" aria-labelledby="stagger-title">
+<h2 id="stagger-title">Stagger and knockback</h2>
+<p>Every hit pushes the enemy back a little and staggers it for a moment. A staggered enemy that was winding up an attack loses that attack. Heavier skills push further and stagger longer: a charged blow or a slam can stop a big swing that a quick cut would not.</p>
+<p>Some big attacks pass a point where they can no longer be stopped by a light hit. Only a heavy one breaks them then. Unyielding enemies are staggered less, and the boss is never staggered and barely moves when struck.</p>
+<aside class="note">Watch for the wind-up. The bigger the attack, the longer the wind-up, and the more it pays to roll away or hit it with something heavy before it lands.</aside>
+</section>
+<section id="xp" aria-labelledby="xp-title">
+<h2 id="xp-title">Experience and the level gap</h2>
+<p>In The Hall of Time and The Last Gate the enemies are your level, so there is always a fair fight in front of you. Enemies far from your level, above or below, give less experience. Up to 6 levels apart (a little more as you grow) there is no loss; past that it falls off quickly.</p>
+<div class="table"><table><caption>For a level 10 character</caption><thead><tr><th scope="col">Enemy level</th><th scope="col" class="num">Experience you get</th></tr></thead>
+<tbody>
+<tr><th scope="row">Your level</th><td class="num">100%</td></tr>
+<tr><th scope="row">4 levels apart</th><td class="num">100%</td></tr>
+<tr><th scope="row">5 levels apart</th><td class="num">100%</td></tr>
+<tr><th scope="row">6 levels apart</th><td class="num">100%</td></tr>
+<tr><th scope="row">7 levels apart</th><td class="num">89%</td></tr>
+<tr><th scope="row">8 levels apart</th><td class="num">50%</td></tr>
+<tr><th scope="row">10 levels apart</th><td class="num">11%</td></tr>
+</tbody></table></div>
+<p>Dying costs 10% of the experience you need for your next level. It never takes a level away.</p>
+</section>
+<section id="packs" aria-labelledby="packs-title">
+<h2 id="packs-title">Magic and rare packs</h2>
+<p>Most packs are plain. Some glow: blue for magic, gold for rare. The deeper you are in levels, the more of them there are, and the more kinds of trait they can carry.</p>
+<dl class="terms">
+<dt><span style="color: #7fb0ff">Magic</span></dt><dd>About 2% of packs at first, up to 38%. Every member has 60% more life, 15% more damage, ×1.8 experience, and 2 traits from the list below. They drop more items.</dd>
+<dt><span style="color: #f1d06b">Rare</span></dt><dd>About 6% of packs at first, up to 16%. The members have 30% more life, 10% more damage, ×1.4 experience. The leader has a two-word name, 220% more life, 30% more damage, ×5 experience, 4 traits, and always drops 2 extra items that are at least magic.</dd>
+</dl>
+<h3>Traits</h3>
+<ul>
+<li><b>Swift</b>: moves 70% faster.</li>
+<li><b>Hulking</b> (on the heaviest monsters from level 18): moves 10% slower, has 70% more life, hits 10% harder, is bigger.</li>
+<li><b>Brutal</b> (from level 18, on the heaviest monsters from level 20): hits 40% harder, is bigger.</li>
+<li><b>Smouldering</b> (from level 14): .</li>
+<li><b>Stormlit</b> (from level 15): .</li>
+<li><b>Rimebound</b> (from level 16): .</li>
+<li><b>Warded</b> (from level 17): has 10% more life.</li>
+<li><b>Volatile</b>: bursts a moment after it dies, where it fell (Death Burst), so step away from it.</li>
+<li><b>Unyielding</b>: is bigger, is staggered 70% less.</li>
+<li><b>Mending</b>: heals 3% of its life a second once it has gone a while without being hit.</li>
+<li><b>Kincalling</b> (from level 17): has 20% more life.</li>
+</ul>
+</section>
+<section id="boss" aria-labelledby="boss-title">
+<h2 id="boss-title">The boss: The Reckoner</h2>
+<p>The Reckoner waits at The Last Gate, behind the gate that opens at level 8. It is slow, it follows you, and it changes how it fights twice as it loses life. If you would rather meet it fresh, stop reading here.</p>
+<ul>
+<li>From the start. It uses <b>Collected</b>: It comes to collect, all the way to you. <b>Replayed Sweep</b>: A wide sweep that happens twice. <b>Held Moment</b>: A brass-bright line that stops its target for a heartbeat.</li>
+<li>Below 66% of its life. It adds <b>Slowed Hour</b>: Time thickens over a patch of ground. Anything inside moves at half its pace. <b>Struck Hour</b>: A ring of force bursts out, then bursts again.</li>
+<li>Below 33% of its life. It adds <b>Held Hours</b>: Three brass lines at once, fanned wide. Each one stops what it touches. It stops using Held Moment.</li>
+</ul>
+<p>Every time it falls it drops 2 items, each rare or better, and some gold. The first time, it also gives you 50% of a level.</p>
+<p>What helps: keep moving out of the sweep, never stand still inside the slowed ground, and roll through the lines that hold you. Each <a href="/guide/builds/">build page</a> shows how often that build won against it.</p>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/skills/"><span>Next</span>Skills</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

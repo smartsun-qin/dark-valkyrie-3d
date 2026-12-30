@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Items · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="Items in The Lost Storm: slots, rarities and drop odds, every affix and weapon, the legendaries by family, where each kind drops most, and what each stat does." />
+    <link rel="canonical" href="https://theloststorm.com/guide/items/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/items/" />
+    <meta property="og:title" content="Items · The Lost Storm guide" />
+    <meta property="og:description" content="Items in The Lost Storm: slots, rarities and drop odds, every affix and weapon, the legendaries by family, where each kind drops most, and what each stat does." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Items · The Lost Storm guide" />
+    <meta name="twitter:description" content="Items in The Lost Storm: slots, rarities and drop odds, every affix and weapon, the legendaries by family, where each kind drops most, and what each stat does." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Items","item":"https://theloststorm.com/guide/items/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/items/#article","headline":"Items · The Lost Storm guide","description":"Items in The Lost Storm: slots, rarities and drop odds, every affix and weapon, the legendaries by family, where each kind drops most, and what each stat does.","url":"https://theloststorm.com/guide/items/","mainEntityOfPage":"https://theloststorm.com/guide/items/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/" aria-current="page">Items</a><a href="/guide/builds/">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Guide</p>
+<h1>Items</h1>
+<p class="lede">What you can wear, how rare things are, and what every line on an item does for you.</p>
+</header>
+<p><a href="#rare-gear">Endgame rare gear and roll ranges by slot</a></p>
+<section id="slots" aria-labelledby="slots-title">
+<h2 id="slots-title">What you wear</h2>
+<p>You have 7 slots: weapon, head, chest, hands, legs, feet and charm. Your weapon sets your damage range, and every skill you use starts from it, so it is the slot that matters most. Everything else adds life, armour, speed and the rest.</p>
+<p>Item level sets the strength of a drop. Non-legendary armour and new rare weapons and charms use a shared curve for each slot, unless a weapon's own base hits harder at that level: then the new rare keeps its base stats. Common, magic and older rare weapons and charms keep their original base stats. Their flat bonuses gain 14% of the level 1 value per extra level. Their percentage bonuses scale up to 3.2 times the level 1 value. Legendary items keep their own bonuses and powers. Random rolls have separate ranges by level.</p>
+</section>
+<section id="compare" aria-labelledby="compare-title">
+<h2 id="compare-title">Should you swap?</h2>
+<p>In your pack, tap Balanced to switch to Damage or Survival. Tap Best skill to cycle through the attacks on your bar. Keep Balanced to spot trade-offs. On the skill tree, tap Suggestions to cycle through up to three reachable upgrades for your priority. Check the changes on each card before you spend a point.</p>
+<p>New magic items have smaller rolls. Existing rolled lines keep their values. All non-legendary armour, including pieces you already own, now shares built-in stats by slot and level. Rares can roll full strength and legendary powers can change how a skill works.</p>
+<p>Start with the skill you use most. The comparison estimates your strongest sustained attack and how long you can stand up to nearby threats. A piece marked Worse can still make you hit harder. Read the damage and toughness changes separately, then check any family power you would lose.</p>
+<p>Critical chance decides how often you crit. Critical damage decides how hard those hits land. At 20% chance, raising a critical hit from 150% to 200% raises the average damage of a 100-point attack from 110 to 120. That is about 9% more damage overall.</p>
+<p>On new rares, look for Quick or Swift on gloves or a charm and Fleet on boots. The item line shows the bonus you gain or lose. The verdict shows how much your total attack speed changes after the cap. Damage estimates include attack timing, critical hits and mana over ten seconds. If a single hit kills you, check life and the resistance for that hit before trading them for speed. Keep a good rare when its rolls suit your build.</p>
+</section>
+<section id="rare-gear" aria-labelledby="rare-gear-title">
+<h2 id="rare-gear-title">Endgame rare gear</h2>
+<p><a href="#rare-weapon">Weapon</a> · <a href="#rare-head">Headgear</a> · <a href="#rare-chest">Body Armour</a> · <a href="#rare-hands">Gloves</a> · <a href="#rare-legs">Leggings</a> · <a href="#rare-feet">Boots</a> · <a href="#rare-charm">Charm</a></p>
+<p>Equipment stops at level 80. Yellow items share built-in stats by slot and item level, except a weapon whose plain version hits harder: it keeps the plain version's own stats. Weapon families still change skills. Legendary powers have their own rules. Older rare weapons and charms keep their original base bonuses. Older rolled lines stay on your gear.</p>
+<p>Each new rare rolls 3 to 4 different stats. Flat and percentage rolls for the same stat are alternatives. Higher levels raise the range, but a great lower-level roll can beat a low roll at the cap.</p>
+<p>Attack speed starts at 100% and stops at 200%. Only gloves and charms can roll it on new rares. Only boots can roll movement speed. Compare your effective speed in Character. Extra speed above the cap gives no benefit. Critical chance stops at 50%.</p>
+<p>From item level 60, helmets, body armour and leggings can roll damage, critical strike damage and maximum damage. The tables below show the ranges for new drops. Each resistance roll stops at 35%. Older items keep their original rolls, even above the new limits.</p>
+<p>Storm, frost, fire and shadow resistance each cap at 75% after a 20% penalty per storm tier. Aim for 95% before the tier 1 penalty and 115% before tier 2. Check each separately. Character shows your total after the zone penalty alongside the cap. Hover for the breakdown.</p>
+</section><section id="rare-weapon" aria-labelledby="rare-weapon-title">
+<h2 id="rare-weapon-title">Weapon</h2>
+<p>Choose the skill and weapon family first. For weapon hits, look for maximum damage, damage and critical damage.</p>
+<p><b>Shared built-in stats at 60</b> · +420 Minimum Damage · +660 Maximum Damage</p>
+<p><b>Shared built-in stats at 80</b> · +540 Minimum Damage · +840 Maximum Damage</p>
+<div class="table"><table><thead><tr><th scope="col">Random roll</th><th scope="col" class="num">Level 60</th><th scope="col" class="num">Level 80</th></tr></thead>
+<tbody>
+<tr><th scope="row">Damage</th><td class="num">22%–39%</td><td class="num">27%–47%</td></tr>
+<tr><th scope="row">Critical Strike Chance</th><td class="num">4%–9%</td><td class="num">5%–10%</td></tr>
+<tr><th scope="row">Maximum Mana</th><td class="num">41–97</td><td class="num">53–125</td></tr>
+<tr><th scope="row">Mana Regenerated per Second</th><td class="num">2.3–5.7</td><td class="num">2.9–7.3</td></tr>
+<tr><th scope="row">Critical Strike Damage</th><td class="num">47%–81%</td><td class="num">58%–100%</td></tr>
+<tr><th scope="row">Maximum Damage</th><td class="num">32–65</td><td class="num">42–84</td></tr>
+</tbody></table></div>
+<p>Keep their own, stronger built-in stats at 80 · <a href="/armory/?base=fordbreaker&amp;level=80&amp;rarity=rare">Fordbreaker</a> · <a href="/armory/?base=cairn_maul&amp;level=80&amp;rarity=rare">Cairn Maul</a> · <a href="/armory/?base=hollowpeak_greatsword&amp;level=80&amp;rarity=rare">Hollowpeak Greatsword</a> · <a href="/armory/?base=tidewall_maul&amp;level=80&amp;rarity=rare">Tidewall Maul</a> · <a href="/armory/?base=thunderhead_stave&amp;level=80&amp;rarity=rare">Thunderhead Stave</a> · <a href="/armory/?base=summit_maul&amp;level=80&amp;rarity=rare">Summit Maul</a> · <a href="/armory/?base=last_light_greatsword&amp;level=80&amp;rarity=rare">Last-Light Greatsword</a></p>
+<p>Find these drops in the Armory · <a href="/armory/?base=stormsteel_sword&amp;level=80&amp;rarity=rare">Stormsteel Sword</a> · <a href="/armory/?base=hexwood_staff&amp;level=80&amp;rarity=rare">Hexwood Staff</a> · <a href="/armory/?base=hand_crossbow&amp;level=80&amp;rarity=rare">Hand Crossbow</a> · <a href="/armory/?base=tempest_greatsword&amp;level=80&amp;rarity=rare">Tempest Greatsword</a> · <a href="/armory/?base=warden_shortsword&amp;level=80&amp;rarity=rare">Warden&#39;s Shortsword</a> · <a href="/armory/?base=driftwood_staff&amp;level=80&amp;rarity=rare">Driftwood Staff</a> · <a href="/armory/?base=woodsman_hatchet&amp;level=80&amp;rarity=rare">Woodsman&#39;s Hatchet</a> · <a href="/armory/?base=reed_crossbow&amp;level=80&amp;rarity=rare">Reed Crossbow</a> · <a href="/armory/?base=tidecut_sabre&amp;level=80&amp;rarity=rare">Tidecut Sabre</a> · <a href="/armory/?base=flanged_mace&amp;level=80&amp;rarity=rare">Flanged Mace</a> · <a href="/armory/?base=keepers_rod&amp;level=80&amp;rarity=rare">Keeper&#39;s Rod</a> · <a href="/armory/?base=iron_maul&amp;level=80&amp;rarity=rare">Iron Maul</a> · <a href="/armory/?base=bearded_axe&amp;level=80&amp;rarity=rare">Bearded Axe</a> · <a href="/armory/?base=riverbreaker&amp;level=80&amp;rarity=rare">Riverbreaker</a> · <a href="/armory/?base=warden_broadsword&amp;level=80&amp;rarity=rare">Warden&#39;s Broadsword</a> · <a href="/armory/?base=warden_arbalest&amp;level=80&amp;rarity=rare">Warden&#39;s Arbalest</a> · <a href="/armory/?base=stormcaller_stave&amp;level=80&amp;rarity=rare">Stormcaller&#39;s Stave</a> · <a href="/armory/?base=gale_repeater&amp;level=80&amp;rarity=rare">Gale Repeater</a> · <a href="/armory/?base=stormglass_longsword&amp;level=80&amp;rarity=rare">Stormglass Longsword</a> · <a href="/armory/?base=skinning_knife&amp;level=80&amp;rarity=rare">Skinning Knife</a> · <a href="/armory/?base=quarry_maul&amp;level=80&amp;rarity=rare">Quarry Maul</a> · <a href="/armory/?base=couriers_dirk&amp;level=80&amp;rarity=rare">Courier&#39;s Dirk</a> · <a href="/armory/?base=ashwood_stave&amp;level=80&amp;rarity=rare">Ashwood Stave</a> · <a href="/armory/?base=fordbreaker&amp;level=80&amp;rarity=rare">Fordbreaker</a> · <a href="/armory/?base=longwatch_arbalest&amp;level=80&amp;rarity=rare">Longwatch Arbalest</a> · <a href="/armory/?base=windcutter&amp;level=80&amp;rarity=rare">Windcutter</a> · <a href="/armory/?base=thunderwood_staff&amp;level=80&amp;rarity=rare">Thunderwood Staff</a> · <a href="/armory/?base=cairn_maul&amp;level=80&amp;rarity=rare">Cairn Maul</a> · <a href="/armory/?base=stormlatch_repeater&amp;level=80&amp;rarity=rare">Stormlatch Repeater</a> · <a href="/armory/?base=deepwater_staff&amp;level=80&amp;rarity=rare">Deepwater Staff</a> · <a href="/armory/?base=gullwing_blade&amp;level=80&amp;rarity=rare">Gullwing Blade</a> · <a href="/armory/?base=deepcut_sabre&amp;level=80&amp;rarity=rare">Deepcut Sabre</a> · <a href="/armory/?base=hollowpeak_greatsword&amp;level=80&amp;rarity=rare">Hollowpeak Greatsword</a> · <a href="/armory/?base=brineheart_staff&amp;level=80&amp;rarity=rare">Brineheart Staff</a> · <a href="/armory/?base=longreach_arbalest&amp;level=80&amp;rarity=rare">Longreach Arbalest</a> · <a href="/armory/?base=tidewall_maul&amp;level=80&amp;rarity=rare">Tidewall Maul</a> · <a href="/armory/?base=ridgecleaver&amp;level=80&amp;rarity=rare">Ridgecleaver</a> · <a href="/armory/?base=squallglass_longsword&amp;level=80&amp;rarity=rare">Squallglass Longsword</a> · <a href="/armory/?base=thunderhead_stave&amp;level=80&amp;rarity=rare">Thunderhead Stave</a> · <a href="/armory/?base=galeburst_repeater&amp;level=80&amp;rarity=rare">Galeburst Repeater</a> · <a href="/armory/?base=summit_maul&amp;level=80&amp;rarity=rare">Summit Maul</a> · <a href="/armory/?base=last_light_greatsword&amp;level=80&amp;rarity=rare">Last-Light Greatsword</a></p>
+</section>
+<section id="rare-head" aria-labelledby="rare-head-title">
+<h2 id="rare-head-title">Headgear</h2>
+<p>Headgear and gloves already give critical chance. Check Character before adding a critical chance roll. Try critical damage once your critical chance is capped.</p>
+<p><b>Built in at 60</b> · +376 Armour · +268 Maximum Life · +9% Storm Resistance · +11% Critical Strike Chance</p>
+<p><b>Built in at 80</b> · +520 Armour · +380 Maximum Life · +12% Storm Resistance · +11% Critical Strike Chance</p>
+<div class="table"><table><thead><tr><th scope="col">Random roll</th><th scope="col" class="num">Level 60</th><th scope="col" class="num">Level 80</th></tr></thead>
+<tbody>
+<tr><th scope="row">Critical Strike Chance</th><td class="num">4%–9%</td><td class="num">5%–10%</td></tr>
+<tr><th scope="row">Maximum Life</th><td class="num">113–194</td><td class="num">147–252</td></tr>
+<tr><th scope="row">Armour</th><td class="num">113–210</td><td class="num">147–272</td></tr>
+<tr><th scope="row">Storm Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Frost Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Fire Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Shadow Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Maximum Mana</th><td class="num">41–97</td><td class="num">53–125</td></tr>
+<tr><th scope="row">Life Regenerated per Second</th><td class="num">3.5–8.3</td><td class="num">4.5–10.7</td></tr>
+<tr><th scope="row">Mana Regenerated per Second</th><td class="num">2.3–5.7</td><td class="num">2.9–7.3</td></tr>
+<tr><th scope="row">Damage</th><td class="num">6%–10%</td><td class="num">7%–12%</td></tr>
+<tr><th scope="row">Critical Strike Damage</th><td class="num">13%–20%</td><td class="num">17%–25%</td></tr>
+<tr><th scope="row">Maximum Damage</th><td class="num">14–27</td><td class="num">18–35</td></tr>
+</tbody></table></div>
+<p>Find these drops in the Armory · <a href="/armory/?base=circlet&amp;level=80&amp;rarity=rare">Circlet</a> · <a href="/armory/?base=lens_mask&amp;level=80&amp;rarity=rare">Lens Mask</a> · <a href="/armory/?base=keeper_loupe&amp;level=80&amp;rarity=rare">Keeper&#39;s Loupe</a> · <a href="/armory/?base=slit_mask&amp;level=80&amp;rarity=rare">Slit Mask</a> · <a href="/armory/?base=iron_helm&amp;level=80&amp;rarity=rare">Iron Helm</a> · <a href="/armory/?base=spangenhelm&amp;level=80&amp;rarity=rare">Spangenhelm</a> · <a href="/armory/?base=norman_helm&amp;level=80&amp;rarity=rare">Norman Helm</a> · <a href="/armory/?base=sallet&amp;level=80&amp;rarity=rare">Sallet</a> · <a href="/armory/?base=barbute&amp;level=80&amp;rarity=rare">Barbute</a> · <a href="/armory/?base=visored_barbute&amp;level=80&amp;rarity=rare">Visored Barbute</a> · <a href="/armory/?base=great_helm&amp;level=80&amp;rarity=rare">Great Helm</a> · <a href="/armory/?base=visored_bascinet&amp;level=80&amp;rarity=rare">Visored Bascinet</a> · <a href="/armory/?base=hundsgugel&amp;level=80&amp;rarity=rare">Hundsgugel</a> · <a href="/armory/?base=gothic_bascinet&amp;level=80&amp;rarity=rare">Gothic Bascinet</a> · <a href="/armory/?base=horned_helm&amp;level=80&amp;rarity=rare">Horned Helm</a> · <a href="/armory/?base=spiked_war_helm&amp;level=80&amp;rarity=rare">Spiked War-Helm</a> · <a href="/armory/?base=stormcrest_helm&amp;level=80&amp;rarity=rare">Stormcrest Helm</a> · <a href="/armory/?base=seer_circlet&amp;level=80&amp;rarity=rare">Seer&#39;s Circlet</a></p>
+</section>
+<section id="rare-chest" aria-labelledby="rare-chest-title">
+<h2 id="rare-chest-title">Body Armour</h2>
+<p>Look for percentage life and armour if you already have strong flat bonuses. Damage rolls compete with life and resistances.</p>
+<p><b>Built in at 60</b> · +714 Armour · +532 Maximum Life · +13% Storm Resistance · +13% Frost Resistance · +13 Maximum Mana</p>
+<p><b>Built in at 80</b> · +970 Armour · +750 Maximum Life · +18% Storm Resistance · +18% Frost Resistance · +16 Maximum Mana</p>
+<div class="table"><table><thead><tr><th scope="col">Random roll</th><th scope="col" class="num">Level 60</th><th scope="col" class="num">Level 80</th></tr></thead>
+<tbody>
+<tr><th scope="row">Maximum Life</th><td class="num">113–194</td><td class="num">147–252</td></tr>
+<tr><th scope="row">Armour</th><td class="num">113–210</td><td class="num">147–272</td></tr>
+<tr><th scope="row">Storm Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Frost Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Fire Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Shadow Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Maximum Mana</th><td class="num">41–97</td><td class="num">53–125</td></tr>
+<tr><th scope="row">Life Regenerated per Second</th><td class="num">3.5–8.3</td><td class="num">4.5–10.7</td></tr>
+<tr><th scope="row">Mana Regenerated per Second</th><td class="num">2.3–5.7</td><td class="num">2.9–7.3</td></tr>
+<tr><th scope="row">% Armour</th><td class="num">13%–31%</td><td class="num">15%–36%</td></tr>
+<tr><th scope="row">% Maximum Life</th><td class="num">13%–22%</td><td class="num">15%–26%</td></tr>
+<tr><th scope="row">Damage</th><td class="num">6%–10%</td><td class="num">7%–12%</td></tr>
+<tr><th scope="row">Critical Strike Damage</th><td class="num">13%–20%</td><td class="num">17%–25%</td></tr>
+<tr><th scope="row">Maximum Damage</th><td class="num">14–27</td><td class="num">18–35</td></tr>
+</tbody></table></div>
+<p>Find these drops in the Armory · <a href="/armory/?base=saltworn_shirt&amp;level=80&amp;rarity=rare">Saltworn Shirt</a> · <a href="/armory/?base=penitent_robe&amp;level=80&amp;rarity=rare">Penitent&#39;s Robe</a> · <a href="/armory/?base=drowned_leathers&amp;level=80&amp;rarity=rare">Drowned Leathers</a> · <a href="/armory/?base=ringmail_hauberk&amp;level=80&amp;rarity=rare">Ringmail Hauberk</a> · <a href="/armory/?base=squall_plate&amp;level=80&amp;rarity=rare">Squall Plate</a> · <a href="/armory/?base=stitched_tunic&amp;level=80&amp;rarity=rare">Stitched Tunic</a> · <a href="/armory/?base=warden_jerkin&amp;level=80&amp;rarity=rare">Warden&#39;s Jerkin</a> · <a href="/armory/?base=salvaged_hauberk&amp;level=80&amp;rarity=rare">Salvaged Hauberk</a> · <a href="/armory/?base=stormwarden_plate&amp;level=80&amp;rarity=rare">Stormwarden Plate</a> · <a href="/armory/?base=drover_smock&amp;level=80&amp;rarity=rare">Drover&#39;s Smock</a> · <a href="/armory/?base=militia_tunic&amp;level=80&amp;rarity=rare">Militia Tunic</a> · <a href="/armory/?base=open_jerkin&amp;level=80&amp;rarity=rare">Open Jerkin</a> · <a href="/armory/?base=blackened_plate&amp;level=80&amp;rarity=rare">Blackened Plate</a> · <a href="/armory/?base=squallweave_robe&amp;level=80&amp;rarity=rare">Squallweave Robe</a> · <a href="/armory/?base=citadel_plate&amp;level=80&amp;rarity=rare">Citadel Plate</a></p>
+</section>
+<section id="rare-hands" aria-labelledby="rare-hands-title">
+<h2 id="rare-hands-title">Gloves</h2>
+<p>For fast attacks, aim for attack speed, damage and critical damage. Swap speed for defence if already capped.</p>
+<p><b>Built in at 60</b> · +222 Armour · +166 Maximum Life · +12% Critical Strike Chance</p>
+<p><b>Built in at 80</b> · +320 Armour · +240 Maximum Life · +12% Critical Strike Chance</p>
+<div class="table"><table><thead><tr><th scope="col">Random roll</th><th scope="col" class="num">Level 60</th><th scope="col" class="num">Level 80</th></tr></thead>
+<tbody>
+<tr><th scope="row">Damage</th><td class="num">22%–39%</td><td class="num">27%–47%</td></tr>
+<tr><th scope="row">Attack Speed</th><td class="num">13%–22%</td><td class="num">15%–26%</td></tr>
+<tr><th scope="row">Maximum Life</th><td class="num">113–194</td><td class="num">147–252</td></tr>
+<tr><th scope="row">Armour</th><td class="num">113–210</td><td class="num">147–272</td></tr>
+<tr><th scope="row">Storm Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Frost Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Fire Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Shadow Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Critical Strike Damage</th><td class="num">47%–81%</td><td class="num">58%–100%</td></tr>
+<tr><th scope="row">% Armour</th><td class="num">13%–31%</td><td class="num">15%–36%</td></tr>
+</tbody></table></div>
+<p>Find these drops in the Armory · <a href="/armory/?base=tanner_gloves&amp;level=80&amp;rarity=rare">Tanner&#39;s Gloves</a> · <a href="/armory/?base=strapped_bracers&amp;level=80&amp;rarity=rare">Strapped Bracers</a> · <a href="/armory/?base=warden_gloves&amp;level=80&amp;rarity=rare">Warden&#39;s Gloves</a> · <a href="/armory/?base=mailed_gauntlets&amp;level=80&amp;rarity=rare">Mailed Gauntlets</a> · <a href="/armory/?base=iron_vambraces&amp;level=80&amp;rarity=rare">Iron Vambraces</a> · <a href="/armory/?base=rampart_vambraces&amp;level=80&amp;rarity=rare">Rampart Vambraces</a></p>
+</section>
+<section id="rare-legs" aria-labelledby="rare-legs-title">
+<h2 id="rare-legs-title">Leggings</h2>
+<p>Try percentage life, armour and the resistance you lack. Maximum damage raises the top of your weapon range.</p>
+<p><b>Built in at 60</b> · +296 Armour · +256 Maximum Life · +9% Frost Resistance · +10 Maximum Mana</p>
+<p><b>Built in at 80</b> · +420 Armour · +360 Maximum Life · +12% Frost Resistance · +12 Maximum Mana</p>
+<div class="table"><table><thead><tr><th scope="col">Random roll</th><th scope="col" class="num">Level 60</th><th scope="col" class="num">Level 80</th></tr></thead>
+<tbody>
+<tr><th scope="row">Maximum Life</th><td class="num">113–194</td><td class="num">147–252</td></tr>
+<tr><th scope="row">Armour</th><td class="num">113–210</td><td class="num">147–272</td></tr>
+<tr><th scope="row">Storm Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Frost Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Fire Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Shadow Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Life Regenerated per Second</th><td class="num">3.5–8.3</td><td class="num">4.5–10.7</td></tr>
+<tr><th scope="row">% Armour</th><td class="num">13%–31%</td><td class="num">15%–36%</td></tr>
+<tr><th scope="row">% Maximum Life</th><td class="num">13%–22%</td><td class="num">15%–26%</td></tr>
+<tr><th scope="row">Damage</th><td class="num">6%–10%</td><td class="num">7%–12%</td></tr>
+<tr><th scope="row">Critical Strike Damage</th><td class="num">13%–20%</td><td class="num">17%–25%</td></tr>
+<tr><th scope="row">Maximum Damage</th><td class="num">14–27</td><td class="num">18–35</td></tr>
+</tbody></table></div>
+<p>Find these drops in the Armory · <a href="/armory/?base=marsh_breeches&amp;level=80&amp;rarity=rare">Marsh Breeches</a> · <a href="/armory/?base=gravedigger_breeches&amp;level=80&amp;rarity=rare">Gravedigger&#39;s Breeches</a> · <a href="/armory/?base=stalker_leggings&amp;level=80&amp;rarity=rare">Stalker&#39;s Leggings</a> · <a href="/armory/?base=stitched_trousers&amp;level=80&amp;rarity=rare">Stitched Trousers</a> · <a href="/armory/?base=warden_breeches&amp;level=80&amp;rarity=rare">Warden&#39;s Breeches</a> · <a href="/armory/?base=mailed_chausses&amp;level=80&amp;rarity=rare">Mailed Chausses</a> · <a href="/armory/?base=iron_greaves&amp;level=80&amp;rarity=rare">Iron Greaves</a> · <a href="/armory/?base=bastion_greaves&amp;level=80&amp;rarity=rare">Bastion Greaves</a></p>
+</section>
+<section id="rare-feet" aria-labelledby="rare-feet-title">
+<h2 id="rare-feet-title">Boots</h2>
+<p>Movement speed is optional. For a sturdier pair, take life, armour and resistances instead.</p>
+<p><b>Built in at 60</b> · +220 Armour · +178 Maximum Life · +6 Maximum Mana</p>
+<p><b>Built in at 80</b> · +310 Armour · +250 Maximum Life · +8 Maximum Mana</p>
+<div class="table"><table><thead><tr><th scope="col">Random roll</th><th scope="col" class="num">Level 60</th><th scope="col" class="num">Level 80</th></tr></thead>
+<tbody>
+<tr><th scope="row">Maximum Life</th><td class="num">113–194</td><td class="num">147–252</td></tr>
+<tr><th scope="row">Armour</th><td class="num">113–210</td><td class="num">147–272</td></tr>
+<tr><th scope="row">Storm Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Frost Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Fire Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Shadow Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">% Movement Speed</th><td class="num">5%–10%</td><td class="num">5%–11%</td></tr>
+<tr><th scope="row">% Armour</th><td class="num">13%–31%</td><td class="num">15%–36%</td></tr>
+</tbody></table></div>
+<p>Find these drops in the Armory · <a href="/armory/?base=mudcaked_boots&amp;level=80&amp;rarity=rare">Mudcaked Boots</a> · <a href="/armory/?base=strider_boots&amp;level=80&amp;rarity=rare">Strider&#39;s Boots</a> · <a href="/armory/?base=warden_boots&amp;level=80&amp;rarity=rare">Warden&#39;s Boots</a> · <a href="/armory/?base=ironshod_boots&amp;level=80&amp;rarity=rare">Iron-shod Boots</a> · <a href="/armory/?base=iron_sabatons&amp;level=80&amp;rarity=rare">Iron Sabatons</a> · <a href="/armory/?base=stormrunner_boots&amp;level=80&amp;rarity=rare">Stormrunner Boots</a> · <a href="/armory/?base=bastion_sabatons&amp;level=80&amp;rarity=rare">Bastion Sabatons</a></p>
+</section>
+<section id="rare-charm" aria-labelledby="rare-charm-title">
+<h2 id="rare-charm-title">Charm</h2>
+<p>For weapon attacks, pair attack speed with damage and critical stats. Mana regeneration helps if you run dry.</p>
+<p><b>Built in at 60</b> · +6% Critical Strike Chance · +146 Maximum Mana</p>
+<p><b>Built in at 80</b> · +8% Critical Strike Chance · +200 Maximum Mana</p>
+<div class="table"><table><thead><tr><th scope="col">Random roll</th><th scope="col" class="num">Level 60</th><th scope="col" class="num">Level 80</th></tr></thead>
+<tbody>
+<tr><th scope="row">Damage</th><td class="num">22%–39%</td><td class="num">27%–47%</td></tr>
+<tr><th scope="row">Attack Speed</th><td class="num">13%–22%</td><td class="num">15%–26%</td></tr>
+<tr><th scope="row">Critical Strike Chance</th><td class="num">4%–9%</td><td class="num">5%–10%</td></tr>
+<tr><th scope="row">Maximum Life</th><td class="num">113–194</td><td class="num">147–252</td></tr>
+<tr><th scope="row">Storm Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Frost Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Fire Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Shadow Resistance</th><td class="num">14%–29%</td><td class="num">18%–35%</td></tr>
+<tr><th scope="row">Maximum Mana</th><td class="num">41–97</td><td class="num">53–125</td></tr>
+<tr><th scope="row">Life Regenerated per Second</th><td class="num">3.5–8.3</td><td class="num">4.5–10.7</td></tr>
+<tr><th scope="row">Mana Regenerated per Second</th><td class="num">2.3–5.7</td><td class="num">2.9–7.3</td></tr>
+<tr><th scope="row">Critical Strike Damage</th><td class="num">47%–81%</td><td class="num">58%–100%</td></tr>
+<tr><th scope="row">% Maximum Life</th><td class="num">13%–22%</td><td class="num">15%–26%</td></tr>
+</tbody></table></div>
+<p>Find these drops in the Armory · <a href="/armory/?base=gale_charm&amp;level=80&amp;rarity=rare">Gale Charm</a> · <a href="/armory/?base=ember_charm&amp;level=80&amp;rarity=rare">Ember Charm</a> · <a href="/armory/?base=thunderstone_charm&amp;level=80&amp;rarity=rare">Thunderstone Charm</a> · <a href="/armory/?base=hearthstone_charm&amp;level=80&amp;rarity=rare">Hearthstone Charm</a> · <a href="/armory/?base=gilded_token&amp;level=80&amp;rarity=rare">Gilded Token</a> · <a href="/armory/?base=tidestone_charm&amp;level=80&amp;rarity=rare">Tidestone Charm</a> · <a href="/armory/?base=storm_idol&amp;level=80&amp;rarity=rare">Storm Idol</a></p>
+</section>
+<section id="descent" aria-labelledby="descent-title">
+<h2 id="descent-title">Your first Descent</h2>
+<p>At level 60, visit the Descent Table in the Hideout. Choose Start Descent for a free generated floor. Walk through blue banners for safety or red for another Warden power. From that banner on you get 2 more items from the Warden and every pack leader for harder hits, 1 more item from the Warden and every pack leader for stagger resistance, 100% more gold from every kill for faster movement, 80% more gold from every kill for fire trail. Each red path also adds 50% to the victory gold. The first crossing locks your choice. Fill the bar by fighting packs, then enter the lamp-lit arena. Beat the Warden and collect your drops, then take the portal home or the Long Stair down. Help replays the walkthrough. Customize offers familiar grounds and optional conditions.</p>
+<p>Beat the Warden in under 2, 4, 6 or 8 minutes to advance up to 5, 3, 2 or 1 depths from the one you entered. Each death costs 15 seconds. Time in town counts. In overtime you can still finish and keep your loot, but you cannot advance.</p>
+<p>If you saved inside a Descent before timers arrived, your first resume starts with a full clock. Your time after resuming decides how far you advance. Later saves keep the time you have used.</p>
+<p>The ladder ends at Depth 100. Beyond Depth 10, monster life and damage compound even once monster level reaches 80. Your character level cap stays at 80.</p>
+<p>Every ten depths from Depth 10 a new law holds for the whole floor. It changes how the monsters fight and pays for it: the Warden and every pack leader drop more items, and every kill pays more. The table names the law before you set out, so pick the depth whose law suits your build.</p>
+<p>Beat the Warden in time and the Long Stair opens at the back of the arena. It leads to another ground you have reached, as many depths down as your pace earned, free and with full life. From the second Warden in a row each one adds to your hoard: 4 items first, then 2 more each time for 5 Wardens, and the gold of a victory, more of it each time. Wardens from Depth 80 add 2 times as much. The hoard holds up to 48 items. Take the portal home to win it. Fall, run out of time or leave a floor unfinished and it is lost. The Descent Table shows your longest row.</p>
+<p>Your first clear earns two Storm Marks, one for the clear and one for your best depth. Spend them on Edge for damage and critical chance, Ward for life and resistances, Pace for attack and movement speed, or Fortune for gold and recovery.</p>
+<p>Change one thing on the next attempt. Push deeper if you finished comfortably. If you struggled, repeat the same depth with one gear change. To hunt a particular legendary, check its family and the areas that favour it below.</p><div class="table wide"><table><thead><tr><th scope="col">From</th><th scope="col" class="num">Law</th><th scope="col" class="num">What it does</th><th scope="col" class="num">Items from each leader</th><th scope="col" class="num">Every kill pays</th></tr></thead>
+<tbody>
+<tr><th scope="row">Depth 10</th><td class="num">The Short Fuse</td><td class="num">Every monster bursts where it dies. Step away from the fallen.</td><td class="num">1 more</td><td class="num">+40% items, +15% gold and experience</td></tr>
+<tr><th scope="row">Depth 20</th><td class="num">The Second Waking</td><td class="num">One slain monster in four gets up again as a Risen Thrall.</td><td class="num">2 more</td><td class="num">+80% items, +30% gold and experience</td></tr>
+<tr><th scope="row">Depth 30</th><td class="num">The Full House</td><td class="num">Every pack holds half as many monsters again.</td><td class="num">3 more</td><td class="num">+120% items, +45% gold and experience</td></tr>
+<tr><th scope="row">Depth 40</th><td class="num">The Burning Road</td><td class="num">Every monster leaves burning ground where it walks.</td><td class="num">3 more</td><td class="num">+160% items, +60% gold and experience</td></tr>
+<tr><th scope="row">Depth 50</th><td class="num">The Marked Road</td><td class="num">Far more packs come magic or rare.</td><td class="num">4 more</td><td class="num">+200% items, +75% gold and experience</td></tr>
+<tr><th scope="row">Depth 60</th><td class="num">Fuse and Waking</td><td class="num">Every monster bursts where it dies, and one in three gets up again.</td><td class="num">4 more</td><td class="num">+240% items, +90% gold and experience</td></tr>
+<tr><th scope="row">Depth 70</th><td class="num">The Burning House</td><td class="num">Every pack holds half as many monsters again, and each one leaves burning ground.</td><td class="num">4 more</td><td class="num">+280% items, +105% gold and experience</td></tr>
+<tr><th scope="row">Depth 80</th><td class="num">The Marked Fuse</td><td class="num">Far more packs come magic or rare, and every monster bursts where it dies.</td><td class="num">4 more</td><td class="num">+320% items, +120% gold and experience</td></tr>
+<tr><th scope="row">Depth 90</th><td class="num">The Last Watch</td><td class="num">Every pack holds half as many monsters again, one slain in three gets up, and all of them leave burning ground.</td><td class="num">4 more</td><td class="num">+360% items, +135% gold and experience</td></tr>
+</tbody></table></div>
+</section>
+<section id="clockforge" aria-labelledby="clockforge-title">
+<h2 id="clockforge-title">Clockforge hunts</h2>
+<p>After defeating the First Author and reaching level 60, return to the Descent Table. Open Customize. Pick a hunt to keep compatible conditions or pin Clockforge on a ground you know. Check the slot and the price before setting out.</p>
+<p>When the Warden arrives, watch for beams from the clocks. Step out of the warning lines. Break a clock to stop its attacks, or leave it standing for more gold. More clocks can appear from Depth IV and VII. From Depth 10 onward, face The Last Hour.</p>
+<p>Defeat the Warden and pick up your rare. Keep every clock standing to guarantee the highlighted stat. Every 3 hunts, you get that stat even if you broke the clocks. The value still rolls. Check the next target before repeating a ground.</p>
+</section>
+<section id="weapons" aria-labelledby="weapons-title">
+<h2 id="weapons-title">Weapons</h2>
+<p>These original base values apply to common, magic and legacy rare weapons. A new rare uses the shared weapon stats above unless its own base hits harder at its level. A crossbow turns Cleave into Quarrel, a shot. The damage below is for a level 1 item; it grows with the item's level.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Weapon</th><th scope="col" class="num">From level</th><th scope="col" class="num">Damage</th><th scope="col" class="num">Attack speed</th><th scope="col" class="num">Changes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Warden&#39;s Shortsword</th><td class="num">1</td><td class="num">3 to 7</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Driftwood Staff</th><td class="num">1</td><td class="num">2 to 5</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Stormsteel Sword</th><td class="num">2</td><td class="num">5 to 9</td><td class="num">+10%</td><td class="num"></td></tr>
+<tr><th scope="row">Hexwood Staff</th><td class="num">2</td><td class="num">4 to 8</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Hand Crossbow</th><td class="num">2</td><td class="num">4 to 7</td><td class="num"></td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Woodsman&#39;s Hatchet</th><td class="num">2</td><td class="num">3 to 10</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Tempest Greatsword</th><td class="num">3</td><td class="num">8 to 15</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Skinning Knife</th><td class="num">3</td><td class="num">4 to 11</td><td class="num">+15%</td><td class="num"></td></tr>
+<tr><th scope="row">Reed Crossbow</th><td class="num">4</td><td class="num">6 to 10</td><td class="num"></td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Tidecut Sabre</th><td class="num">4</td><td class="num">6 to 12</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Flanged Mace</th><td class="num">5</td><td class="num">8 to 13</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Keeper&#39;s Rod</th><td class="num">5</td><td class="num">6 to 11</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Iron Maul</th><td class="num">6</td><td class="num">16 to 28</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Bearded Axe</th><td class="num">7</td><td class="num">10 to 19</td><td class="num">+6%</td><td class="num"></td></tr>
+<tr><th scope="row">Riverbreaker</th><td class="num">7</td><td class="num">13 to 24</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Warden&#39;s Broadsword</th><td class="num">8</td><td class="num">12 to 20</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Warden&#39;s Arbalest</th><td class="num">8</td><td class="num">12 to 19</td><td class="num">+5%</td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Stormcaller&#39;s Stave</th><td class="num">9</td><td class="num">11 to 19</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Quarry Maul</th><td class="num">10</td><td class="num">20 to 32</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Courier&#39;s Dirk</th><td class="num">10</td><td class="num">12 to 21</td><td class="num">+20%</td><td class="num"></td></tr>
+<tr><th scope="row">Gale Repeater</th><td class="num">11</td><td class="num">14 to 22</td><td class="num">+12%</td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Stormglass Longsword</th><td class="num">12</td><td class="num">17 to 28</td><td class="num">+8%</td><td class="num"></td></tr>
+<tr><th scope="row">Ashwood Stave</th><td class="num">13</td><td class="num">15 to 25</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Fordbreaker</th><td class="num">15</td><td class="num">26 to 44</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Longwatch Arbalest</th><td class="num">15</td><td class="num">20 to 31</td><td class="num"></td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Windcutter</th><td class="num">17</td><td class="num">17 to 29</td><td class="num">+22%</td><td class="num"></td></tr>
+<tr><th scope="row">Thunderwood Staff</th><td class="num">18</td><td class="num">19 to 31</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Cairn Maul</th><td class="num">21</td><td class="num">33 to 53</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Stormlatch Repeater</th><td class="num">21</td><td class="num">26 to 39</td><td class="num">+16%</td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Deepwater Staff</th><td class="num">23</td><td class="num">24 to 38</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Gullwing Blade</th><td class="num">23</td><td class="num">22 to 34</td><td class="num">+25%</td><td class="num"></td></tr>
+<tr><th scope="row">Deepcut Sabre</th><td class="num">31</td><td class="num">28 to 44</td><td class="num">+28%</td><td class="num"></td></tr>
+<tr><th scope="row">Hollowpeak Greatsword</th><td class="num">33</td><td class="num">36 to 60</td><td class="num">+5%</td><td class="num"></td></tr>
+<tr><th scope="row">Brineheart Staff</th><td class="num">33</td><td class="num">30 to 48</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Longreach Arbalest</th><td class="num">34</td><td class="num">31 to 48</td><td class="num"></td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Tidewall Maul</th><td class="num">35</td><td class="num">42 to 68</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Ridgecleaver</th><td class="num">36</td><td class="num">25 to 48</td><td class="num">+10%</td><td class="num"></td></tr>
+<tr><th scope="row">Squallglass Longsword</th><td class="num">40</td><td class="num">33 to 55</td><td class="num">+14%</td><td class="num"></td></tr>
+<tr><th scope="row">Thunderhead Stave</th><td class="num">42</td><td class="num">37 to 60</td><td class="num"></td><td class="num">Cleave becomes Spell Strike</td></tr>
+<tr><th scope="row">Galeburst Repeater</th><td class="num">44</td><td class="num">35 to 55</td><td class="num">+20%</td><td class="num">Cleave becomes Quarrel</td></tr>
+<tr><th scope="row">Summit Maul</th><td class="num">47</td><td class="num">56 to 88</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Last-Light Greatsword</th><td class="num">48</td><td class="num">48 to 80</td><td class="num"></td><td class="num"></td></tr>
+</tbody></table></div>
+</section>
+<section id="rarity" aria-labelledby="rarity-title">
+<h2 id="rarity-title">Rarity</h2>
+<p>Most of what drops is common. Magic and rare items carry extra rolled lines on top of what every item of their kind has. Magic and rare packs drop more, and a rare leader always drops something at least magic.</p>
+<div class="table"><table><thead><tr><th scope="col">Rarity</th><th scope="col" class="num">Share of drops</th><th scope="col" class="num">Rolled lines</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span style="color: #c9ccd1">Common</span></th><td class="num">59%</td><td class="num">None</td></tr>
+<tr><th scope="row"><span style="color: #6fa8ff">Magic</span></th><td class="num">29%</td><td class="num">1 to 2</td></tr>
+<tr><th scope="row"><span style="color: #f1d06b">Rare</span></th><td class="num">11%</td><td class="num">3 to 4</td></tr>
+<tr><th scope="row"><span style="color: #ff9a4a">Legendary</span></th><td class="num">0.5%</td><td class="num">4</td></tr>
+</tbody></table></div>
+</section>
+<section id="legendary" aria-labelledby="legendary-title">
+<h2 id="legendary-title">Legendaries</h2>
+<p>A legendary item is one of a handful of named pieces, each with a power no other item has. You can wear 6 at once at most. They come in 11 families, Forkweather, Millwheel, Quietshot, Groundbreaker, Rainmaker, Mist-Treader, Unbroken Wheel, Hillfall, Tumbler, Fencewright and The Uncounted, whose powers work together. Forkweather is whole with any 3 of its 4 pieces, Millwheel is whole with any 3 of its 4 pieces, Quietshot is whole with any 3 of its 4 pieces and Groundbreaker is whole with any 3 of its 4 pieces, so two families can be worn in full together.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Family</th><th scope="col" class="num">Item</th><th scope="col" class="num">Slot</th><th scope="col" class="num">Power</th><th scope="col" class="num">Most likely in</th></tr></thead>
+<tbody>
+<tr><th scope="row">Forkweather</th><td class="num"><b>Wirethread Gloves</b></td><td class="num">hands</td><td class="num">An echo you kill releases a Forkline from where it stood.</td><td class="num">The Columned Hall, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Forkweather</th><td class="num"><b>Lantern of Second Sounds</b></td><td class="num">charm</td><td class="num">Lightning chains +2. Each hop hits harder instead of weaker.</td><td class="num">The Columned Hall, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Forkweather</th><td class="num"><b>Crown of the Struck Hour</b></td><td class="num">head</td><td class="num">Storm Bolt splits into a Forkline on its first hit.</td><td class="num">The Columned Hall, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Forkweather</th><td class="num"><b>Forkstep Boots</b></td><td class="num">feet</td><td class="num">Every Dodge Roll leaves a Forkline where you land, at most once every 2 s.</td><td class="num">The Columned Hall, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Millwheel</th><td class="num"><b>The Millwheel</b></td><td class="num">weapon</td><td class="num">Cleave becomes the Millwheel: hold it to keep turning as you run, and every enemy struck builds momentum.</td><td class="num">Hourfall Caves, the Lava Depths, the Shared Threshold, the Uncounted Shore and the Inner Hall</td></tr>
+<tr><th scope="row">Millwheel</th><td class="num"><b>Grinder&#39;s Bracers</b></td><td class="num">hands</td><td class="num">Each enemy a Cleave form hits gives +3% attack speed and +2% damage for 3 s (stacks 10).</td><td class="num">Hourfall Caves, the Lava Depths and the Inner Hall</td></tr>
+<tr><th scope="row">Millwheel</th><td class="num"><b>Gyre-Stitched Breeches</b></td><td class="num">legs</td><td class="num">While spinning you pull enemies in, and every third turn lets out a Thunderclap.</td><td class="num">Hourfall Caves, the Lava Depths and the Inner Hall</td></tr>
+<tr><th scope="row">Millwheel</th><td class="num"><b>Grindstone Token</b></td><td class="num">charm</td><td class="num">Spinning reaches 15% wider, and every enemy a spin strikes heals you for 2 Life.</td><td class="num">Hourfall Caves, the Lava Depths and the Inner Hall</td></tr>
+<tr><th scope="row">Quietshot</th><td class="num"><b>Quietshot</b></td><td class="num">weapon</td><td class="num">Quarrels pass through two more enemies, and for 3 s after a Dodge Roll you deal +60% damage.</td><td class="num">Hourfall Caves, the Columned Hall, the Shared Threshold, the Uncounted Shore and the Inner Hall</td></tr>
+<tr><th scope="row">Quietshot</th><td class="num"><b>Nightjar Gloves</b></td><td class="num">hands</td><td class="num">For 2 s after a Dodge Roll, every Quarrel looses two more bolts in a fan beside it.</td><td class="num">Hourfall Caves, the Columned Hall and the Inner Hall</td></tr>
+<tr><th scope="row">Quietshot</th><td class="num"><b>Longsight Coat</b></td><td class="num">chest</td><td class="num">Quarrels fly 40% further and hit 25% harder, and every shot throws what it strikes three times as far back.</td><td class="num">Hourfall Caves, the Columned Hall and the Inner Hall</td></tr>
+<tr><th scope="row">Quietshot</th><td class="num"><b>Hushfoot Boots</b></td><td class="num">feet</td><td class="num">Quarrels pass through one more enemy, and for 2 s after a Dodge Roll you move 20% faster.</td><td class="num">Hourfall Caves, the Columned Hall and the Inner Hall</td></tr>
+<tr><th scope="row">Groundbreaker</th><td class="num"><b>Groundbreaker</b></td><td class="num">weapon</td><td class="num">Every third enemy Cleave strikes is hit by a Thunderclap, and each strike gives +5 Armour for 4 s (stacks 10).</td><td class="num">The Lava Depths, the Storm Rim, the Shared Threshold, the First Margin and the Inner Hall</td></tr>
+<tr><th scope="row">Groundbreaker</th><td class="num"><b>Bellwether Helm</b></td><td class="num">head</td><td class="num">Every fourth blow that lands on you answers with a Thunderclap around you, and Thunderclap reaches 20% wider.</td><td class="num">The Lava Depths, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Groundbreaker</th><td class="num"><b>Anvilback Hauberk</b></td><td class="num">chest</td><td class="num">Letting go of a Heaving Cleave also slams a Thunderclap around you, and each enemy a Thunderclap strikes gives +4 Armour for 5 s (stacks 15).</td><td class="num">The Lava Depths, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Groundbreaker</th><td class="num"><b>Faultline Idol</b></td><td class="num">charm</td><td class="num">Thunderclap hits 25% harder and staggers what it strikes for 50% longer.</td><td class="num">The Lava Depths, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Rainmaker</th><td class="num"><b>Rainmaker</b></td><td class="num">weapon</td><td class="num">Every Squall you call also breaks over you, and area skills last 20% longer.</td><td class="num">The Columned Hall, the Shared Threshold, the Storm Rim, the First Margin and the Inner Hall</td></tr>
+<tr><th scope="row">Mist-Treader</th><td class="num"><b>Mist-Treader Boots</b></td><td class="num">feet</td><td class="num">Every roll leaves an Undertow where you land, at most once a second, and your roll comes back 15% sooner.</td><td class="num">Anywhere alike, and more often in the Inner Hall</td></tr>
+<tr><th scope="row">Unbroken Wheel</th><td class="num"><b>The Unbroken Wheel</b></td><td class="num">weapon</td><td class="num">Cleave becomes the Millwheel. Its momentum holds you steady at a quarter of the build-up, lasts half again as long between hits and climbs a quarter higher.</td><td class="num">The Mended Ways, the Uncounted Shore, Hourfall Caves, the Lava Depths, the Shared Threshold and the Inner Hall</td></tr>
+<tr><th scope="row">Unbroken Wheel</th><td class="num"><b>Millrun Boots</b></td><td class="num">feet</td><td class="num">Every enemy a spin strikes gives +3% Movement Speed for 1.5 s (stacks 8), and spinning momentum lasts 25% longer between hits.</td><td class="num">The Mended Ways, the Uncounted Shore and the Inner Hall</td></tr>
+<tr><th scope="row">Hillfall</th><td class="num"><b>Hillfall</b></td><td class="num">weapon</td><td class="num">Main attacks deal 40% more damage and throw enemies 30% further, and a main attack that kills slams a Thunderclap where the enemy fell.</td><td class="num">The Stilled Reach, the Shared Threshold, the First Margin, the Lava Depths, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row">Hillfall</th><td class="num"><b>Cairnheart Plate</b></td><td class="num">chest</td><td class="num">Every blow you take gives +6 Armour and +0.5 Life Regeneration for 5 s (stacks 15).</td><td class="num">The Stilled Reach, the Shared Threshold, the First Margin and the Inner Hall</td></tr>
+<tr><th scope="row">Tumbler</th><td class="num"><b>Tumbler&#39;s Arbalest</b></td><td class="num">weapon</td><td class="num">For 2 s after a Dodge Roll your shots deal 50% more damage and pass through one more enemy.</td><td class="num">The Storm Rim, the Shared Threshold, the First Margin, Hourfall Caves, the Columned Hall, the Uncounted Shore and the Inner Hall</td></tr>
+<tr><th scope="row">Tumbler</th><td class="num"><b>Glassweave Gloves</b></td><td class="num">hands</td><td class="num">Shots deal 25% more damage, and every kill with a shot gives +3% Critical Strike Chance for 4 s (stacks 5).</td><td class="num">The Storm Rim, the Shared Threshold, the First Margin and the Inner Hall</td></tr>
+<tr><th scope="row">Fencewright</th><td class="num"><b>The Fencewright</b></td><td class="num">weapon</td><td class="num">Walls last 40% longer and deal 30% more damage, and every enemy a wall kills gives back 6 Mana.</td><td class="num">The Stilled Reach, the Mended Ways, the Uncounted Shore, the Columned Hall, the Storm Rim, the Shared Threshold, the First Margin and the Inner Hall</td></tr>
+<tr><th scope="row">Fencewright</th><td class="num"><b>Penmaker&#39;s Circlet</b></td><td class="num">head</td><td class="num">Every sixth time a wall strikes, a Forkline leaps from the struck enemy.</td><td class="num">The Stilled Reach, the Mended Ways, the Uncounted Shore and the Inner Hall</td></tr>
+<tr><th scope="row">The Uncounted</th><td class="num"><b>The Uncounted Signet</b></td><td class="num">charm</td><td class="num">Dodge Roll recovers 20% faster, and every roll grants +14% Movement Speed for 3 seconds.</td><td class="num">The Uncounted Shore, the First Margin and the Inner Hall</td></tr>
+</tbody></table></div>
+<p>Each <a href="/guide/builds/">build page</a> lists the legendaries made for it, what each changes, and which to chase first.</p>
+</section>
+<section id="where" aria-labelledby="where-title">
+<h2 id="where-title">Where things drop</h2>
+<p>Every area drops every item. Some areas lean toward certain kinds: there, each favoured kind of weapon drops about several times as often as it does elsewhere, measured against the other kinds, and a legendary from a favoured family gets the same lift. No area drops more items for it, and none drops rarer ones, except where the table says so.</p>
+<p>In the Inner Hall every legendary is 3 times as likely as anywhere else. A boss always drops rare items or better, and there 12% of them are legendary, against 4% elsewhere.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Area</th><th scope="col" class="num">Monster levels</th><th scope="col" class="num">Favours</th><th scope="col" class="num">Legendaries favoured</th><th scope="col" class="num">Rarer drops</th></tr></thead>
+<tbody>
+<tr><th scope="row">The Hall of Time</th><td class="num">1</td><td class="num">head pieces, hands pieces, feet pieces and charm pieces</td><td class="num"></td><td class="num"></td></tr>
+<tr><th scope="row">Hourfall Caves</th><td class="num">9 to 17</td><td class="num">a blade and a crossbow</td><td class="num">Millwheel and Quietshot</td><td class="num"></td></tr>
+<tr><th scope="row">The Lava Depths</th><td class="num">19 to 23</td><td class="num">a blade and a heavy weapon</td><td class="num">Groundbreaker and Millwheel</td><td class="num"></td></tr>
+<tr><th scope="row">The Columned Hall</th><td class="num">25 to 28</td><td class="num">a crossbow and a staff</td><td class="num">Forkweather, Rainmaker and Quietshot</td><td class="num"></td></tr>
+<tr><th scope="row">The Inner Hall</th><td class="num">30</td><td class="num"></td><td class="num"></td><td class="num">×3 legendaries</td></tr>
+<tr><th scope="row">The Stilled Reach</th><td class="num">31 to 35</td><td class="num">head pieces and charm pieces</td><td class="num">Fencewright and Hillfall</td><td class="num"></td></tr>
+<tr><th scope="row">The Mended Ways</th><td class="num">38 to 42</td><td class="num">chest pieces, legs pieces and feet pieces</td><td class="num">Unbroken Wheel and Fencewright</td><td class="num"></td></tr>
+<tr><th scope="row">The Storm Rim</th><td class="num">45 to 49</td><td class="num">a heavy weapon, a staff and hands pieces</td><td class="num">Forkweather, Tumbler and Groundbreaker</td><td class="num"></td></tr>
+<tr><th scope="row">The Shared Threshold</th><td class="num">50 to 52</td><td class="num">a blade, a heavy weapon, a crossbow, a staff and charm pieces</td><td class="num">Rainmaker, Tumbler and Hillfall</td><td class="num"></td></tr>
+<tr><th scope="row">The Uncounted Shore</th><td class="num">55 to 58</td><td class="num">a blade, a crossbow and charm pieces</td><td class="num">The Uncounted, Fencewright and Unbroken Wheel</td><td class="num"></td></tr>
+<tr><th scope="row">The First Margin</th><td class="num">58 to 59</td><td class="num">a heavy weapon, a staff, head pieces, hands pieces and charm pieces</td><td class="num">The Uncounted, Tumbler and Hillfall</td><td class="num"></td></tr>
+</tbody></table></div>
+</section>
+<section id="affixes" aria-labelledby="affixes-title">
+<h2 id="affixes-title">Rolled lines</h2>
+<p>This reference lists the original lines for magic and legendary gear. Values are shown before level and rarity scaling. See the rare tables above for yellow gear. No item rolls the same stat twice.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Line</th><th scope="col" class="num">Gives</th><th scope="col" class="num">Base range</th><th scope="col" class="num">Can appear on</th></tr></thead>
+<tbody>
+<tr><th scope="row">Honed</th><td class="num">Damage</td><td class="num">+5% to 10%</td><td class="num">weapon, hands and charm</td></tr>
+<tr><th scope="row">Ruinous</th><td class="num">Damage</td><td class="num">+8% to 14%</td><td class="num">weapon, hands and charm</td></tr>
+<tr><th scope="row">Quick</th><td class="num">Attack Speed</td><td class="num">+4% to 8%</td><td class="num">weapon, hands and charm</td></tr>
+<tr><th scope="row">Swift</th><td class="num">Attack Speed</td><td class="num">+6% to 10%</td><td class="num">weapon, hands and charm</td></tr>
+<tr><th scope="row">Keen</th><td class="num">Critical Strike Chance</td><td class="num">+2% to 4%</td><td class="num">weapon, head and charm</td></tr>
+<tr><th scope="row">Hale</th><td class="num">Maximum Life</td><td class="num">+8 to 16</td><td class="num">head, chest, hands, legs, feet and charm</td></tr>
+<tr><th scope="row">Stalwart</th><td class="num">Maximum Life</td><td class="num">+14 to 24</td><td class="num">head, chest, hands, legs, feet and charm</td></tr>
+<tr><th scope="row">Plated</th><td class="num">Armour</td><td class="num">+8 to 18</td><td class="num">head, chest, hands, legs and feet</td></tr>
+<tr><th scope="row">Bastioned</th><td class="num">Armour</td><td class="num">+14 to 26</td><td class="num">head, chest, hands, legs and feet</td></tr>
+<tr><th scope="row">Grounded</th><td class="num">Storm Resistance</td><td class="num">+5% to 10%</td><td class="num">head, chest, hands, legs, feet and charm</td></tr>
+<tr><th scope="row">Hearthwarm</th><td class="num">Frost Resistance</td><td class="num">+5% to 10%</td><td class="num">head, chest, hands, legs, feet and charm</td></tr>
+<tr><th scope="row">Fireproof</th><td class="num">Fire Resistance</td><td class="num">+5% to 10%</td><td class="num">head, chest, hands, legs, feet and charm</td></tr>
+<tr><th scope="row">Dawnlit</th><td class="num">Shadow Resistance</td><td class="num">+5% to 10%</td><td class="num">head, chest, hands, legs, feet and charm</td></tr>
+<tr><th scope="row">Fleet</th><td class="num">more Movement Speed</td><td class="num">+3% to 6%</td><td class="num">legs and feet</td></tr>
+<tr><th scope="row">Brimming</th><td class="num">Maximum Mana</td><td class="num">+6 to 14</td><td class="num">weapon, head, chest and charm</td></tr>
+<tr><th scope="row">Mending</th><td class="num">Life Regenerated per Second</td><td class="num">+0.5 to 1.2</td><td class="num">head, chest, legs and charm</td></tr>
+<tr><th scope="row">Clear</th><td class="num">Mana Regenerated per Second</td><td class="num">+0.4 to 1</td><td class="num">weapon, head, chest and charm</td></tr>
+<tr><th scope="row">Cruel</th><td class="num">Critical Strike Damage</td><td class="num">+8% to 18%</td><td class="num">weapon, hands and charm</td></tr>
+<tr><th scope="row">Deadly</th><td class="num">Critical Strike Damage</td><td class="num">+14% to 24%</td><td class="num">weapon, hands and charm</td></tr>
+<tr><th scope="row">Sturdy</th><td class="num">more Armour</td><td class="num">+6% to 14%</td><td class="num">chest, hands, legs and feet</td></tr>
+<tr><th scope="row">Jagged</th><td class="num">Maximum Damage</td><td class="num">+2 to 5</td><td class="num">weapon</td></tr>
+<tr><th scope="row">Serrated</th><td class="num">Maximum Damage</td><td class="num">+4 to 8</td><td class="num">weapon</td></tr>
+<tr><th scope="row">Vital</th><td class="num">more Maximum Life</td><td class="num">+4% to 8%</td><td class="num">chest, legs and charm</td></tr>
+<tr><th scope="row">Thriving</th><td class="num">more Maximum Life</td><td class="num">+6% to 10%</td><td class="num">chest, legs and charm</td></tr>
+<tr><th scope="row">Fierce</th><td class="num">Damage</td><td class="num">+2% to 3.5%</td><td class="num">head, chest and legs</td></tr>
+<tr><th scope="row">Merciless</th><td class="num">Critical Strike Damage</td><td class="num">+4% to 6%</td><td class="num">head, chest and legs</td></tr>
+<tr><th scope="row">Barbed</th><td class="num">Maximum Damage</td><td class="num">+1.7 to 3.3</td><td class="num">head, chest and legs</td></tr>
+</tbody></table></div>
+</section>
+<section id="stats" aria-labelledby="stats-title">
+<h2 id="stats-title">What each stat does</h2>
+<div class="table"><table><thead><tr><th scope="col">Stat</th><th scope="col" class="num">What it does</th><th scope="col" class="num">Limit</th></tr></thead>
+<tbody>
+<tr><th scope="row">Damage</th><td class="num">A bonus on all your damage, from every skill.</td><td class="num">Stops at 300%</td></tr>
+<tr><th scope="row">Attack Speed</th><td class="num">How quickly you swing and shoot. Spells do not cast faster for it.</td><td class="num">Stops at 200%</td></tr>
+<tr><th scope="row">Critical Strike Chance</th><td class="num">The chance that a hit is a critical strike.</td><td class="num">Stops at 50%</td></tr>
+<tr><th scope="row">Maximum Life</th><td class="num">How much you can take before you fall.</td><td class="num"></td></tr>
+<tr><th scope="row">Armour</th><td class="num">Takes a share off every hit you take.</td><td class="num">Eases off past 75%, never 85%; 100 armour is 50% against a level 1 foe</td></tr>
+<tr><th scope="row">Storm Resistance</th><td class="num">Takes a share off storm hits, after armour.</td><td class="num">Stops at 75%</td></tr>
+<tr><th scope="row">Frost Resistance</th><td class="num">Takes a share off frost hits, after armour.</td><td class="num">Stops at 75%</td></tr>
+<tr><th scope="row">Fire Resistance</th><td class="num">Takes a share off fire hits, after armour.</td><td class="num">Stops at 75%</td></tr>
+<tr><th scope="row">Shadow Resistance</th><td class="num">Takes a share off shadow hits, after armour.</td><td class="num">Stops at 75%</td></tr>
+<tr><th scope="row">Movement Speed</th><td class="num">How fast you walk.</td><td class="num">Has a top speed</td></tr>
+<tr><th scope="row">Maximum Mana</th><td class="num">How much you can spend on skills before you wait.</td><td class="num"></td></tr>
+<tr><th scope="row">Life Regenerated per Second</th><td class="num">Life that comes back every second, in a fight or out of it.</td><td class="num"></td></tr>
+<tr><th scope="row">Mana Regenerated per Second</th><td class="num">Mana that comes back every second.</td><td class="num"></td></tr>
+<tr><th scope="row">Critical Strike Damage</th><td class="num">How much harder a critical strike lands.</td><td class="num"></td></tr>
+<tr><th scope="row">Maximum Damage</th><td class="num">The high end of the damage range. Adds to every hit of every skill.</td><td class="num"></td></tr>
+<tr><th scope="row">Minimum Damage</th><td class="num">The low end of the damage range. Adds to every hit of every skill.</td><td class="num"></td></tr>
+</tbody></table></div>
+<p>How damage, armour and resistances work together is on the <a href="/guide/combat/">combat</a> page.</p>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/builds/"><span>Next</span>Builds</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

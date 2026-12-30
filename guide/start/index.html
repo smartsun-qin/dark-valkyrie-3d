@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Getting started · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="How to start The Lost Storm: controls on desktop and phone, the first ten minutes, flasks, the Hideout, the trader, the auction house, the waypoint and the map." />
+    <link rel="canonical" href="https://theloststorm.com/guide/start/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/start/" />
+    <meta property="og:title" content="Getting started · The Lost Storm guide" />
+    <meta property="og:description" content="How to start The Lost Storm: controls on desktop and phone, the first ten minutes, flasks, the Hideout, the trader, the auction house, the waypoint and the map." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Getting started · The Lost Storm guide" />
+    <meta name="twitter:description" content="How to start The Lost Storm: controls on desktop and phone, the first ten minutes, flasks, the Hideout, the trader, the auction house, the waypoint and the map." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Getting started","item":"https://theloststorm.com/guide/start/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/start/#article","headline":"Getting started · The Lost Storm guide","description":"How to start The Lost Storm: controls on desktop and phone, the first ten minutes, flasks, the Hideout, the trader, the auction house, the waypoint and the map.","url":"https://theloststorm.com/guide/start/","mainEntityOfPage":"https://theloststorm.com/guide/start/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/" aria-current="page">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Guide</p>
+<h1>Getting started</h1>
+<p class="lede">The keys, your first ten minutes, and the handful of things nobody tells you.</p>
+</header>
+<section id="controls" aria-labelledby="controls-title">
+<h2 id="controls-title">Controls</h2>
+<p>Click the ground to walk there. Click an enemy to attack it, an item to pick it up, a person to talk, and an exit to go through it. Hold the button to keep walking or keep attacking. Hold Shift while you click to attack where you stand without walking. The mouse wheel zooms.</p>
+<div class="table"><table><caption>The keys a new character starts with</caption><thead><tr><th scope="col">Action</th><th scope="col" class="num">Key</th></tr></thead>
+<tbody>
+<tr><th scope="row">Move / attack</th><td class="num"><kbd>Left mouse</kbd></td></tr>
+<tr><th scope="row">Skill slot Q</th><td class="num"><kbd>Q</kbd></td></tr>
+<tr><th scope="row">Skill slot W</th><td class="num"><kbd>W</kbd> or <kbd>Right mouse</kbd></td></tr>
+<tr><th scope="row">Skill slot E</th><td class="num"><kbd>E</kbd></td></tr>
+<tr><th scope="row">Skill slot R</th><td class="num"><kbd>R</kbd></td></tr>
+<tr><th scope="row">Dodge Roll</th><td class="num"><kbd>Space</kbd></td></tr>
+<tr><th scope="row">Ember Swift</th><td class="num"><kbd>G</kbd></td></tr>
+<tr><th scope="row">Flask 1</th><td class="num"><kbd>1</kbd></td></tr>
+<tr><th scope="row">Flask 2</th><td class="num"><kbd>2</kbd></td></tr>
+<tr><th scope="row">Inventory</th><td class="num"><kbd>I</kbd></td></tr>
+<tr><th scope="row">Character</th><td class="num"><kbd>C</kbd></td></tr>
+<tr><th scope="row">Skill Tree</th><td class="num"><kbd>T</kbd></td></tr>
+<tr><th scope="row">Waypoint map</th><td class="num"><kbd>U</kbd></td></tr>
+<tr><th scope="row">Zone map</th><td class="num"><kbd>M</kbd> or <kbd>Tab</kbd></td></tr>
+<tr><th scope="row">Ladder</th><td class="num"><kbd>L</kbd></td></tr>
+<tr><th scope="row">Players</th><td class="num"><kbd>O</kbd></td></tr>
+<tr><th scope="row">Menu</th><td class="num"><kbd>Esc</kbd></td></tr>
+<tr><th scope="row">Frame rate</th><td class="num"><kbd>F3</kbd></td></tr>
+<tr><th scope="row">Show item names</th><td class="num"><kbd>Alt</kbd></td></tr>
+</tbody></table></div>
+<p>Every key except the left mouse button, Shift and Enter can be changed under <kbd>Esc</kbd> → Settings → Controls. Most skill slots start empty: a skill you take on the <a href="/guide/tree/">Skill Tree</a> goes on the first empty one. The Ladder only opens when the game is connected to its server.</p>
+<h3>On a phone</h3>
+<ul>
+<li>Turn the phone sideways.</li>
+<li>Drag anywhere on the left of the screen to walk, or tap the ground.</li>
+<li>Tap an enemy to attack it. Pinch to zoom.</li>
+<li>The skill buttons aim at the nearest enemy in front of you, so you rarely need to aim yourself.</li>
+<li>The flask buttons show how many drinks each flask has left.</li>
+<li>The buttons along the top open the inventory, the character sheet, the Skill Tree, the map and the menu. The tag button shows the names of everything on the ground, like holding Alt.</li>
+</ul>
+</section>
+<section id="first" aria-labelledby="first-title">
+<h2 id="first-title">The first ten minutes</h2>
+<p>You wake in The In-Between with nothing in your hands. Read the Worn Journal, and a weapon appears: the man finds the Rusted Blade, the woman the Worn Crossbow. The way out opens once you have both.</p>
+<p>The Hall of Time is where the fighting is. It teaches you to roll with <kbd>Space</kbd>: Roll toward the cursor. Nothing hits you early in the roll, and it cuts an attack short. Use it. A roll at the right moment saves more life than any flask.</p>
+<p>Enemies come in packs, and their level follows yours, so the Hall of Time stays a fair fight as you grow. Somewhere in it you will find your first moment: a bubble in the air. Step in and it closes around you, and what is inside turns on you. Clear it to get out. If you step out early, it fades and comes back a few seconds later.</p>
+<p>Your first moment and the Warden's first lesson each give you a point for the <a href="/guide/tree/">Skill Tree</a>, on top of the points from each level. Spend them; there is nothing to save them for.</p>
+<p>East of the Hall is The Hideout. The way to The Last Gate, where the boss waits, will not open until level 8.</p>
+<p>Your quests in order: <b>Out of the Mist</b>, <b>Find shelter</b>, <b>The First Moment</b>, <b>The Warden&#39;s Lesson</b>, <b>Throw the Storm</b>, <b>On the Way to the Gate</b>, <b>Halfway to the Gate</b>, <b>The Gate in Sight</b>, <b>The Last Gate</b>, <b>The Bottom of the Hourfall</b>, <b>The Count</b>, <b>The Next Count</b>, <b>The Mended</b>, <b>The Storm</b>, <b>A Way Out</b>, <b>The Shared Threshold</b>, <b>Left for Others</b>, <b>Left as You Found It</b>, <b>What You Left</b>, <b>Three Cold Lamps</b>, <b>The Stilled</b>, <b>The Uncounted Shore</b>, <b>The First Dam</b>, <b>The Unlit Harbour</b>, <b>The Unmended Room</b>, <b>The First Margin</b> and <b>The First Book</b>. A gold <kbd>!</kbd> marks the person or the place your current step points to. Talk to a Warden again and they offer to say it again, if you missed what they said.</p>
+</section>
+<section id="flasks" aria-labelledby="flasks-title">
+<h2 id="flasks-title">Flasks</h2>
+<p>Everyone carries the same two flasks. They never drop, never sit in your bag, and never need replacing.</p>
+<ul>
+<li><b>Life Flask</b> on <kbd>1</kbd>: 35% of your maximum life over 2.4 seconds, and never less than 70. It holds 30 charges and each drink uses 10, so a full flask is 3 drinks. Every kill puts 3 charges back.</li>
+<li><b>Mana Flask</b> on <kbd>2</kbd>: 45% of your maximum mana over 3 seconds, and never less than 45. It holds 30 charges and each drink uses 8, so a full flask is 3 drinks. Every kill puts 3 charges back.</li>
+</ul>
+<p>A flask does nothing when you are already full, so it never wastes a drink. Each one has 0.6 seconds between drinks. Both fill to the top whenever you reach the Hideout or step on a waypoint.</p>
+<aside class="note">Drink before you need it. The life comes in over a couple of seconds, not all at once.</aside>
+</section>
+<section id="hideout" aria-labelledby="hideout-title">
+<h2 id="hideout-title">The Hideout</h2>
+<p>The Hideout is the one safe place. No enemy reaches it. You will find Warden Guide, Warden Guide, Warden Guide, Reeve, Thread, Timekeeper, A woman, Lamplighter, Wick, Warden Porter, Warden Trader, Camp Carpenter, Juno Pike, Warden Lookout, Warden Auctioneer and Warden Appraiser there, a stash with room for 96 items, and the waypoint. When the game is connected to its server you also see other players and can talk with them: press <kbd>Enter</kbd> to chat.</p>
+<p>When you die you lose 10% of the experience you need for your next level (never a level itself) and come back after a moment, with nothing able to hurt you for 3 seconds. You can come back at the last checkpoint you passed or by the fire in the Hideout.</p>
+</section>
+<section id="trader" aria-labelledby="trader-title">
+<h2 id="trader-title">The trader</h2>
+<p>The Warden Trader always has 12 items for sale at about your level, mostly common, some magic and now and then a rare. The stock changes every time you come back from another zone, so look again after each trip.</p>
+<p>Selling to the trader gives you 20% of what the item would cost to buy. Sold something by mistake? The last 6 items you sold can be bought back for what you got for them. Items that belong to the story cannot be sold at all.</p>
+</section>
+<section id="auction" aria-labelledby="auction-title">
+<h2 id="auction-title">The auction house</h2>
+<p>The Warden Auctioneer runs the auction house, where players sell to each other. It needs the game to be connected to its server and your character to be saved there.</p>
+<dl class="terms">
+<dt>Browse</dt><dd>Everything for sale, filtered by slot, rarity, level and price.</dd>
+<dt>Sell</dt><dd>Put up an item from your bag.</dd>
+<dt>Mine</dt><dd>What you have for sale, and what has sold.</dd>
+<dt>History</dt><dd>Every sale that has gone through.</dd>
+</dl>
+<p>Only things you found in the world can be sold to other players. Goods bought from the trader cannot, and neither can items that belong to the story. The Auctioneer tells you why an item cannot be sold before you try.</p>
+</section>
+<section id="map" aria-labelledby="map-title">
+<h2 id="map-title">Waypoint and map</h2>
+<p>Step on a waypoint and it is yours: it fills your flasks and becomes the place you can come back to. Today the only waypoint is in The Hideout.</p>
+<p><kbd>M</kbd> or <kbd>Tab</kbd> switches the minimap in the corner to a large map of the zone you are in, over the whole screen, and clicking the minimap walks you there. <kbd>U</kbd> opens the map of every place you have found.</p>
+<p>Hold <kbd>Alt</kbd> to show the name of every item on the ground. Nothing is picked up until you click it.</p>
+</section>
+<section id="next" aria-labelledby="next-title">
+<h2 id="next-title">Where to go next</h2>
+<p>Read <a href="/guide/combat/">how combat works</a>, then pick a <a href="/guide/builds/">build</a> and follow its route. The gate opens at level 8, but the boss is easier a level or two later.</p>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/combat/"><span>Next</span>Combat</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

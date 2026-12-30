@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Play an action RPG with friends in the browser · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="A free co-op action RPG in the browser. Invite friends with one link and play with up to 4 players on computers and phones, no download." />
+    <link rel="canonical" href="https://theloststorm.com/guide/play-with-friends/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/play-with-friends/" />
+    <meta property="og:title" content="Play an action RPG with friends in the browser · The Lost Storm guide" />
+    <meta property="og:description" content="A free co-op action RPG in the browser. Invite friends with one link and play with up to 4 players on computers and phones, no download." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Play an action RPG with friends in the browser · The Lost Storm guide" />
+    <meta name="twitter:description" content="A free co-op action RPG in the browser. Invite friends with one link and play with up to 4 players on computers and phones, no download." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Play with friends","item":"https://theloststorm.com/guide/play-with-friends/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/play-with-friends/#article","headline":"Play an action RPG with friends in the browser · The Lost Storm guide","description":"A free co-op action RPG in the browser. Invite friends with one link and play with up to 4 players on computers and phones, no download.","url":"https://theloststorm.com/guide/play-with-friends/","mainEntityOfPage":"https://theloststorm.com/guide/play-with-friends/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}},{"@type":"FAQPage","@id":"https://theloststorm.com/guide/play-with-friends/#faq","url":"https://theloststorm.com/guide/play-with-friends/","mainEntity":[{"@type":"Question","name":"Does my friend need to download anything?","acceptedAnswer":{"@type":"Answer","text":"No. On theloststorm.com, where the game is connected to its server, they open your link in a browser, pick a hero and play. Neither of you needs an account."}},{"@type":"Question","name":"How many people can play together?","acceptedAnswer":{"@type":"Answer","text":"Up to 4 in one party, while the game is connected to its server. You can also meet other players by the fire in the Hideout and join an open party from the party list."}},{"@type":"Question","name":"Do we fight over loot?","acceptedAnswer":{"@type":"Answer","text":"No. Everyone near a kill gets their own drops and their own gold, and nobody else can pick yours up."}},{"@type":"Question","name":"Can I play on a computer while my friend is on a phone?","acceptedAnswer":{"@type":"Answer","text":"Yes, as long as you are both connected to the game's server. It is the same game on both."}}]}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/answers-BI9EkEKS.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Up to 4 players · One link</p>
+<h1>Play an action RPG with friends in the browser</h1>
+<p class="lede">Send a friend a link and fight side by side a few minutes later. Nobody installs anything.</p>
+</header>
+<div class="answer">
+<div><section id="invite" aria-labelledby="invite-title">
+<h2 id="invite-title">How to invite a friend</h2>
+<ul>
+<li>Press <kbd>Esc</kbd> in the game and choose <b>Invite a friend</b>. That copies your link.</li>
+<li>Send it. Your friend opens it, picks a hero and enters the game.</li>
+<li>You get a party invite from them. Choose <b>Join</b>.</li>
+<li>Use <b>Teleport</b> in the party panel to go straight to each other.</li>
+</ul>
+<aside class="note">Parties need the game connected to its server, as it is on theloststorm.com. Stay in the game while your friend loads in: the invite finds you by your hero's name, and only while you are online.</aside>
+<p><a class="guide-cta" href="/play/">Play free now</a></p>
+</section>
+<section id="alone" aria-labelledby="alone-title">
+<h2 id="alone-title">Playing alone</h2>
+<p>The whole story can be played solo. Later on, Echoes can fight beside you, wearing gear you give them. <a href="/guide/start/">Getting started</a> covers the first ten minutes.</p>
+</section></div>
+<div><section id="changes" aria-labelledby="changes-title">
+<h2 id="changes-title">What changes in a party</h2>
+<div class="table"><table><thead><tr><th scope="col">In a party</th><th scope="col" class="num">What happens</th></tr></thead>
+<tbody>
+<tr><th scope="row">Loot and gold</th><td class="num">Everyone near the kill gets their own</td></tr>
+<tr><th scope="row">Experience</th><td class="num">5% more for each extra member near the kill</td></tr>
+<tr><th scope="row">Monsters</th><td class="num">60% more life for each extra member</td></tr>
+<tr><th scope="row">Quests and map</th><td class="num">Each hero keeps their own</td></tr>
+<tr><th scope="row">Talking</th><td class="num">Party chat, and voice while you hold <kbd>B</kbd></td></tr>
+</tbody></table></div>
+</section></div>
+<section id="questions" aria-labelledby="questions-title">
+<h2 id="questions-title">Questions</h2>
+<div class="answer-questions"><div><h3>Does my friend need to download anything?</h3>
+<p>No. On theloststorm.com, where the game is connected to its server, they open your link in a browser, pick a hero and play. Neither of you needs an account.</p></div>
+<div><h3>How many people can play together?</h3>
+<p>Up to 4 in one party, while the game is connected to its server. You can also meet other players by the fire in the Hideout and join an open party from the party list.</p></div>
+<div><h3>Do we fight over loot?</h3>
+<p>No. Everyone near a kill gets their own drops and their own gold, and nobody else can pick yours up.</p></div>
+<div><h3>Can I play on a computer while my friend is on a phone?</h3>
+<p>Yes, as long as you are both connected to the game&#39;s server. It is the same game on both.</p></div></div>
+</section>
+</div>
+<nav class="next" aria-label="Next page"><a href="/guide/start/"><span>Next</span>Getting started</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+# The Lost Storm
+
+> Play The Lost Storm, a free open-source 3D action RPG in your browser. Battle through four voiced acts, hunt legendary loot and build a hero. No download required.
+
+- Free to play in the browser: no download, no account required.
+- Plays on desktop (click to move and attack) and on phones (touch).
+- Single player.
+- Four voiced acts, heroes up to level 80, a 1,293-place passive Skill Tree across five paths, gear with random affixes.
+- Progress saves automatically in the browser.
+- Open source under the MIT licence, listed on Open Web Arcade, built by Mergestorm.
+
+## Play & Community
+
+- [Play The Lost Storm](https://theloststorm.com/play/): the game itself, in the browser
+- [Home page](https://theloststorm.com/): what the game is, with clips, live ladder, and open-source metrics
+- [The Story](https://theloststorm.com/story/): the world, moments, Timekeepers, and four playable acts (spoilers stay folded)
+- [Heroes & Skill Tree](https://theloststorm.com/heroes/): inspect characters, equipped gear, and plan routes on the 1,293-place Skill Tree
+- [Community Forums](https://theloststorm.com/forums/): General discussion, Builds & Guides, Feedback & Ideas, and Bug Reports
+- [Supporter Packs](https://theloststorm.com/support/): optional cosmetic supporter packs (Wayfarer, Stormkeeper, Warden Patron) powered by Mergestorm via Stripe, zero pay-to-win
+- [Changelog](https://theloststorm.com/changelog/): every major update, newest first
+
+## Player's guide
+
+- [Guide](https://theloststorm.com/guide/)
+- [Getting started](https://theloststorm.com/guide/start/)
+- [Combat](https://theloststorm.com/guide/combat/)
+- [Skills](https://theloststorm.com/guide/skills/)
+- [Skill Tree](https://theloststorm.com/guide/tree/)
+- [Items](https://theloststorm.com/guide/items/)
+- [Builds](https://theloststorm.com/guide/builds/)
+- [Stormcaller](https://theloststorm.com/guide/builds/stormcaller/)
+- [Emberwarden](https://theloststorm.com/guide/builds/bulwark/)
+- [Maelstrom](https://theloststorm.com/guide/builds/whirlwind/)
+- [Nightshot](https://theloststorm.com/guide/builds/windrunner/)
+- [The Echo](https://theloststorm.com/guide/builds/echo-weaver/)
+- [A free action RPG in your browser](https://theloststorm.com/guide/free-browser-action-rpg/)
+- [A game like Diablo, in a browser tab](https://theloststorm.com/guide/games-like-diablo/)
+- [Play with friends](https://theloststorm.com/guide/play-with-friends/)
+- [Play on a phone](https://theloststorm.com/guide/play-on-phone/)
+
+## Source & Ecosystem
+
+- [Code on GitHub](https://github.com/marginsystems/the-lost-storm): MIT licence
+- [Asset credits](https://github.com/marginsystems/the-lost-storm/blob/main/ASSETS.md): where every model, animation and texture comes from
+- [Open Web Arcade](https://openwebarcade.com/games/the-lost-storm): playable on the open-source web arcade
+- [Mergestorm](https://mergestorm.ai): built and shipped by Mergestorm
+
+## Questions
+
+### Is there a free Diablo-like game I can play in my browser?
+
+Yes. The Lost Storm is a free 3D isometric action RPG in the same genre: you cut through packs of monsters, pick up gear with random affixes and level your hero across four voiced acts. It runs in a browser tab at theloststorm.com, with nothing to download and no account to make.
+
+### Is there a game like Path of Exile with no download?
+
+The Lost Storm has a large passive Skill Tree in that spirit: hundreds of nodes on five paths, some of which change how a skill works, such as Cleave turning into a burning Firewheel. It plays in the browser on desktop or phone, so there is no client to install.
+
+### Is The Lost Storm really free?
+
+Yes. The whole game is free to play in the browser, with no download and no account required. Your progress saves automatically in your browser.
+
+### Can I play it on my phone?
+
+Yes. On a desktop you click to move and attack; on a phone you play with touch, in the same browser game.
+
+### Is The Lost Storm open source?
+
+Yes. The client is open source under the MIT licence on GitHub (marginsystems/the-lost-storm), listed on Open Web Arcade, and built by Mergestorm. Models, animations and textures come from free libraries listed in the asset credits.

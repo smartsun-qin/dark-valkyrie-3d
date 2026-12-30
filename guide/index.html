@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>The Lost Storm · Player’s guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="The player&#39;s guide to The Lost Storm: getting started, how combat works, every skill, the Skill Tree, items and five measured builds." />
+    <link rel="canonical" href="https://theloststorm.com/guide/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/" />
+    <meta property="og:title" content="The Lost Storm · Player’s guide" />
+    <meta property="og:description" content="The player&#39;s guide to The Lost Storm: getting started, how combat works, every skill, the Skill Tree, items and five measured builds." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Lost Storm · Player’s guide" />
+    <meta name="twitter:description" content="The player&#39;s guide to The Lost Storm: getting started, how combat works, every skill, the Skill Tree, items and five measured builds." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/#article","headline":"The Lost Storm · Player’s guide","description":"The player's guide to The Lost Storm: getting started, how combat works, every skill, the Skill Tree, items and five measured builds.","url":"https://theloststorm.com/guide/","mainEntityOfPage":"https://theloststorm.com/guide/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/" aria-current="page">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/">Builds</a></nav>
+<header class="guide-showcase">
+<div class="guide-showcase-copy">
+<p class="kicker">The Lost Storm · Live Reference</p>
+<h1>Player&#39;s guide</h1>
+<p class="lede">Everything the game does not stop to explain, and five ways to build a character, measured in the game itself.</p>
+<div class="guide-showcase-stats">
+<div class="guide-stat"><strong>1,293</strong><span>Skill Tree Places</span></div>
+<div class="guide-stat"><strong>21</strong><span>Playable Skills</span></div>
+<div class="guide-stat"><strong>5</strong><span>Measured Builds</span></div>
+</div>
+<div class="guide-showcase-actions">
+<a class="guide-cta" href="/play/">Play free now</a>
+<a class="guide-cta quiet" href="/heroes/">Explore Heroes &amp; Tree</a>
+</div>
+</div>
+<div class="guide-showcase-stage" data-guide-hero-stage data-hero="man">
+<div class="guide-showcase-glow" aria-hidden="true"></div>
+<picture class="guide-stage-still" data-guide-still="man">
+<source type="image/avif" srcset="/landing/hero-man.avif" />
+<img src="/landing/hero-man.webp" width="840" height="1120" alt="Wayfarer standing in warm storm light" decoding="async" />
+</picture>
+<picture class="guide-stage-still" data-guide-still="woman">
+<source type="image/avif" data-srcset="/landing/hero-woman.avif" />
+<img data-src="/landing/hero-woman.webp" width="840" height="1120" alt="Mage standing in warm storm light" decoding="async" />
+</picture>
+<video class="guide-stage-video" data-guide-video="man" muted loop playsinline disablepictureinpicture preload="none" width="840" height="1120" aria-hidden="true">
+<source data-src="/landing/hero-man.webm" type="video/webm; codecs=av01.0.05M.08" />
+<source data-src="/landing/hero-man.mp4" type="video/mp4" />
+</video>
+<video class="guide-stage-video" data-guide-video="woman" muted loop playsinline disablepictureinpicture preload="none" width="840" height="1120" aria-hidden="true">
+<source data-src="/landing/hero-woman.webm" type="video/webm; codecs=av01.0.05M.08" />
+<source data-src="/landing/hero-woman.mp4" type="video/mp4" />
+</video>
+<div class="guide-stage-pick" role="group" aria-label="Preview hero">
+<button type="button" class="guide-pick-btn" data-guide-pick="man" aria-pressed="true">Wayfarer</button>
+<button type="button" class="guide-pick-btn" data-guide-pick="woman" aria-pressed="false">Mage</button>
+</div>
+</div>
+</header>
+<section id="contents" aria-labelledby="contents-title">
+<h2 id="contents-title">In this guide</h2>
+<ul class="cards cards-wide"><li><a href="/guide/start/"><span class="card-name">Getting started</span><span class="card-line">The keys, the first ten minutes, flasks, the Hideout, the trader and the auction house.</span></a></li><li><a href="/guide/combat/"><span class="card-name">How combat works</span><span class="card-line">Damage, critical strikes, armour, resistances, stagger, experience, packs and the first boss.</span></a></li><li><a href="/guide/skills/"><span class="card-name">Skills</span><span class="card-line">Every skill: what it does, what it costs, how you get it and what changes it.</span></a></li><li><a href="/guide/tree/"><span class="card-name">The Skill Tree</span><span class="card-line">Points, the five paths, keystones, and what it costs to change your mind.</span></a></li><li><a href="/guide/items/"><span class="card-name">Items</span><span class="card-line">Slots, rarities, every rolled line, every weapon and the legendaries.</span></a></li><li><a href="/guide/builds/"><span class="card-name">Builds</span><span class="card-line">Five builds with routes and measured numbers, side by side.</span></a></li></ul>
+</section>
+<section id="builds" aria-labelledby="builds-title">
+<h2 id="builds-title">Builds</h2>
+<p>Not sure where to put your points? Pick the build that sounds like you and follow its route. <a href="/guide/builds/">Compare all five</a>.</p>
+<ul class="cards"><li><a href="/guide/builds/stormcaller/"><span class="card-kind">Staff and lightning · Storm Bolt</span><span class="card-name">Stormcaller</span><span class="card-line">For players who want to fight from a distance and let the lightning do the work.</span></a></li><li><a href="/guide/builds/bulwark/"><span class="card-kind">Heavy weapon and fire · Cleave</span><span class="card-name">Emberwarden</span><span class="card-line">For players who want a big weapon, heavy blows, and to walk out of every fight.</span></a></li><li><a href="/guide/builds/whirlwind/"><span class="card-kind">Blade and water · Millwheel</span><span class="card-name">Maelstrom</span><span class="card-line">For players who want to spin through a pack, drag it under and drink from the fight without stopping.</span></a></li><li><a href="/guide/builds/windrunner/"><span class="card-kind">Crossbow and shadow · Quarrel</span><span class="card-name">Nightshot</span><span class="card-line">For players who like to fight from range, step through the pack and shoot out of the shadow.</span></a></li><li><a href="/guide/builds/echo-weaver/"><span class="card-kind">Any weapon, struck twice · your main attack</span><span class="card-name">The Echo</span><span class="card-line">For players who want every blow to land twice, whatever they hold.</span></a></li></ul>
+</section>
+<section id="new-here" aria-labelledby="new-here-title">
+<h2 id="new-here-title">New to the game?</h2>
+<ul class="cards cards-wide"><li><a href="/guide/free-browser-action-rpg/"><span class="card-name">A free action RPG in your browser</span><span class="card-line">What is free, what you need, how to start and what is in the game.</span></a></li><li><a href="/guide/games-like-diablo/"><span class="card-name">A game like Diablo, in a browser tab</span><span class="card-line">What it shares with the genre, and how it compares with a game you install.</span></a></li><li><a href="/guide/play-with-friends/"><span class="card-name">Play with friends</span><span class="card-line">How the invite link works, and what changes in a party.</span></a></li><li><a href="/guide/play-on-phone/"><span class="card-name">Play on a phone</span><span class="card-line">Touch controls, what the phone needs and how to make it run better.</span></a></li></ul>
+</section>
+<section id="alpha" aria-labelledby="alpha-title">
+<h2 id="alpha-title">About this guide</h2>
+<p>The Lost Storm is in beta, and it changes often. This guide only describes what is in the game today. Every number, name, cost and route in it is read from the game when the site is built, so when the game changes, the guide changes with it.</p>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/start/"><span>Next</span>Getting started</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

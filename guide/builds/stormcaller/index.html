@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Stormcaller build · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="Stormcaller, a staff and lightning build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <link rel="canonical" href="https://theloststorm.com/guide/builds/stormcaller/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/builds/stormcaller/" />
+    <meta property="og:title" content="Stormcaller build · The Lost Storm guide" />
+    <meta property="og:description" content="Stormcaller, a staff and lightning build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stormcaller build · The Lost Storm guide" />
+    <meta name="twitter:description" content="Stormcaller, a staff and lightning build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Builds","item":"https://theloststorm.com/guide/builds/"},{"@type":"ListItem","position":4,"name":"Stormcaller","item":"https://theloststorm.com/guide/builds/stormcaller/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/builds/stormcaller/#article","headline":"Stormcaller build · The Lost Storm guide","description":"Stormcaller, a staff and lightning build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers.","url":"https://theloststorm.com/guide/builds/stormcaller/","mainEntityOfPage":"https://theloststorm.com/guide/builds/stormcaller/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}},{"@type":"FAQPage","@id":"https://theloststorm.com/guide/builds/stormcaller/#faq","url":"https://theloststorm.com/guide/builds/stormcaller/","mainEntity":[{"@type":"Question","name":"What weapon and Skill Tree paths does Stormcaller use?","acceptedAnswer":{"@type":"Answer","text":"Stormcaller focuses on staff and lightning. Its level 20 route allocates 42 places across The Gathering Storm (42)."}},{"@type":"Question","name":"What is the main skill and keystone for Stormcaller?","acceptedAnswer":{"@type":"Answer","text":"The build leans on Storm Bolt. Its keystone is Eye of the Storm (-25% Maximum Life, +35% damage for lightning skills, +15% area for lightning skills)."}},{"@type":"Question","name":"Which legendary should Stormcaller chase first?","acceptedAnswer":{"@type":"Answer","text":"Chase the Crown of the Struck Hour (head) first: Storm Bolt splits into a Forkline on its first hit. Every area can drop it. Most likely drop areas: The Columned Hall, the Storm Rim and the Inner Hall."}}]}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/" aria-current="page">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Build · Staff and lightning</p>
+<h1>Stormcaller</h1>
+<p class="lede">For players who want to fight from a distance and let the lightning do the work.</p>
+</header>
+<aside class="note">The game's balance has changed since these numbers were measured, so they show the game as it was, not as it is now. They are measured again after the changes settle.</aside><section id="glance" aria-labelledby="glance-title">
+<h2 id="glance-title">At a glance</h2>
+<dl class="glance"><div><dt>Paths</dt><dd>The Gathering Storm (42)</dd></div><div><dt>Main skill</dt><dd>Storm Bolt</dd></div><div><dt>Keystone</dt><dd>Eye of the Storm</dd></div><div><dt>Life at level 20</dt><dd>276 <span class="vs">(328 with no places taken)</span></dd></div><div><dt>Armour from the tree</dt><dd>5</dd></div><div><dt>Critical strike</dt><dd>13% chance, ×1.6 damage</dd></div><div><dt>Damage from the tree</dt><dd>+13%</dd></div><div><dt>Attack speed</dt><dd>×1</dd></div></dl>
+<p class="small">Life, armour and the rest are what the places on the route give a level 20 character with nothing equipped. Gear adds to all of them.</p>
+</section>
+<section id="signature" aria-labelledby="signature-title">
+<h2 id="signature-title">Weapons and the signature</h2>
+<p>Every skill on The Gathering Storm works with any weapon and is stronger with a staff in your hands: the Driftwood Staff, the Hexwood Staff, the Keeper&#39;s Rod, the Stormcaller&#39;s Stave, the Ashwood Stave, the Thunderwood Staff, the Deepwater Staff, the Brineheart Staff and the Thunderhead Stave. Its weapon damage lines answer only to that weapon.</p>
+<p>The signature of this build is Twice-Told Bolt: Storm Bolt happens twice: a moment after the bolt, its echo flies the same way again.</p>
+<ol class="signature-route"><li>Storm Bolt</li><li>Stormcaller&#39;s Focus</li><li>Static Hum</li><li>Forked Bolt</li><li>Quick Spark</li><li>Twice-Told Bolt</li></ol>
+<p>The shortest way there is these 6 places, in this order, with a staff worn and Storm Bolt on the bar. Then Storm Bolt becomes Twice-Told Bolt.</p>
+</section>
+<section id="plays" aria-labelledby="plays-title">
+<h2 id="plays-title">How it plays</h2>
+<p>The Stormcaller walks The Gathering Storm with a staff in your hands. Nearly every place on the path answers only while you hold one; with any other weapon its lightning places keep their life and mana and lose their damage. Your first point is Storm Bolt, and from then on it is the button you press.</p>
+<p>Forked Bolt soon makes each cast throw more bolts, and Squall comes early too: step into the pack and it forms around you, striking everything under it every half second while you keep casting.</p>
+<p>At level 4 Storm Lance changes Storm Bolt: one straight line of lightning that hits everything along it at once. At level 13 Twice-Told Bolt gives it a second form, a bolt whose echo flies the same way a moment later. Storm Bolt uses one of them at a time: choose which on that place's card on the Skill Tree, or right-click the skill on your bar (hold it on a phone).</p>
+<p>At level 11 you take Eye of the Storm. It costs 25% of your life and makes your lightning far stronger. Standing Storm comes at level 16: a storm around you that heals you for every enemy it strikes, for the moments the pack does reach you. Static Step follows, so your roll comes back sooner and carries you further.</p>
+</section>
+<section id="route" aria-labelledby="route-title">
+<h2 id="route-title">The route</h2>
+<p>Take the places in this order. Two points come with every level after the first, and the first two come early in the Hall of Time, so the list says the level at which you can afford each place. It runs to level 20, where the Hall of Time stops growing harder.</p>
+<figure class="tree"><img class="tree-picture" src="/guide/trees/stormcaller.svg" alt="The Stormcaller route on the Skill Tree" width="1356" height="1282" loading="lazy" decoding="async" /><figcaption>Filled places are on the route. The numbers mark the notables and keystones in the order you reach them.</figcaption></figure>
+<ol class="route">
+<li class="notable" style="--tint:#86c8f0"><span class="at-level">Level 1</span><span class="step">1</span><span class="what"><b>Storm Bolt</b> <span class="tag notable">Notable</span><span class="does">A bolt of lightning that passes through the first enemy it hits.</span><span class="why">Your first point, and your main skill from now on.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">2</span><span class="what"><b>Stormcaller&#39;s Focus</b> <span class="tag notable">Notable</span><span class="does">+25 Maximum Mana, +2 Mana Regenerated per Second.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">3</span><span class="what"><b>Static Hum</b> <span class="does">+10 Maximum Mana, +10% damage for lightning skills.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">4</span><span class="what"><b>Forked Bolt</b> <span class="tag notable">Notable</span><span class="does">+2 bolts for Storm Bolt, +1 pierce for Storm Bolt.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="at-level">Level 2</span><span class="step">5</span><span class="what"><b>Squall</b> <span class="tag notable">Notable</span><span class="does">A storm forms where you stand and strikes everything under it every half second.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">6</span><span class="what"><b>Charged Air</b> <span class="does">+14% damage for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 3</span><span class="step">7</span><span class="what"><b>Wider Sky</b> <span class="does">+8% area for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">8</span><span class="what"><b>Quick Spark</b> <span class="does">+0.6 Mana Regenerated per Second, -4% cooldown for lightning skills.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="at-level">Level 4</span><span class="step">9</span><span class="what"><b>Storm Lance</b> <span class="tag notable">Notable</span><span class="does">Storm Bolt becomes a lance: one straight line of lightning that strikes everything along it at once.</span><span class="why">The build starts here.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">10</span><span class="what"><b>Bright Arc</b> <span class="does">+1.5% Critical Strike Chance, +8% damage for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 5</span><span class="step">11</span><span class="what"><b>Static Hum</b> <span class="does">+10 Maximum Mana, +10% damage for lightning skills.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">12</span><span class="what"><b>Thunder in the Bones</b> <span class="tag notable">Notable</span><span class="does">+15 Maximum Mana, +15% damage for lightning skills, +20% area for Static Field.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 6</span><span class="step">13</span><span class="what"><b>Charged Air</b> <span class="does">+14% damage for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">14</span><span class="what"><b>Wider Sky</b> <span class="does">+8% area for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 7</span><span class="step">15</span><span class="what"><b>Quick Spark</b> <span class="does">+0.6 Mana Regenerated per Second, -4% cooldown for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">16</span><span class="what"><b>Bright Arc</b> <span class="does">+1.5% Critical Strike Chance, +8% damage for lightning skills.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="at-level">Level 8</span><span class="step">17</span><span class="what"><b>Rolling Thunder</b> <span class="tag notable">Notable</span><span class="does">+35% area for Thunderclap, +50% knockback for Thunderclap, -25% cooldown for Thunderclap.</span><span class="why">This one changes Thunderclap, which this build does not have. The route passes through it on the way to the keystone.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">18</span><span class="what"><b>Long Reach</b> <span class="does">+10% range for bolt skills, +10% damage for bolt skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 9</span><span class="step">19</span><span class="what"><b>Static Hum</b> <span class="does">+10 Maximum Mana, +10% damage for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">20</span><span class="what"><b>Deep Well</b> <span class="does">+10 Maximum Mana, +0.6 Mana Regeneration.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 10</span><span class="step">21</span><span class="what"><b>Sharp Air</b> <span class="does">+2% Critical Strike Chance.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">22</span><span class="what"><b>Grounded</b> <span class="does">+12 Maximum Life.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 11</span><span class="step">23</span><span class="what"><b>Wide Sky</b> <span class="does">+8% area for lightning skills.</span></span></li>
+<li class="keystone" style="--tint:#86c8f0"><span class="step">24</span><span class="what"><b>Eye of the Storm</b> <span class="tag keystone">Keystone</span><span class="does">-25% Maximum Life, +35% damage for lightning skills, +15% area for lightning skills.</span><span class="why">This is where you give up 25% of your life for a lot more lightning damage.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 12</span><span class="step">25</span><span class="what"><b>Crossing</b> <span class="does">+6 Maximum Life, +6 Maximum Mana.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">26</span><span class="what"><b>Long Squall</b> <span class="tag notable">Notable</span><span class="does">+50% duration for Squall, +15% area for Squall, +30% damage for Squall.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="at-level">Level 13</span><span class="step">27</span><span class="what"><b>Twice-Told Bolt</b> <span class="tag notable">Notable</span><span class="does">Storm Bolt happens twice: a moment after the bolt, its echo flies the same way again.</span><span class="why">A second form for Storm Bolt. Choose which one it uses on this place's card.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">28</span><span class="what"><b>Charged</b> <span class="does">+12% damage for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 14</span><span class="step">29</span><span class="what"><b>Sharp Air</b> <span class="does">+1.5% Critical Strike Chance, +8% damage for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">30</span><span class="what"><b>Meeting of Winds</b> <span class="does">+5% Damage, +5 Armour.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="at-level">Level 15</span><span class="step">31</span><span class="what"><b>Gathering Squall</b> <span class="tag notable">Notable</span><span class="does">+25% damage for Squall, -20% mana cost for Squall.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">32</span><span class="what"><b>Overcharge</b> <span class="tag notable">Notable</span><span class="does">+15% damage for Storm Bolt, +15% range for Storm Bolt.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 16</span><span class="step">33</span><span class="what"><b>Long Reach</b> <span class="does">+10% range for bolt skills, +10% damage for bolt skills.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">34</span><span class="what"><b>Standing Storm</b> <span class="tag notable">Notable</span><span class="does">Learn Standing Storm: a storm stays around you, striking everything close every half second and healing you for each enemy it strikes.</span><span class="why">A storm around you that heals you while it strikes.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="at-level">Level 17</span><span class="step">35</span><span class="what"><b>Static Step</b> <span class="tag notable">Notable</span><span class="does">Dodge Roll recharges 25% sooner and carries you 20% further.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">36</span><span class="what"><b>Deep Well</b> <span class="does">+10 Maximum Mana, +0.6 Mana Regeneration.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 18</span><span class="step">37</span><span class="what"><b>Far Crossing</b> <span class="does">+8% Damage, +10 Maximum Life.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">38</span><span class="what"><b>Stormbound</b> <span class="tag notable">Notable</span><span class="does">+25% area for Standing Storm, +50% duration for Standing Storm, +30% damage for Standing Storm.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 19</span><span class="step">39</span><span class="what"><b>Wide Sky</b> <span class="does">+8% area for lightning skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">40</span><span class="what"><b>Grounded</b> <span class="does">+12 Maximum Life.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 20</span><span class="step">41</span><span class="what"><b>Charged</b> <span class="does">+10% damage for lightning skills.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">42</span><span class="what"><b>Live Air</b> <span class="tag notable">Notable</span><span class="does">Standing Storm heals 2 more life for each enemy it strikes, lightning skills recharge 8% sooner.</span></span></li>
+</ol>
+<p>Past level 20 the points keep coming. The route goes on with Quick Hands, Quick Hands, High Voltage and Grounded. More lightning and more mana, all still on the staff.</p>
+</section>
+<section id="lean" aria-labelledby="lean-title">
+<h2 id="lean-title">Lean on Storm Bolt</h2>
+<p>Storm Bolt costs a little mana every cast. Mana is your limit, not waiting. The places on the route that add mana are there for this, and so is the mana flask on 2.</p>
+<p>Your skills still add your weapon's damage, so a staff with more damage helps. A staff that adds mana helps more early on.</p>
+<p>Take Storm Lance for packs that come at you in a line, and Twice-Told Bolt for a single big enemy. You can switch between them whenever you like, for nothing.</p>
+</section>
+<section id="legendaries" aria-labelledby="legendaries-title">
+<h2 id="legendaries-title">Legendaries</h2>
+<p>About one drop in 197 is a legendary, and you can wear 6 at once. These are the ones made for this build. Each is good worn alone, and together they change how the build plays.</p>
+<p>Every area drops every legendary. The last column says where each is most likely: those areas drop its kind more often.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Item</th><th scope="col" class="num">Slot</th><th scope="col" class="num">Power</th><th scope="col" class="num">What it changes</th><th scope="col" class="num">Most likely in</th></tr></thead>
+<tbody>
+<tr><th scope="row"><b>Crown of the Struck Hour</b></th><td class="num">Head</td><td class="num">Storm Bolt splits into a Forkline on its first hit.</td><td class="num">Every Storm Bolt becomes two: the bolt, and a Forkline from the first enemy it hits.</td><td class="num">The Columned Hall, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Lantern of Second Sounds</b></th><td class="num">Charm</td><td class="num">Lightning chains +2. Each hop hits harder instead of weaker.</td><td class="num">Lightning reaches deeper into a pack and lands its hardest blow on the last enemy, not the first.</td><td class="num">The Columned Hall, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Rainmaker</b></th><td class="num">Weapon</td><td class="num">Every Squall you call also breaks over you, and area skills last 20% longer.</td><td class="num">Every Squall you drop breaks over you as well, so the storm comes with you, and every area you leave lasts longer.</td><td class="num">The Columned Hall, the Shared Threshold, the Storm Rim, the First Margin and the Inner Hall</td></tr>
+</tbody></table></div>
+<p>Chase the Crown of the Struck Hour first. Storm Bolt is the button you press most, and the Crown turns every one of them into a Forkline as well.</p>
+</section>
+<section id="gear" aria-labelledby="gear-title">
+<h2 id="gear-title">Gear</h2>
+<div class="two"><div><h3>Look for</h3><ul>
+<li>A staff: the Driftwood Staff, the Hexwood Staff, the Keeper&#39;s Rod, the Stormcaller&#39;s Stave, the Ashwood Stave, the Thunderwood Staff, the Deepwater Staff, the Brineheart Staff and the Thunderhead Stave. The ones that add mana help most: the Hexwood Staff, the Keeper&#39;s Rod, the Stormcaller&#39;s Stave, the Ashwood Stave, the Thunderwood Staff, the Deepwater Staff, the Brineheart Staff and the Thunderhead Stave.</li>
+<li><b>Brimming</b>: +6 to 14 Maximum Mana, more on higher-level items (weapon, head, chest and charm)</li>
+<li><b>Clear</b>: +0.4 to 1 Mana Regenerated per Second, more on higher-level items (weapon, head, chest and charm)</li>
+<li><b>Honed</b>: +5% to 10% Damage, more on higher-level items (weapon, hands and charm)</li>
+<li><b>Hale</b>: +8 to 16 Maximum Life, more on higher-level items (head, chest, hands, legs, feet and charm)</li>
+<li><b>Grounded</b>: +5% to 10% Storm Resistance, more on higher-level items (head, chest, hands, legs, feet and charm)</li>
+</ul></div><div><h3>Avoid</h3><ul>
+<li>Any weapon that is not a staff. Storm Bolt still casts, and Storm Lance still changes it, but The Gathering Storm stops adding its damage, Twice-Told Bolt stops changing it, and the Skill Tree shows those lines struck through.</li>
+<li>Attack speed on gear. Your spells do not cast faster for it.</li>
+<li>Standing in the pack. Storm Lance is a line: step back so the enemies come at you along it.</li>
+</ul></div></div>
+</section>
+<section id="strengths" aria-labelledby="strengths-title">
+<h2 id="strengths-title">Strengths and weak spots</h2>
+<div class="two"><div><h3>Strong at</h3><ul>
+<li>Packs that come at you from one side. Storm Lance hits the whole line.</li>
+<li>The boss once the build comes together. At level 15 it was the fastest build to win.</li>
+</ul></div><div><h3>Weak at</h3><ul>
+<li>Running out of mana in a long fight. Drink the mana flask before you are empty, not after.</li>
+<li>Being caught. With Eye of the Storm taken you have little life. Played carelessly it won 100% of its fights with the boss at level 10.</li>
+<li>Enemies all around you at once. Step out so they are on one side again.</li>
+</ul></div></div>
+</section>
+
+<section id="numbers" aria-labelledby="numbers-title">
+<h2 id="numbers-title">Measured</h2>
+<p>Played steadily, this build reached level 20 in about 1 h 10 min of play and died 0.7 times an hour. Played carelessly it died 13 times an hour and won 100% of its fights with the boss at level 10.</p>
+<div class="charts">
+<figure class="bars">
+<figcaption><b>Time to level 15</b> <span>shorter is faster</span></figcaption>
+<ul><li class="here"><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:84%"></span></span><span class="bar-value">43 min</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:85%"></span></span><span class="bar-value">43 min</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:98%"></span></span><span class="bar-value">50 min</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">51 min</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:79%"></span></span><span class="bar-value">41 min</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10</b> <span>seconds to win, shorter is better</span></figcaption>
+<ul><li class="here"><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:39%"></span></span><span class="bar-value">22 s</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:68%"></span></span><span class="bar-value">39 s</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">57 s</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:51%"></span></span><span class="bar-value">29 s</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">27 s</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10, played carelessly</b> <span>share of fights won</span></figcaption>
+<ul><li class="here"><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">90%</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:83%"></span></span><span class="bar-value">83%</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:33%"></span></span><span class="bar-value">33%</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>Deaths an hour, played carelessly</b> <span>fewer is safer</span></figcaption>
+<ul><li class="here"><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">13</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:19%"></span></span><span class="bar-value">5.2</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:37%"></span></span><span class="bar-value">10.2</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">27.9</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">25</span></li></ul>
+</figure>
+</div>
+<div class="table wide"><table><thead><tr><th scope="col">Build</th><th scope="col" class="num">Level 10</th><th scope="col" class="num">Level 15</th><th scope="col" class="num">Level 20</th><th scope="col" class="num">Kills a minute</th><th scope="col" class="num">Boss at 10</th><th scope="col" class="num">Boss at 10, careless</th><th scope="col" class="num">Deaths an hour, careless</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="/guide/builds/stormcaller/">Stormcaller</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 10 min</td><td class="num">5.2</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 42% life left</td><td class="num">13</td></tr>
+<tr><th scope="row"><a href="/guide/builds/bulwark/">Emberwarden</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 15 min</td><td class="num">4.9</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 84% life left</td><td class="num">5.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/whirlwind/">Maelstrom</a></th><td class="num">25 min</td><td class="num">50 min</td><td class="num">1 h 29 min</td><td class="num">4.1</td><td class="num">100% won, 89% life left</td><td class="num">90% won, 35% life left</td><td class="num">10.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/windrunner/">Nightshot</a></th><td class="num">28 min</td><td class="num">51 min</td><td class="num">1 h 25 min</td><td class="num">4.4</td><td class="num">67% won, 87% life left</td><td class="num">83% won, 51% life left</td><td class="num">27.9</td></tr>
+<tr><th scope="row"><a href="/guide/builds/echo-weaver/">The Echo</a></th><td class="num">22 min</td><td class="num">41 min</td><td class="num">1 h 13 min (75% of runs)</td><td class="num">4.8</td><td class="num">100% won, 100% life left</td><td class="num">33% won, 28% life left</td><td class="num">25</td></tr>
+</tbody></table></div>
+<p>These numbers come from the game's own rules, played by a simulated player 4 times per build from a fresh character. The steady player steps out of attacks it can see coming, drinks a life flask at 30% life and never rolls. The careless player never steps out of anything, drinks a life flask at 15% life and never rolls. Both follow the route on the page and wear whatever raises their damage and toughness most.</p>
+<p>A simulated player walks straight to the next fight and never stops to read an item, so a person takes longer to reach each level. Compare the builds with each other, not with your own clock.</p>
+<p>They were measured on balance 28ecc70fb41f3cb3. The game is now at balance 4a7f20f2ff16086a.</p>
+</section>
+<section id="questions" aria-labelledby="questions-title">
+<h2 id="questions-title">Questions</h2>
+<div class="guide-questions"><div><h3>What weapon and Skill Tree paths does Stormcaller use?</h3>
+<p>Stormcaller focuses on staff and lightning. Its level 20 route allocates 42 places across The Gathering Storm (42).</p></div>
+<div><h3>What is the main skill and keystone for Stormcaller?</h3>
+<p>The build leans on Storm Bolt. Its keystone is Eye of the Storm (-25% Maximum Life, +35% damage for lightning skills, +15% area for lightning skills).</p></div>
+<div><h3>Which legendary should Stormcaller chase first?</h3>
+<p>Chase the Crown of the Struck Hour (head) first: Storm Bolt splits into a Forkline on its first hit. Every area can drop it. Most likely drop areas: The Columned Hall, the Storm Rim and the Inner Hall.</p></div></div>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/builds/bulwark/"><span>Next</span>Emberwarden</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

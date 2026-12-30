@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Maelstrom build · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="Maelstrom, a blade and water build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <link rel="canonical" href="https://theloststorm.com/guide/builds/whirlwind/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/builds/whirlwind/" />
+    <meta property="og:title" content="Maelstrom build · The Lost Storm guide" />
+    <meta property="og:description" content="Maelstrom, a blade and water build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Maelstrom build · The Lost Storm guide" />
+    <meta name="twitter:description" content="Maelstrom, a blade and water build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Builds","item":"https://theloststorm.com/guide/builds/"},{"@type":"ListItem","position":4,"name":"Maelstrom","item":"https://theloststorm.com/guide/builds/whirlwind/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/builds/whirlwind/#article","headline":"Maelstrom build · The Lost Storm guide","description":"Maelstrom, a blade and water build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers.","url":"https://theloststorm.com/guide/builds/whirlwind/","mainEntityOfPage":"https://theloststorm.com/guide/builds/whirlwind/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}},{"@type":"FAQPage","@id":"https://theloststorm.com/guide/builds/whirlwind/#faq","url":"https://theloststorm.com/guide/builds/whirlwind/","mainEntity":[{"@type":"Question","name":"What weapon and Skill Tree paths does Maelstrom use?","acceptedAnswer":{"@type":"Answer","text":"Maelstrom focuses on blade and water. Its level 20 route allocates 42 places across The Turning Tide (30), The Long Shadow (4), The Gathering Storm (4) and The Echo (4)."}},{"@type":"Question","name":"What is the main skill and keystone for Maelstrom?","acceptedAnswer":{"@type":"Answer","text":"The build leans on Millwheel. Its keystone is Edge Without Rest (+40% Critical Strike Multiplier, -30% Maximum Life, +40% damage for weapon skills)."}},{"@type":"Question","name":"Which legendary should Maelstrom chase first?","acceptedAnswer":{"@type":"Answer","text":"Chase The Millwheel (weapon) first: Cleave becomes the Millwheel: hold it to keep turning as you run, and every enemy struck builds momentum. Every area can drop it. Most likely drop areas: Hourfall Caves, the Lava Depths, the Shared Threshold, the Uncounted Shore and the Inner Hall."}}]}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/" aria-current="page">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Build · Blade and water</p>
+<h1>Maelstrom</h1>
+<p class="lede">For players who want to spin through a pack, drag it under and drink from the fight without stopping.</p>
+</header>
+<aside class="note">The game's balance has changed since these numbers were measured, so they show the game as it was, not as it is now. They are measured again after the changes settle.</aside><section id="glance" aria-labelledby="glance-title">
+<h2 id="glance-title">At a glance</h2>
+<dl class="glance"><div><dt>Paths</dt><dd>The Turning Tide (30), The Long Shadow (4), The Gathering Storm (4) and The Echo (4)</dd></div><div><dt>Main skill</dt><dd>Millwheel</dd></div><div><dt>Keystone</dt><dd>Edge Without Rest</dd></div><div><dt>Life at level 20</dt><dd>256 <span class="vs">(328 with no places taken)</span></dd></div><div><dt>Armour from the tree</dt><dd>15</dd></div><div><dt>Critical strike</dt><dd>17% chance, ×2.64 damage</dd></div><div><dt>Damage from the tree</dt><dd>+81%</dd></div><div><dt>Attack speed</dt><dd>×1.18</dd></div></dl>
+<p class="small">Life, armour and the rest are what the places on the route give a level 20 character with nothing equipped. Gear adds to all of them.</p>
+</section>
+<section id="signature" aria-labelledby="signature-title">
+<h2 id="signature-title">Weapons and the signature</h2>
+<p>Every skill on The Turning Tide works with any weapon and is stronger with a blade in your hands: the Warden&#39;s Shortsword, the Stormsteel Sword, the Woodsman&#39;s Hatchet, the Skinning Knife, the Tidecut Sabre, the Bearded Axe, the Warden&#39;s Broadsword, the Courier&#39;s Dirk, the Stormglass Longsword, the Windcutter, the Gullwing Blade, the Deepcut Sabre, the Ridgecleaver and the Squallglass Longsword. Its weapon damage lines answer only to that weapon.</p>
+<p>The signature of this build is Endless Turn: Whirling Cleave becomes the Millwheel: it keeps turning while you hold it and carries you as you run. Every enemy struck builds momentum: faster turns, a wider reach, and nothing knocks you off your feet.</p>
+<ol class="signature-route"><li>Thunderhead</li><li>Heavy Hands</li><li>Keen Edge</li><li>Whetstone</li><li>Follow Through</li><li>Whirling Cleave</li><li>Endless Turn</li></ol>
+<p>The shortest way there is these 7 places, in this order, with a blade worn and Cleave on the bar. Then Cleave becomes Millwheel.</p>
+</section>
+<section id="plays" aria-labelledby="plays-title">
+<h2 id="plays-title">How it plays</h2>
+<p>The Maelstrom walks The Turning Tide with a blade in your hands: the spin and the skills around it are stronger while you hold one. At level 2 Whirling Cleave turns Cleave into a full turn that strikes everything around you. At level 3 Endless Turn turns that into the Millwheel: hold it and you keep turning while you run.</p>
+<p>Every enemy the Millwheel strikes builds momentum: you turn faster, reach wider and nothing knocks you off your feet. Millstone, right after, lets the momentum climb higher and more than doubles the share of its damage that comes back as life, so spinning through a pack keeps you standing.</p>
+<p>At level 4 you learn Undertow: a whirlpool where you aim that drags the pack together, so one turn strikes all of it.</p>
+<p>At level 4 your roll becomes Riptide: a longer roll that leaves a rip current where you land and drags the pack in after you. At level 5 you learn Millrace: let go of the Millwheel and throw its momentum out as one wave that crashes through the pack, harder, wider and farther the more you held, and stuns everything it strikes for longer the more you held. Throw it into the pack, then spin through it while it stands still. From then on every four enemies the Millwheel strikes put a charge back in each flask.</p>
+<p>Long Wake at level 11 holds your momentum longer after the last hit, so it carries from one pack to the next. It sits past Racing Cloud, a crossbow place: with a blade that one gives only its movement speed, and the route takes it for what lies beyond.</p>
+<p>At level 16 the route crosses into The Echo for Echoes. A held spin does not echo; it hits harder instead, every turn.</p>
+</section>
+<section id="route" aria-labelledby="route-title">
+<h2 id="route-title">The route</h2>
+<p>Take the places in this order. Two points come with every level after the first, and the first two come early in the Hall of Time, so the list says the level at which you can afford each place. It runs to level 20, where the Hall of Time stops growing harder.</p>
+<figure class="tree"><img class="tree-picture" src="/guide/trees/whirlwind.svg" alt="The Maelstrom route on the Skill Tree" width="1356" height="1282" loading="lazy" decoding="async" /><figcaption>Filled places are on the route. The numbers mark the notables and keystones in the order you reach them.</figcaption></figure>
+<ol class="route">
+<li class="notable" style="--tint:#7ab6d4"><span class="at-level">Level 1</span><span class="step">1</span><span class="what"><b>Thunderhead</b> <span class="tag notable">Notable</span><span class="does">Hold to charge, release to strike. The longer you hold, the harder and wider it lands.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="step">2</span><span class="what"><b>Heavy Hands</b> <span class="tag notable">Notable</span><span class="does">+20% Damage.</span><span class="why">The single biggest damage place early.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">3</span><span class="what"><b>Keen Edge</b> <span class="does">+6% Damage.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="step">4</span><span class="what"><b>Whetstone</b> <span class="tag notable">Notable</span><span class="does">+8% Damage, +6% Critical Strike Chance.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="at-level">Level 2</span><span class="step">5</span><span class="what"><b>Follow Through</b> <span class="does">+12% knockback for weapon skills, +10% stagger for weapon skills, +4% damage for weapon skills.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="step">6</span><span class="what"><b>Whirling Cleave</b> <span class="tag notable">Notable</span><span class="does">Cleave becomes a full turn: it strikes all around you, but no longer builds to an overhead blow. With a crossbow, Quarrel looses a fan of bolts.</span><span class="why">The build starts here.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="at-level">Level 3</span><span class="step">7</span><span class="what"><b>Endless Turn</b> <span class="tag notable">Notable</span><span class="does">Whirling Cleave becomes the Millwheel: it keeps turning while you hold it and carries you as you run. Every enemy struck builds momentum: faster turns, a wider reach, and nothing knocks you off your feet.</span><span class="why">Your turn becomes the Millwheel.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="step">8</span><span class="what"><b>Millstone</b> <span class="tag notable">Notable</span><span class="does">+50% momentum cap for the Millwheel, and 4% more of the Millwheel&#39;s damage comes back as life (5% in all).</span><span class="why">More momentum, and more of its damage back as life.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="at-level">Level 4</span><span class="step">9</span><span class="what"><b>Undertow</b> <span class="tag notable">Notable</span><span class="does">Learn Undertow: a whirlpool where you aim drags enemies together, then pulls them under.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="step">10</span><span class="what"><b>Riptide</b> <span class="tag notable">Notable</span><span class="does">Dodge Roll becomes Riptide: a longer roll that leaves a rip current where you land, dragging enemies in after you. +6% Movement Speed.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="at-level">Level 5</span><span class="step">11</span><span class="what"><b>Millrace</b> <span class="tag notable">Notable</span><span class="does">Learn Millrace: throw a wave of water that crashes through everything in its way and spends the Millwheel&#39;s momentum, harder, wider and farther the more you hold. Every 4 enemies your spin strikes give each flask 1 charge, at most once every half second. +60% momentum grace for the Millwheel.</span><span class="why">Let go of the Millwheel and spend its momentum in one wave that stuns the pack.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">12</span><span class="what"><b>Keen Edge</b> <span class="does">+6% Damage, +4% damage for weapon skills.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="at-level">Level 6</span><span class="step">13</span><span class="what"><b>Unbroken Rhythm</b> <span class="tag notable">Notable</span><span class="does">+10% Attack Speed, -20% mana cost for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">14</span><span class="what"><b>Sharp Eye</b> <span class="does">+2.5% Critical Strike Chance.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="at-level">Level 7</span><span class="step">15</span><span class="what"><b>Far Crossing</b> <span class="does">+8% Damage, +10 Maximum Life.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">16</span><span class="what"><b>Second Breath</b> <span class="does">-6% cooldown for movement skills, +4% Damage.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 8</span><span class="step">17</span><span class="what"><b>Far Step</b> <span class="does">+12 Maximum Life, +8% range for movement skills, +3% damage for crossbow shots.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">18</span><span class="what"><b>Racing Cloud</b> <span class="tag notable">Notable</span><span class="does">+8% Attack Speed, +6% Movement Speed.</span><span class="why">A crossbow place: with a blade it gives only its movement speed. It leads to the next one.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="at-level">Level 9</span><span class="step">19</span><span class="what"><b>Long Swing</b> <span class="does">+6% area for weapon skills, +4% damage for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">20</span><span class="what"><b>Keen Edge</b> <span class="does">+6% Damage, +4% damage for weapon skills.</span></span></li>
+<li class="keystone" style="--tint:#7ab6d4"><span class="at-level">Level 10</span><span class="step">21</span><span class="what"><b>Edge Without Rest</b> <span class="tag keystone">Keystone</span><span class="does">+40% Critical Strike Multiplier, -30% Maximum Life, +40% damage for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">22</span><span class="what"><b>Weighted Grip</b> <span class="does">+1 Minimum Damage, +1 Maximum Damage, +4% damage for weapon skills.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 11</span><span class="step">23</span><span class="what"><b>Long Wake</b> <span class="tag notable">Notable</span><span class="does">The Millwheel holds its momentum 60% longer after the last hit, +6% Movement Speed.</span><span class="why">Momentum that lasts from one pack to the next.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="step">24</span><span class="what"><b>Deep Water</b> <span class="tag notable">Notable</span><span class="does">+25% area and +25% range for Millrace, +2 Life for every enemy it strikes.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="at-level">Level 12</span><span class="step">25</span><span class="what"><b>Drag of the Deep</b> <span class="tag notable">Notable</span><span class="does">+25% area for Undertow, +30% stagger for Undertow.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">26</span><span class="what"><b>Cruel Line</b> <span class="does">+12% Critical Strike Multiplier, +4% damage for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="at-level">Level 13</span><span class="step">27</span><span class="what"><b>Long Swing</b> <span class="does">+6% area for weapon skills, +4% damage for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">28</span><span class="what"><b>Follow Through</b> <span class="does">+12% knockback for weapon skills, +10% stagger for weapon skills, +4% damage for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="at-level">Level 14</span><span class="step">29</span><span class="what"><b>Cruel Line</b> <span class="does">+12% Critical Strike Multiplier, +4% damage for weapon skills.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="step">30</span><span class="what"><b>Headsman</b> <span class="tag notable">Notable</span><span class="does">+40% Critical Strike Multiplier, +25% damage for Thunderhead.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 15</span><span class="step">31</span><span class="what"><b>Meeting of Winds</b> <span class="does">+5% Damage, +5 Armour.</span></span></li>
+<li class="notable" style="--tint:#86c8f0"><span class="step">32</span><span class="what"><b>Storm Lance</b> <span class="tag notable">Notable</span><span class="does">Storm Bolt becomes a lance: one straight line of lightning that strikes everything along it at once.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 16</span><span class="step">33</span><span class="what"><b>Meeting of Winds</b> <span class="does">+5% Damage, +5 Armour.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="step">34</span><span class="what"><b>Echoes</b> <span class="tag notable">Notable</span><span class="does">Your main attack happens twice: a moment after it lands, its echo strikes the same way again for 50% of the damage. A held spin does not echo: it hits 25% harder instead.</span><span class="why">The held spin does not echo: it hits harder instead.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="at-level">Level 17</span><span class="step">35</span><span class="what"><b>Sharp Eye</b> <span class="does">+2.5% Critical Strike Chance, +4% damage for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">36</span><span class="what"><b>Weighted Grip</b> <span class="does">+1 Minimum Damage, +1 Maximum Damage, +4% damage for weapon skills.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="at-level">Level 18</span><span class="step">37</span><span class="what"><b>Far Crossing</b> <span class="does">+8% Damage, +10 Maximum Life.</span></span></li>
+<li class="minor" style="--tint:#7ab6d4"><span class="step">38</span><span class="what"><b>Meeting of Winds</b> <span class="does">+5% Damage, +5 Armour.</span></span></li>
+<li class="notable" style="--tint:#7ab6d4"><span class="at-level">Level 19</span><span class="step">39</span><span class="what"><b>Thunder Leap</b> <span class="tag notable">Notable</span><span class="does">Thunderhead becomes a leap: you come down where you aim and the storm comes down with you.</span></span></li>
+<li class="minor" style="--tint:#86c8f0"><span class="step">40</span><span class="what"><b>Crossing</b> <span class="does">+6 Maximum Life, +6 Maximum Mana.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 20</span><span class="step">41</span><span class="what"><b>Held Moment</b> <span class="does">-6% cooldown for Held Breath.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="step">42</span><span class="what"><b>Lingering</b> <span class="does">+10% duration for area skills.</span></span></li>
+</ol>
+<p>Past level 20 the points keep coming. The route goes on with Lingering, Static Hum, Shadow Step and The First Echo. More damage and more ways to move.</p>
+</section>
+<section id="lean" aria-labelledby="lean-title">
+<h2 id="lean-title">Lean on Millwheel</h2>
+<p>The Millwheel is the button you hold. Each hit gives back a little mana and turning through empty air only spends it, so keep it turning through enemies, not between them.</p>
+<p>Because it swings your weapon, your weapon's damage is most of your damage. Every place on the route that says "weapon skills", "Damage" or "Attack Speed" makes each turn hit harder or come sooner.</p>
+<p>The Millwheel, a legendary blade, makes Cleave the Millwheel by itself, long before Endless Turn. It is a blade, so every place on The Turning Tide still counts with it in hand.</p>
+</section>
+<section id="legendaries" aria-labelledby="legendaries-title">
+<h2 id="legendaries-title">Legendaries</h2>
+<p>About one drop in 197 is a legendary, and you can wear 6 at once. These are the ones made for this build. Each is good worn alone, and together they change how the build plays.</p>
+<p>Every area drops every legendary. The last column says where each is most likely: those areas drop its kind more often.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Item</th><th scope="col" class="num">Slot</th><th scope="col" class="num">Power</th><th scope="col" class="num">What it changes</th><th scope="col" class="num">Most likely in</th></tr></thead>
+<tbody>
+<tr><th scope="row"><b>The Millwheel</b></th><td class="num">Weapon</td><td class="num">Cleave becomes the Millwheel: hold it to keep turning as you run, and every enemy struck builds momentum.</td><td class="num">Cleave becomes a spin you hold while you run, so you never stop to swing.</td><td class="num">Hourfall Caves, the Lava Depths, the Shared Threshold, the Uncounted Shore and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Gyre-Stitched Breeches</b></th><td class="num">Legs</td><td class="num">While spinning you pull enemies in, and every third turn lets out a Thunderclap.</td><td class="num">The spin drags the pack into it, and every third turn throws a Thunderclap from the middle.</td><td class="num">Hourfall Caves, the Lava Depths and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Grinder&#39;s Bracers</b></th><td class="num">Hands</td><td class="num">Each enemy a Cleave form hits gives +3% attack speed and +2% damage for 3 s (stacks 10).</td><td class="num">The more enemies you are cutting, the faster and harder you hit.</td><td class="num">Hourfall Caves, the Lava Depths and the Inner Hall</td></tr>
+</tbody></table></div>
+<p>Chase The Millwheel first. The other two work with Whirling Cleave too, but the Millwheel is the spin they were made for: it keeps turning while you hold it and have mana. After the opening turn, faster spins cost less per turn. Hits and kills reduce the drain, and mana regeneration is limited to 5 per second while spinning.</p>
+</section>
+<section id="gear" aria-labelledby="gear-title">
+<h2 id="gear-title">Gear</h2>
+<div class="two"><div><h3>Look for</h3><ul>
+<li>A blade with more damage that does not swing slower: the Warden&#39;s Shortsword, the Stormsteel Sword, the Woodsman&#39;s Hatchet, the Skinning Knife, the Tidecut Sabre, the Bearded Axe, the Warden&#39;s Broadsword, the Courier&#39;s Dirk, the Stormglass Longsword, the Windcutter, the Gullwing Blade, the Deepcut Sabre, the Ridgecleaver and the Squallglass Longsword. Read the damage range first.</li>
+<li><b>Quick</b>: +4% to 8% Attack Speed, more on higher-level items (weapon, hands and charm)</li>
+<li><b>Honed</b>: +5% to 10% Damage, more on higher-level items (weapon, hands and charm)</li>
+<li><b>Fleet</b>: +3% to 6% more Movement Speed, more on higher-level items (legs and feet)</li>
+<li><b>Hale</b>: +8 to 16 Maximum Life, more on higher-level items (head, chest, hands, legs, feet and charm)</li>
+<li><b>Jagged</b>: +2 to 5 Maximum Damage, more on higher-level items (weapon)</li>
+</ul></div><div><h3>Avoid</h3><ul>
+<li>Any weapon that is not a blade. With a heavy weapon, a staff or a crossbow, Cleave stops turning, the Millwheel is gone, and The Turning Tide keeps Undertow, Millrace, its life and its speed but none of its weapon damage.</li>
+<li>Stopping. Momentum fades a moment after the last hit, and a turn that starts cold is a slow one.</li>
+</ul></div></div>
+</section>
+<section id="strengths" aria-labelledby="strengths-title">
+<h2 id="strengths-title">Strengths and weak spots</h2>
+<div class="two"><div><h3>Strong at</h3><ul>
+<li>Crowds. Every turn hits everything around you, and the more it hits the faster it turns.</li>
+<li>Levelling. It was the fourth fastest build to reach level 15.</li>
+<li>Moving. You keep turning while you run, so the pack and the next one are one fight.</li>
+<li>The boss, once it is grown. At level 20 it won 100% of its fights played steadily, with 100% of its life left on average.</li>
+</ul></div><div><h3>Weak at</h3><ul>
+<li>The boss early on. At level 10 it won 100% of its fights played steadily and 90% played carelessly: the boss is one enemy, and a turn made for crowds builds little momentum on one.</li>
+<li>Mistakes. There is little between you and the blow: played carelessly it died about 10.2 times an hour.</li>
+</ul></div></div>
+</section>
+
+<section id="numbers" aria-labelledby="numbers-title">
+<h2 id="numbers-title">Measured</h2>
+<p>Played steadily, this build reached level 20 in about 1 h 29 min of play and never died. Played carelessly it died 10.2 times an hour and won 90% of its fights with the boss at level 10.</p>
+<div class="charts">
+<figure class="bars">
+<figcaption><b>Time to level 15</b> <span>shorter is faster</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:84%"></span></span><span class="bar-value">43 min</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:85%"></span></span><span class="bar-value">43 min</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:98%"></span></span><span class="bar-value">50 min</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">51 min</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:79%"></span></span><span class="bar-value">41 min</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10</b> <span>seconds to win, shorter is better</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:39%"></span></span><span class="bar-value">22 s</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:68%"></span></span><span class="bar-value">39 s</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">57 s</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:51%"></span></span><span class="bar-value">29 s</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">27 s</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10, played carelessly</b> <span>share of fights won</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">90%</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:83%"></span></span><span class="bar-value">83%</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:33%"></span></span><span class="bar-value">33%</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>Deaths an hour, played carelessly</b> <span>fewer is safer</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">13</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:19%"></span></span><span class="bar-value">5.2</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:37%"></span></span><span class="bar-value">10.2</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">27.9</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">25</span></li></ul>
+</figure>
+</div>
+<div class="table wide"><table><thead><tr><th scope="col">Build</th><th scope="col" class="num">Level 10</th><th scope="col" class="num">Level 15</th><th scope="col" class="num">Level 20</th><th scope="col" class="num">Kills a minute</th><th scope="col" class="num">Boss at 10</th><th scope="col" class="num">Boss at 10, careless</th><th scope="col" class="num">Deaths an hour, careless</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="/guide/builds/stormcaller/">Stormcaller</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 10 min</td><td class="num">5.2</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 42% life left</td><td class="num">13</td></tr>
+<tr><th scope="row"><a href="/guide/builds/bulwark/">Emberwarden</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 15 min</td><td class="num">4.9</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 84% life left</td><td class="num">5.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/whirlwind/">Maelstrom</a></th><td class="num">25 min</td><td class="num">50 min</td><td class="num">1 h 29 min</td><td class="num">4.1</td><td class="num">100% won, 89% life left</td><td class="num">90% won, 35% life left</td><td class="num">10.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/windrunner/">Nightshot</a></th><td class="num">28 min</td><td class="num">51 min</td><td class="num">1 h 25 min</td><td class="num">4.4</td><td class="num">67% won, 87% life left</td><td class="num">83% won, 51% life left</td><td class="num">27.9</td></tr>
+<tr><th scope="row"><a href="/guide/builds/echo-weaver/">The Echo</a></th><td class="num">22 min</td><td class="num">41 min</td><td class="num">1 h 13 min (75% of runs)</td><td class="num">4.8</td><td class="num">100% won, 100% life left</td><td class="num">33% won, 28% life left</td><td class="num">25</td></tr>
+</tbody></table></div>
+<p>These numbers come from the game's own rules, played by a simulated player 4 times per build from a fresh character. The steady player steps out of attacks it can see coming, drinks a life flask at 30% life and never rolls. The careless player never steps out of anything, drinks a life flask at 15% life and never rolls. Both follow the route on the page and wear whatever raises their damage and toughness most.</p>
+<p>A simulated player walks straight to the next fight and never stops to read an item, so a person takes longer to reach each level. Compare the builds with each other, not with your own clock.</p>
+<p>They were measured on balance 28ecc70fb41f3cb3. The game is now at balance 4a7f20f2ff16086a.</p>
+</section>
+<section id="questions" aria-labelledby="questions-title">
+<h2 id="questions-title">Questions</h2>
+<div class="guide-questions"><div><h3>What weapon and Skill Tree paths does Maelstrom use?</h3>
+<p>Maelstrom focuses on blade and water. Its level 20 route allocates 42 places across The Turning Tide (30), The Long Shadow (4), The Gathering Storm (4) and The Echo (4).</p></div>
+<div><h3>What is the main skill and keystone for Maelstrom?</h3>
+<p>The build leans on Millwheel. Its keystone is Edge Without Rest (+40% Critical Strike Multiplier, -30% Maximum Life, +40% damage for weapon skills).</p></div>
+<div><h3>Which legendary should Maelstrom chase first?</h3>
+<p>Chase The Millwheel (weapon) first: Cleave becomes the Millwheel: hold it to keep turning as you run, and every enemy struck builds momentum. Every area can drop it. Most likely drop areas: Hourfall Caves, the Lava Depths, the Shared Threshold, the Uncounted Shore and the Inner Hall.</p></div></div>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/builds/windrunner/"><span>Next</span>Nightshot</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

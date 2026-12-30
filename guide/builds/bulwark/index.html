@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Emberwarden build · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="Emberwarden, a heavy weapon and fire build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <link rel="canonical" href="https://theloststorm.com/guide/builds/bulwark/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/builds/bulwark/" />
+    <meta property="og:title" content="Emberwarden build · The Lost Storm guide" />
+    <meta property="og:description" content="Emberwarden, a heavy weapon and fire build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Emberwarden build · The Lost Storm guide" />
+    <meta name="twitter:description" content="Emberwarden, a heavy weapon and fire build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Builds","item":"https://theloststorm.com/guide/builds/"},{"@type":"ListItem","position":4,"name":"Emberwarden","item":"https://theloststorm.com/guide/builds/bulwark/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/builds/bulwark/#article","headline":"Emberwarden build · The Lost Storm guide","description":"Emberwarden, a heavy weapon and fire build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers.","url":"https://theloststorm.com/guide/builds/bulwark/","mainEntityOfPage":"https://theloststorm.com/guide/builds/bulwark/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}},{"@type":"FAQPage","@id":"https://theloststorm.com/guide/builds/bulwark/#faq","url":"https://theloststorm.com/guide/builds/bulwark/","mainEntity":[{"@type":"Question","name":"What weapon and Skill Tree paths does Emberwarden use?","acceptedAnswer":{"@type":"Answer","text":"Emberwarden focuses on heavy weapon and fire. Its level 20 route allocates 42 places across The Banked Fire (23) and The Echo (19)."}},{"@type":"Question","name":"What is the main skill and keystone for Emberwarden?","acceptedAnswer":{"@type":"Answer","text":"The build leans on Cleave. Its keystone is The Unmoved (+60% Armour, +40 Maximum Life, +20% Damage, -8% Movement Speed)."}},{"@type":"Question","name":"Which legendary should Emberwarden chase first?","acceptedAnswer":{"@type":"Answer","text":"Chase the Groundbreaker (weapon) first: Every third enemy Cleave strikes is hit by a Thunderclap, and each strike gives +5 Armour for 4 s (stacks 10). Every area can drop it. Most likely drop areas: The Lava Depths, the Storm Rim, the Shared Threshold, the First Margin and the Inner Hall."}}]}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/" aria-current="page">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Build · Heavy weapon and fire</p>
+<h1>Emberwarden</h1>
+<p class="lede">For players who want a big weapon, heavy blows, and to walk out of every fight.</p>
+</header>
+<aside class="note">The game's balance has changed since these numbers were measured, so they show the game as it was, not as it is now. They are measured again after the changes settle.</aside><section id="glance" aria-labelledby="glance-title">
+<h2 id="glance-title">At a glance</h2>
+<dl class="glance"><div><dt>Paths</dt><dd>The Banked Fire (23) and The Echo (19)</dd></div><div><dt>Main skill</dt><dd>Cleave</dd></div><div><dt>Keystone</dt><dd>The Unmoved</dd></div><div><dt>Life at level 20</dt><dd>488 <span class="vs">(328 with no places taken)</span></dd></div><div><dt>Armour from the tree</dt><dd>115</dd></div><div><dt>Critical strike</dt><dd>9% chance, ×1.6 damage</dd></div><div><dt>Damage from the tree</dt><dd>+52%</dd></div><div><dt>Attack speed</dt><dd>×1</dd></div></dl>
+<p class="small">Life, armour and the rest are what the places on the route give a level 20 character with nothing equipped. Gear adds to all of them.</p>
+</section>
+<section id="signature" aria-labelledby="signature-title">
+<h2 id="signature-title">Weapons and the signature</h2>
+<p>Every skill on The Banked Fire works with any weapon and is stronger with a heavy weapon in your hands: the Tempest Greatsword, the Flanged Mace, the Iron Maul, the Riverbreaker, the Quarry Maul, the Fordbreaker, the Cairn Maul, the Hollowpeak Greatsword, the Tidewall Maul, the Summit Maul and the Last-Light Greatsword. Its weapon damage lines answer only to that weapon.</p>
+<p>The signature of this build is Heaving Cleave: Cleave can be held: release a single heavy sweep that throws enemies far back. With a crossbow, Quarrel is held and released as one heavy bolt.</p>
+<ol class="signature-route"><li>Thunderclap</li><li>Tempered Body</li><li>Thick Skin</li><li>Bedrock</li><li>Hard Landing</li><li>Fire Slam</li><li>Weight of Stone</li><li>Broad Shoulders</li><li>Heaving Cleave</li></ol>
+<p>The shortest way there is these 9 places, in this order, with a heavy weapon worn and Cleave on the bar. Then Cleave becomes Heaving Cleave.</p>
+</section>
+<section id="plays" aria-labelledby="plays-title">
+<h2 id="plays-title">How it plays</h2>
+<p>You stand in the pack and let it burn. The Emberwarden walks The Banked Fire, the path of fire, life and armour, with a heavy weapon in your hands: every place on the path answers only while you hold one. It spends little on damage until it is hard to kill, and later crosses into The Echo for skills that hit a whole crowd.</p>
+<p>Thunderclap is your first point: when the pack closes around you, slam the ground and they are thrown back, staggered and set alight. Held Breath comes at level 2. Keep the aura up as you move. Nearby enemies slow down and you gain movement speed.</p>
+<p>At level 2 Shoulder Through turns your roll into a charge that ends in a burst of fire, so the way out of a pack is also a blow. Banked Fire comes at level 6: a fire around you that burns hotter every second they stay in it.</p>
+<p>At level 5 Heaving Cleave lets you hold Cleave: let go and one heavy sweep throws everything in front of you far back. Inferno follows at level 7: one press lights a ring of fire that follows you for a few seconds, burning hotter and wider with every pulse while you keep fighting.</p>
+<p>At level 10 you take The Unmoved: 60% more armour, more life and more damage, and you move 8% slower. You stop being quick. You also stop being in danger.</p>
+</section>
+<section id="route" aria-labelledby="route-title">
+<h2 id="route-title">The route</h2>
+<p>Take the places in this order. Two points come with every level after the first, and the first two come early in the Hall of Time, so the list says the level at which you can afford each place. It runs to level 20, where the Hall of Time stops growing harder.</p>
+<figure class="tree"><img class="tree-picture" src="/guide/trees/bulwark.svg" alt="The Emberwarden route on the Skill Tree" width="1356" height="1282" loading="lazy" decoding="async" /><figcaption>Filled places are on the route. The numbers mark the notables and keystones in the order you reach them.</figcaption></figure>
+<ol class="route">
+<li class="notable" style="--tint:#e0773a"><span class="at-level">Level 1</span><span class="step">1</span><span class="what"><b>Thunderclap</b> <span class="tag notable">Notable</span><span class="does">Slam the ground and hurl back everything around you. Your Firewalker skills recover faster with each character level.</span><span class="why">Your first point. It buys you room from the first fight.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="step">2</span><span class="what"><b>Tempered Body</b> <span class="tag notable">Notable</span><span class="does">+30 Maximum Life, +1 Life Regenerated per Second.</span><span class="why">Life and life regeneration early. The build begins to feel sturdy here.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="step">3</span><span class="what"><b>Thick Skin</b> <span class="does">+12 Armour, +3% damage for weapon and fire skills.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="step">4</span><span class="what"><b>Bedrock</b> <span class="tag notable">Notable</span><span class="does">+30 Armour, +20 Maximum Life, +10% Damage.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="at-level">Level 2</span><span class="step">5</span><span class="what"><b>Shoulder Through</b> <span class="tag notable">Notable</span><span class="does">Dodge Roll becomes Shoulder Through: a shorter charge, and where you stop the ground flares, throwing enemies back and setting them alight. +6% Movement Speed.</span><span class="why">The roll becomes a charge that ends in fire.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="step">6</span><span class="what"><b>Held Breath</b> <span class="tag notable">Notable</span><span class="does">A 20-second aura follows you. Nearby enemies slow by 30% and you move 12% faster. Learning Thunderclap, Banked Fire or Firewall makes its cooldown shorten as you level. With a blade in hand you also attack 25% faster.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="at-level">Level 3</span><span class="step">7</span><span class="what"><b>Hard Landing</b> <span class="does">+12% stagger for area skills, +3% damage for weapon and fire skills.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="step">8</span><span class="what"><b>Fire Slam</b> <span class="tag notable">Notable</span><span class="does">Thunderclap becomes Fire Slam. Bring the hammer down to split the ground in a straight line toward your aim.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="at-level">Level 4</span><span class="step">9</span><span class="what"><b>Weight of Stone</b> <span class="does">+8 Maximum Life, +6 Armour, +4% Damage, +3% damage for weapon and fire skills.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="step">10</span><span class="what"><b>Broad Shoulders</b> <span class="does">+12% knockback for weapon skills, +3% damage for weapon and fire skills.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="at-level">Level 5</span><span class="step">11</span><span class="what"><b>Heaving Cleave</b> <span class="tag notable">Notable</span><span class="does">Cleave can be held: release a single heavy sweep that throws enemies far back. With a crossbow, Quarrel is held and released as one heavy bolt.</span><span class="why">Hold Cleave for the big sweep. The build starts here.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="step">12</span><span class="what"><b>Thick Skin</b> <span class="does">+12 Armour, +3% damage for weapon and fire skills.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="at-level">Level 6</span><span class="step">13</span><span class="what"><b>The Mountain Falls</b> <span class="tag notable">Notable</span><span class="does">+40% stagger for Thunderclap, +45% damage for Thunderclap.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="step">14</span><span class="what"><b>Banked Fire</b> <span class="tag notable">Notable</span><span class="does">Unlocks Banked Fire: a fire banked around you that strikes everything close every second, hotter with every strike, up to twice as hot. Your Firewalker skills recover faster with each character level. With a blade in hand, your main attack sets enemies inside it alight, and that burn grows with the fire.</span><span class="why">A fire around you that grows hotter while they stay.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="at-level">Level 7</span><span class="step">15</span><span class="what"><b>Inferno</b> <span class="tag notable">Notable</span><span class="does">Light a ring of fire around you that follows you for 5 seconds, burning hotter and wider with every pulse. Dodge Roll gains 30% range. Your Firewalker skills recover faster with each character level.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="step">16</span><span class="what"><b>Deep Roots</b> <span class="does">+15 Maximum Life, +3% damage for weapon and fire skills.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="at-level">Level 8</span><span class="step">17</span><span class="what"><b>Slow Mending</b> <span class="does">+0.5 Life Regenerated per Second, +3% damage for weapon and fire skills.</span></span></li>
+<li class="notable" style="--tint:#e0773a"><span class="step">18</span><span class="what"><b>Old Oak</b> <span class="tag notable">Notable</span><span class="does">+25 Maximum Life, +2 Life Regenerated per Second, +10% Damage.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="at-level">Level 9</span><span class="step">19</span><span class="what"><b>Broad Shoulders</b> <span class="does">+12% knockback for weapon skills, +3% damage for weapon and fire skills.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="step">20</span><span class="what"><b>Thick Skin</b> <span class="does">+12 Armour, +3% damage for weapon and fire skills.</span></span></li>
+<li class="keystone" style="--tint:#e0773a"><span class="at-level">Level 10</span><span class="step">21</span><span class="what"><b>The Unmoved</b> <span class="tag keystone">Keystone</span><span class="does">+60% Armour, +40 Maximum Life, +20% Damage, -8% Movement Speed.</span><span class="why">60% more armour, more life, more damage, 8% slower.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="step">22</span><span class="what"><b>Far Crossing</b> <span class="does">+8% Damage, +10 Maximum Life, +3% damage for weapon and fire skills.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 11</span><span class="step">23</span><span class="what"><b>Remembered Mana</b> <span class="does">+12 Maximum Mana.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="step">24</span><span class="what"><b>Same Again</b> <span class="does">+1% Critical Strike Chance, +7% damage for area skills.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 12</span><span class="step">25</span><span class="what"><b>Once More</b> <span class="does">+6% area for area skills.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="step">26</span><span class="what"><b>The Worn Groove</b> <span class="tag notable">Notable</span><span class="does">+2% Critical Strike Chance, +15% damage for area skills.</span><span class="why">From here the route turns toward area damage.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 13</span><span class="step">27</span><span class="what"><b>Held Moment</b> <span class="does">-6% cooldown for Held Breath.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="step">28</span><span class="what"><b>Between Heartbeats</b> <span class="tag notable">Notable</span><span class="does">+30% duration for Held Breath, +20% area for Held Breath.</span></span></li>
+<li class="minor" style="--tint:#e0773a"><span class="at-level">Level 14</span><span class="step">29</span><span class="what"><b>Crossing</b> <span class="does">+6 Maximum Life, +6 Maximum Mana, +3% damage for weapon and fire skills.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="step">30</span><span class="what"><b>Lingering</b> <span class="does">+10% duration for area skills.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 15</span><span class="step">31</span><span class="what"><b>Lingering</b> <span class="does">+10% duration for area skills.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="step">32</span><span class="what"><b>Held Moment</b> <span class="does">-6% cooldown for Held Breath.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="at-level">Level 16</span><span class="step">33</span><span class="what"><b>The First Echo</b> <span class="tag notable">Notable</span><span class="does">Learn Echo Company. Four echoes fight beside you for 15 seconds. +15 Maximum Mana, +15% duration for area skills, +10% damage for area skills.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="step">34</span><span class="what"><b>Static Field</b> <span class="tag notable">Notable</span><span class="does">Learn Static Field: the air around you grows heavy with charge for 30 seconds. Enemies inside it take more damage from your lightning, your lightning recharges sooner, and your mana comes back faster.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="at-level">Level 17</span><span class="step">35</span><span class="what"><b>Hearth</b> <span class="tag notable">Notable</span><span class="does">Static Field becomes Hearth Aura: a ring of heat stands around you for 30 seconds. Enemies inside it take more damage from fire, the fire you lay while it stands burns longer, and your mana comes back faster.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="step">36</span><span class="what"><b>Crossing</b> <span class="does">+6 Maximum Life, +6 Maximum Mana.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 18</span><span class="step">37</span><span class="what"><b>Remembered Mana</b> <span class="does">+12 Maximum Mana.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="step">38</span><span class="what"><b>Echoes</b> <span class="tag notable">Notable</span><span class="does">Your main attack happens twice: a moment after it lands, its echo strikes the same way again for 50% of the damage. A held spin does not echo: it hits 25% harder instead.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 19</span><span class="step">39</span><span class="what"><b>Once More</b> <span class="does">+6% area for area skills.</span></span></li>
+<li class="notable" style="--tint:#bdb2f2"><span class="step">40</span><span class="what"><b>Mending Pulse</b> <span class="tag notable">Notable</span><span class="does">Light spreads out from you and closes wounds: you and every ally it reaches regain 10 life and 12% of their maximum life.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="at-level">Level 20</span><span class="step">41</span><span class="what"><b>Answering Strike</b> <span class="does">+5% damage for main attacks.</span></span></li>
+<li class="minor" style="--tint:#bdb2f2"><span class="step">42</span><span class="what"><b>Quiet Mind</b> <span class="does">+0.6 Mana Regenerated per Second.</span></span></li>
+</ol>
+<p>Past level 20 the points keep coming. The route goes on with Lingering, Meeting of Winds, Static Brand and Answering Strike. More life and more area. Nothing past here makes you more fragile.</p>
+</section>
+<section id="lean" aria-labelledby="lean-title">
+<h2 id="lean-title">Lean on Cleave</h2>
+<p>Lean on Cleave, held. A held sweep from Heaving Cleave hits far harder than a quick swing and throws the pack off you.</p>
+<p>Once you take Fire Slam, aim down the pack and split the ground ahead of it. Light Inferno as you walk into the pack and fight inside it while it burns, and use your longer dodge to line up another strike. Refresh Held Breath before its timer runs out.</p>
+</section>
+<section id="legendaries" aria-labelledby="legendaries-title">
+<h2 id="legendaries-title">Legendaries</h2>
+<p>About one drop in 197 is a legendary, and you can wear 6 at once. These are the ones made for this build. Each is good worn alone, and together they change how the build plays.</p>
+<p>Every area drops every legendary. The last column says where each is most likely: those areas drop its kind more often.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Item</th><th scope="col" class="num">Slot</th><th scope="col" class="num">Power</th><th scope="col" class="num">What it changes</th><th scope="col" class="num">Most likely in</th></tr></thead>
+<tbody>
+<tr><th scope="row"><b>Groundbreaker</b></th><td class="num">Weapon</td><td class="num">Every third enemy Cleave strikes is hit by a Thunderclap, and each strike gives +5 Armour for 4 s (stacks 10).</td><td class="num">Every swing into a pack sets off Thunderclaps, and the longer you stand in it the harder you are to hurt.</td><td class="num">The Lava Depths, the Storm Rim, the Shared Threshold, the First Margin and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Anvilback Hauberk</b></th><td class="num">Chest</td><td class="num">Letting go of a Heaving Cleave also slams a Thunderclap around you, and each enemy a Thunderclap strikes gives +4 Armour for 5 s (stacks 15).</td><td class="num">A held heave hits both ways: the sweep in front and a Thunderclap all around, with armour for every enemy it catches.</td><td class="num">The Lava Depths, the Storm Rim and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Bellwether Helm</b></th><td class="num">Head</td><td class="num">Every fourth blow that lands on you answers with a Thunderclap around you, and Thunderclap reaches 20% wider.</td><td class="num">Being hit becomes a weapon. Stand in the crowd and the helm answers it for you.</td><td class="num">The Lava Depths, the Storm Rim and the Inner Hall</td></tr>
+</tbody></table></div>
+<p>Chase the Groundbreaker first. It is a weapon, so it takes no slot you need for armour, and its Thunderclaps come from the Cleave you press all the time.</p>
+</section>
+<section id="gear" aria-labelledby="gear-title">
+<h2 id="gear-title">Gear</h2>
+<div class="two"><div><h3>Look for</h3><ul>
+<li>A heavy weapon: the Tempest Greatsword, the Flanged Mace, the Iron Maul, the Riverbreaker, the Quarry Maul, the Fordbreaker, the Cairn Maul, the Hollowpeak Greatsword, the Tidewall Maul, the Summit Maul and the Last-Light Greatsword. They hit much harder, which suits a held sweep.</li>
+<li><b>Hale</b>: +8 to 16 Maximum Life, more on higher-level items (head, chest, hands, legs, feet and charm)</li>
+<li><b>Vital</b>: +4% to 8% more Maximum Life, more on higher-level items (chest, legs and charm)</li>
+<li><b>Plated</b>: +8 to 18 Armour, more on higher-level items (head, chest, hands, legs and feet)</li>
+<li><b>Sturdy</b>: +6% to 14% more Armour, more on higher-level items (chest, hands, legs and feet)</li>
+<li><b>Mending</b>: +0.5 to 1.2 Life Regenerated per Second, more on higher-level items (head, chest, legs and charm)</li>
+</ul></div><div><h3>Avoid</h3><ul>
+<li>Any weapon that is not heavy. With a blade, a staff or a crossbow in hand, The Banked Fire keeps its life, its armour and its fire but none of the damage it gives your weapon, Heaving Cleave and Shoulder Through stop changing your skills, and the Skill Tree shows those lines struck through.</li>
+<li>Trading life or armour for damage on gear. The tree gives you damage later; your gear keeps you standing.</li>
+<li>Chasing fast enemies across the map. Let them come.</li>
+</ul></div></div>
+</section>
+<section id="strengths" aria-labelledby="strengths-title">
+<h2 id="strengths-title">Strengths and weak spots</h2>
+<div class="two"><div><h3>Strong at</h3><ul>
+<li>Surviving. In the measurements it died about 0.4 times an hour played steadily and died about 5.2 times an hour played carelessly.</li>
+<li>The boss, even with mistakes. Played carelessly it won 100% of its fights with the boss at level 10.</li>
+</ul></div><div><h3>Weak at</h3><ul>
+<li>Quick boss fights. Against the boss at level 10 it was the fourth fastest build to win: it wins, but it takes its time.</li>
+<li>Enemies that run or throw from far away. You walk to them slowly.</li>
+</ul></div></div>
+</section>
+<section id="thin" aria-labelledby="thin-title">
+<h2 id="thin-title">Thin today</h2>
+<p>The game has no two-handed weapons as such. The heavy weapons are the maces, mauls and greatswords: they hit harder.</p>
+<p>The simulated player wears whatever raises its damage and toughness most, not always a heavy weapon, so the numbers here are for the route, not for the weapon.</p>
+</section>
+<section id="numbers" aria-labelledby="numbers-title">
+<h2 id="numbers-title">Measured</h2>
+<p>Played steadily, this build reached level 20 in about 1 h 15 min of play and died 0.4 times an hour. Played carelessly it died 5.2 times an hour and won 100% of its fights with the boss at level 10.</p>
+<div class="charts">
+<figure class="bars">
+<figcaption><b>Time to level 15</b> <span>shorter is faster</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:84%"></span></span><span class="bar-value">43 min</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:85%"></span></span><span class="bar-value">43 min</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:98%"></span></span><span class="bar-value">50 min</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">51 min</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:79%"></span></span><span class="bar-value">41 min</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10</b> <span>seconds to win, shorter is better</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:39%"></span></span><span class="bar-value">22 s</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:68%"></span></span><span class="bar-value">39 s</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">57 s</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:51%"></span></span><span class="bar-value">29 s</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">27 s</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10, played carelessly</b> <span>share of fights won</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">90%</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:83%"></span></span><span class="bar-value">83%</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:33%"></span></span><span class="bar-value">33%</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>Deaths an hour, played carelessly</b> <span>fewer is safer</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">13</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:19%"></span></span><span class="bar-value">5.2</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:37%"></span></span><span class="bar-value">10.2</span></li><li><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">27.9</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">25</span></li></ul>
+</figure>
+</div>
+<div class="table wide"><table><thead><tr><th scope="col">Build</th><th scope="col" class="num">Level 10</th><th scope="col" class="num">Level 15</th><th scope="col" class="num">Level 20</th><th scope="col" class="num">Kills a minute</th><th scope="col" class="num">Boss at 10</th><th scope="col" class="num">Boss at 10, careless</th><th scope="col" class="num">Deaths an hour, careless</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="/guide/builds/stormcaller/">Stormcaller</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 10 min</td><td class="num">5.2</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 42% life left</td><td class="num">13</td></tr>
+<tr><th scope="row"><a href="/guide/builds/bulwark/">Emberwarden</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 15 min</td><td class="num">4.9</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 84% life left</td><td class="num">5.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/whirlwind/">Maelstrom</a></th><td class="num">25 min</td><td class="num">50 min</td><td class="num">1 h 29 min</td><td class="num">4.1</td><td class="num">100% won, 89% life left</td><td class="num">90% won, 35% life left</td><td class="num">10.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/windrunner/">Nightshot</a></th><td class="num">28 min</td><td class="num">51 min</td><td class="num">1 h 25 min</td><td class="num">4.4</td><td class="num">67% won, 87% life left</td><td class="num">83% won, 51% life left</td><td class="num">27.9</td></tr>
+<tr><th scope="row"><a href="/guide/builds/echo-weaver/">The Echo</a></th><td class="num">22 min</td><td class="num">41 min</td><td class="num">1 h 13 min (75% of runs)</td><td class="num">4.8</td><td class="num">100% won, 100% life left</td><td class="num">33% won, 28% life left</td><td class="num">25</td></tr>
+</tbody></table></div>
+<p>These numbers come from the game's own rules, played by a simulated player 4 times per build from a fresh character. The steady player steps out of attacks it can see coming, drinks a life flask at 30% life and never rolls. The careless player never steps out of anything, drinks a life flask at 15% life and never rolls. Both follow the route on the page and wear whatever raises their damage and toughness most.</p>
+<p>A simulated player walks straight to the next fight and never stops to read an item, so a person takes longer to reach each level. Compare the builds with each other, not with your own clock.</p>
+<p>They were measured on balance 28ecc70fb41f3cb3. The game is now at balance 4a7f20f2ff16086a.</p>
+</section>
+<section id="questions" aria-labelledby="questions-title">
+<h2 id="questions-title">Questions</h2>
+<div class="guide-questions"><div><h3>What weapon and Skill Tree paths does Emberwarden use?</h3>
+<p>Emberwarden focuses on heavy weapon and fire. Its level 20 route allocates 42 places across The Banked Fire (23) and The Echo (19).</p></div>
+<div><h3>What is the main skill and keystone for Emberwarden?</h3>
+<p>The build leans on Cleave. Its keystone is The Unmoved (+60% Armour, +40 Maximum Life, +20% Damage, -8% Movement Speed).</p></div>
+<div><h3>Which legendary should Emberwarden chase first?</h3>
+<p>Chase the Groundbreaker (weapon) first: Every third enemy Cleave strikes is hit by a Thunderclap, and each strike gives +5 Armour for 4 s (stacks 10). Every area can drop it. Most likely drop areas: The Lava Depths, the Storm Rim, the Shared Threshold, the First Margin and the Inner Hall.</p></div></div>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/builds/whirlwind/"><span>Next</span>Maelstrom</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

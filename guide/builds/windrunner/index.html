@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Nightshot build · The Lost Storm guide</title>
+    <style>@view-transition { navigation: auto; }</style>
+    <script>
+      (function () {
+        function handle(event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          transition.ready.catch(function () {});
+          if (document.hidden) transition.skipTransition();
+        }
+        window.addEventListener('pageswap', handle);
+        window.addEventListener('pagereveal', handle);
+      })();
+    </script>
+    <meta name="description" content="Nightshot, a crossbow and shadow build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <link rel="canonical" href="https://theloststorm.com/guide/builds/windrunner/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="The Lost Storm" />
+    <meta property="og:url" content="https://theloststorm.com/guide/builds/windrunner/" />
+    <meta property="og:title" content="Nightshot build · The Lost Storm guide" />
+    <meta property="og:description" content="Nightshot, a crossbow and shadow build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nightshot build · The Lost Storm guide" />
+    <meta name="twitter:description" content="Nightshot, a crossbow and shadow build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words The Lost Storm." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Lost Storm","item":"https://theloststorm.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://theloststorm.com/guide/"},{"@type":"ListItem","position":3,"name":"Builds","item":"https://theloststorm.com/guide/builds/"},{"@type":"ListItem","position":4,"name":"Nightshot","item":"https://theloststorm.com/guide/builds/windrunner/"}]},{"@type":"Article","@id":"https://theloststorm.com/guide/builds/windrunner/#article","headline":"Nightshot build · The Lost Storm guide","description":"Nightshot, a crossbow and shadow build for The Lost Storm: the route through the Skill Tree, the skill to lean on, gear and measured numbers.","url":"https://theloststorm.com/guide/builds/windrunner/","mainEntityOfPage":"https://theloststorm.com/guide/builds/windrunner/","image":["https://theloststorm.com/og.jpg"],"inLanguage":"en","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"isPartOf":{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/"},"about":{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/"}},{"@type":"FAQPage","@id":"https://theloststorm.com/guide/builds/windrunner/#faq","url":"https://theloststorm.com/guide/builds/windrunner/","mainEntity":[{"@type":"Question","name":"What weapon and Skill Tree paths does Nightshot use?","acceptedAnswer":{"@type":"Answer","text":"Nightshot focuses on crossbow and shadow. Its level 20 route allocates 42 places across The Long Shadow (42)."}},{"@type":"Question","name":"What is the main skill and keystone for Nightshot?","acceptedAnswer":{"@type":"Answer","text":"The build leans on Quarrel. Its keystone is Never Still (+20% Attack Speed, +15% Movement Speed, -40% Armour, -30% cooldown for movement skills, +50% damage for crossbow shots)."}},{"@type":"Question","name":"Which legendary should Nightshot chase first?","acceptedAnswer":{"@type":"Answer","text":"Chase the Quietshot (weapon) first: Quarrels pass through two more enemies, and for 3 s after a Dodge Roll you deal +60% damage. Every area can drop it. Most likely drop areas: Hourfall Caves, the Columned Hall, the Shared Threshold, the Uncounted Shore and the Inner Hall."}}]}]}</script>
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js"></script>
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/header-entry-BUNaXYZJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-BaWPkgbU.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/guide-parts-DSrKC9W3.css">
+  </head>
+  <body class="site-interior">
+    <div class="site-header-mount" data-site-header></div>
+<main class="page">
+<nav class="pages" aria-label="Guide"><a href="/guide/">Guide</a><a href="/guide/start/">Getting started</a><a href="/guide/combat/">Combat</a><a href="/guide/skills/">Skills</a><a href="/guide/tree/">Skill Tree</a><a href="/guide/items/">Items</a><a href="/guide/builds/" aria-current="page">Builds</a></nav>
+<header class="intro">
+<p class="kicker">Build · Crossbow and shadow</p>
+<h1>Nightshot</h1>
+<p class="lede">For players who like to fight from range, step through the pack and shoot out of the shadow.</p>
+</header>
+<aside class="note">The game's balance has changed since these numbers were measured, so they show the game as it was, not as it is now. They are measured again after the changes settle.</aside><section id="glance" aria-labelledby="glance-title">
+<h2 id="glance-title">At a glance</h2>
+<dl class="glance"><div><dt>Paths</dt><dd>The Long Shadow (42)</dd></div><div><dt>Main skill</dt><dd>Quarrel</dd></div><div><dt>Keystone</dt><dd>Never Still</dd></div><div><dt>Life at level 20</dt><dd>428 <span class="vs">(328 with no places taken)</span></dd></div><div><dt>Armour from the tree</dt><dd>20</dd></div><div><dt>Critical strike</dt><dd>8% chance, ×1.6 damage</dd></div><div><dt>Damage from the tree</dt><dd>+37%</dd></div><div><dt>Attack speed</dt><dd>×1.36</dd></div></dl>
+<p class="small">Life, armour and the rest are what the places on the route give a level 20 character with nothing equipped. Gear adds to all of them.</p>
+</section>
+<section id="signature" aria-labelledby="signature-title">
+<h2 id="signature-title">Weapons and the signature</h2>
+<p>Every skill on The Long Shadow works with any weapon and is stronger with a crossbow in your hands: the Hand Crossbow, the Reed Crossbow, the Warden&#39;s Arbalest, the Gale Repeater, the Longwatch Arbalest, the Stormlatch Repeater, the Longreach Arbalest and the Galeburst Repeater. Its weapon damage lines answer only to that weapon.</p>
+<p>The signature of this build is Fanned Shot: Quarrel looses a fan of bolts across the way ahead, each lighter than a single shot.</p>
+<ol class="signature-route"><li>Ghost Wave</li><li>Nightborne</li><li>Light Feet</li><li>The Veil</li><li>Second Breath</li><li>Far Step</li><li>Fletching</li><li>Fanned Shot</li></ol>
+<p>The shortest way there is these 8 places, in this order, with a crossbow worn and Cleave on the bar, which a crossbow turns into Quarrel. Then Quarrel becomes Fanned Quarrel.</p>
+</section>
+<section id="plays" aria-labelledby="plays-title">
+<h2 id="plays-title">How it plays</h2>
+<p>The Nightshot walks The Long Shadow with a crossbow in your hands, which turns Cleave into Quarrel. Almost every place on the path answers only while you hold one. Your first point is Ghost Wave: a pale wave that rolls through the whole line.</p>
+<p>The Veil comes at level 1: after every roll your shots hit harder and pierce one more enemy for three seconds. At level 5 Shadow Step turns your roll into a step through the shadow to where you aim, and it veils you like a roll.</p>
+<p>Umbra comes at level 8: a shadow around you in which enemies deal less damage. At level 10 you take Never Still: faster attacks, faster feet and shorter waits on your movement, and 40% less armour.</p>
+<p>At level 13 Fanned Shot turns Quarrel into a fan of bolts across the way ahead, and at level 17 Heavy Shot gives it a second form: hold it and let go of one heavy bolt. Quarrel uses one at a time: choose which on that place's card on the Skill Tree, or right-click the skill on your bar (hold it on a phone).</p>
+</section>
+<section id="route" aria-labelledby="route-title">
+<h2 id="route-title">The route</h2>
+<p>Take the places in this order. Two points come with every level after the first, and the first two come early in the Hall of Time, so the list says the level at which you can afford each place. It runs to level 20, where the Hall of Time stops growing harder.</p>
+<figure class="tree"><img class="tree-picture" src="/guide/trees/windrunner.svg" alt="The Nightshot route on the Skill Tree" width="1356" height="1282" loading="lazy" decoding="async" /><figcaption>Filled places are on the route. The numbers mark the notables and keystones in the order you reach them.</figcaption></figure>
+<ol class="route">
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 1</span><span class="step">1</span><span class="what"><b>Ghost Wave</b> <span class="tag notable">Notable</span><span class="does">Learn Ghost Wave: a pale wave rolls out ahead through everything in its way, its echoes following, each one fainter.</span><span class="why">Your first point: a wave down the line of a pack.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">2</span><span class="what"><b>Nightborne</b> <span class="tag notable">Notable</span><span class="does">+8% Movement Speed, +20 Maximum Life, -20% cooldown for Dodge Roll.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">3</span><span class="what"><b>Light Feet</b> <span class="does">+3% Movement Speed, +8 Maximum Life.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">4</span><span class="what"><b>The Veil</b> <span class="tag notable">Notable</span><span class="does">After a Dodge Roll or a Shadow Step you are veiled for 3 seconds: Quarrel deals 50% more damage and pierces 1 more enemy.</span><span class="why">Every roll now makes your next shots stronger.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 2</span><span class="step">5</span><span class="what"><b>Wailing Wave</b> <span class="tag notable">Notable</span><span class="does">+20% damage for Ghost Wave, +20% area for Ghost Wave, +20% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">6</span><span class="what"><b>Second Breath</b> <span class="does">-6% cooldown for movement skills, +4% Damage, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 3</span><span class="step">7</span><span class="what"><b>Far Step</b> <span class="does">+12 Maximum Life, +8% range for movement skills, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">8</span><span class="what"><b>Fletching</b> <span class="does">+8% damage for Quarrel, +3% damage for crossbow shots.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 4</span><span class="step">9</span><span class="what"><b>Far Shot</b> <span class="tag notable">Notable</span><span class="does">+15% damage for Quarrel, +15% range for Quarrel, +10% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">10</span><span class="what"><b>Slip the Blow</b> <span class="does">+6 Armour, +2% Movement Speed, +3% damage for crossbow shots.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 5</span><span class="step">11</span><span class="what"><b>Shadow Step</b> <span class="tag notable">Notable</span><span class="does">Dodge Roll becomes a step through the shadow to where you aim, throwing aside whatever you arrive in. It veils you like a roll.</span><span class="why">Your roll now goes where you aim.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">12</span><span class="what"><b>Easy Breath</b> <span class="does">+0.5 Mana Regenerated per Second, -8% mana cost for movement skills, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 6</span><span class="step">13</span><span class="what"><b>Quick Draw</b> <span class="does">+4% Attack Speed, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">14</span><span class="what"><b>Light Feet</b> <span class="does">+3% Movement Speed, +4% Damage, +3% damage for crossbow shots.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 7</span><span class="step">15</span><span class="what"><b>Deep Shadow</b> <span class="tag notable">Notable</span><span class="does">+40% damage for Ghost Wave, -20% cooldown for Ghost Wave, +10 Armour, +20% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">16</span><span class="what"><b>Second Breath</b> <span class="does">-6% cooldown for movement skills, +4% Damage.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 8</span><span class="step">17</span><span class="what"><b>Umbra</b> <span class="tag notable">Notable</span><span class="does">Learn Umbra: a shadow spreads around you; time runs 40% slower for enemies inside it, and for their missiles and their ground; they deal 35% less damage, take 20% more damage from shadow skills, and it bites them every second. With a blade in hand, your weapon skills deal 25% more damage to enemies inside it.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">18</span><span class="what"><b>Slip the Blow</b> <span class="does">+6 Armour, +2% Movement Speed, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 9</span><span class="step">19</span><span class="what"><b>Quick Draw</b> <span class="does">+4% Attack Speed, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">20</span><span class="what"><b>Light Feet</b> <span class="does">+3% Movement Speed, +4% Damage, +3% damage for crossbow shots.</span></span></li>
+<li class="keystone" style="--tint:#8a6fd1"><span class="at-level">Level 10</span><span class="step">21</span><span class="what"><b>Never Still</b> <span class="tag keystone">Keystone</span><span class="does">+20% Attack Speed, +15% Movement Speed, -40% Armour, -30% cooldown for movement skills, +50% damage for crossbow shots.</span><span class="why">Faster at everything, and 40% less armour.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">22</span><span class="what"><b>Shadow Call</b> <span class="tag notable">Notable</span><span class="does">Learn Echo Company. The same four equipped Echoes answer either path. +10% damage for Shade Strike.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 11</span><span class="step">23</span><span class="what"><b>Wake of Shades</b> <span class="tag notable">Notable</span><span class="does">A kill by Ghost Wave raises a shade where the enemy fell, at most once every 1.5 seconds. +20% damage for shadow skills.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">24</span><span class="what"><b>Crossing</b> <span class="does">+6 Maximum Life, +6 Maximum Mana.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 12</span><span class="step">25</span><span class="what"><b>Mist Walker</b> <span class="tag notable">Notable</span><span class="does">Learn Mist Step: turn to mist and reappear where you aim, throwing aside whatever stands there. After a Mist Step your shadow skills deal 30% more damage for 3 seconds.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">26</span><span class="what"><b>Host of Shades</b> <span class="tag notable">Notable</span><span class="does">Echo Company lasts 30% longer. +25% damage for Shade Strike.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 13</span><span class="step">27</span><span class="what"><b>Meeting of Winds</b> <span class="does">+5% Damage, +5 Armour.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">28</span><span class="what"><b>Fanned Shot</b> <span class="tag notable">Notable</span><span class="does">Quarrel looses a fan of bolts across the way ahead, each lighter than a single shot.</span><span class="why">Quarrel looses a fan of bolts.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 14</span><span class="step">29</span><span class="what"><b>Shadow Dancer</b> <span class="tag notable">Notable</span><span class="does">Dodge Roll and Shadow Step recharge 25% sooner and carry you 15% further.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">30</span><span class="what"><b>Far Step</b> <span class="does">+12 Maximum Life, +8% range for movement skills, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 15</span><span class="step">31</span><span class="what"><b>Far Crossing</b> <span class="does">+8% Damage, +10 Maximum Life.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">32</span><span class="what"><b>Racing Cloud</b> <span class="tag notable">Notable</span><span class="does">+8% Attack Speed, +6% Movement Speed.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 16</span><span class="step">33</span><span class="what"><b>Easy Breath</b> <span class="does">+0.5 Mana Regenerated per Second, -8% mana cost for movement skills, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">34</span><span class="what"><b>Light Feet</b> <span class="does">+3% Movement Speed, +8 Maximum Life, +3% damage for crossbow shots.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 17</span><span class="step">35</span><span class="what"><b>Heavy Shot</b> <span class="tag notable">Notable</span><span class="does">Quarrel can be held: release one heavy bolt that drives through the line and throws enemies far back.</span><span class="why">A second form for Quarrel. Choose which one it uses on this place's card.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">36</span><span class="what"><b>Long Wake</b> <span class="tag notable">Notable</span><span class="does">The Millwheel holds its momentum 60% longer after the last hit, +6% Movement Speed.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 18</span><span class="step">37</span><span class="what"><b>Steady Aim</b> <span class="does">+1.5% Critical Strike Chance, +8% Damage, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">38</span><span class="what"><b>Dusk</b> <span class="does">+12 Maximum Life, +6 Armour, +3% damage for crossbow shots.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="at-level">Level 19</span><span class="step">39</span><span class="what"><b>Umbral Reach</b> <span class="tag notable">Notable</span><span class="does">+30% area for Umbra, +50% duration for Umbra.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="step">40</span><span class="what"><b>Fletching</b> <span class="does">+12% damage for Quarrel, +3% damage for crossbow shots.</span></span></li>
+<li class="minor" style="--tint:#8a6fd1"><span class="at-level">Level 20</span><span class="step">41</span><span class="what"><b>Dusk</b> <span class="does">+12 Maximum Life, +0.5 Mana Regenerated per Second, +3% damage for crossbow shots.</span></span></li>
+<li class="notable" style="--tint:#8a6fd1"><span class="step">42</span><span class="what"><b>Deep Umbra</b> <span class="tag notable">Notable</span><span class="does">+40% damage for Umbra, Umbra heals 1 life for each enemy it bites, -20% cooldown for Umbra, +20% damage for crossbow shots.</span></span></li>
+</ol>
+<p>Past level 20 the points keep coming. The route goes on with Last Light. More life from the stone path: the right answer to a build that gave up its armour.</p>
+</section>
+<section id="lean" aria-labelledby="lean-title">
+<h2 id="lean-title">Lean on Quarrel</h2>
+<p>Roll, then shoot. Quarrel is strongest in the three seconds after a roll or a step, so move often and fire right after.</p>
+<p>Open with Ghost Wave down the line of a pack, and drop Umbra when they reach you.</p>
+</section>
+<section id="legendaries" aria-labelledby="legendaries-title">
+<h2 id="legendaries-title">Legendaries</h2>
+<p>About one drop in 197 is a legendary, and you can wear 6 at once. These are the ones made for this build. Each is good worn alone, and together they change how the build plays.</p>
+<p>Every area drops every legendary. The last column says where each is most likely: those areas drop its kind more often.</p>
+<div class="table wide"><table><thead><tr><th scope="col">Item</th><th scope="col" class="num">Slot</th><th scope="col" class="num">Power</th><th scope="col" class="num">What it changes</th><th scope="col" class="num">Most likely in</th></tr></thead>
+<tbody>
+<tr><th scope="row"><b>Quietshot</b></th><td class="num">Weapon</td><td class="num">Quarrels pass through two more enemies, and for 3 s after a Dodge Roll you deal +60% damage.</td><td class="num">A roll before you shoot is worth more than any line on your gear, and one bolt goes through a whole line of enemies.</td><td class="num">Hourfall Caves, the Columned Hall, the Shared Threshold, the Uncounted Shore and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Nightjar Gloves</b></th><td class="num">Hands</td><td class="num">For 2 s after a Dodge Roll, every Quarrel looses two more bolts in a fan beside it.</td><td class="num">Each roll turns the next shots into a fan of three bolts, so a roll into a pack is an attack.</td><td class="num">Hourfall Caves, the Columned Hall and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Longsight Coat</b></th><td class="num">Chest</td><td class="num">Quarrels fly 40% further and hit 25% harder, and every shot throws what it strikes three times as far back.</td><td class="num">You shoot from much further back, and whatever reaches you is thrown away again.</td><td class="num">Hourfall Caves, the Columned Hall and the Inner Hall</td></tr>
+<tr><th scope="row"><b>Mist-Treader Boots</b></th><td class="num">Feet</td><td class="num">Every roll leaves an Undertow where you land, at most once a second, and your roll comes back 15% sooner.</td><td class="num">You roll more often, and each roll leaves an Undertow behind. Any build can wear them; this one rolls most.</td><td class="num">Anywhere alike, and more often in the Inner Hall</td></tr>
+</tbody></table></div>
+<p>Chase the Quietshot first. It is a weapon, and the other pieces all build on the roll it rewards. You can wear six legendaries at once, so a full Quietshot set still leaves room for the boots.</p>
+</section>
+<section id="gear" aria-labelledby="gear-title">
+<h2 id="gear-title">Gear</h2>
+<div class="two"><div><h3>Look for</h3><ul>
+<li>A crossbow: the Hand Crossbow, the Reed Crossbow, the Warden&#39;s Arbalest, the Gale Repeater, the Longwatch Arbalest, the Stormlatch Repeater, the Longreach Arbalest and the Galeburst Repeater.</li>
+<li><b>Quick</b>: +4% to 8% Attack Speed, more on higher-level items (weapon, hands and charm)</li>
+<li><b>Honed</b>: +5% to 10% Damage, more on higher-level items (weapon, hands and charm)</li>
+<li><b>Hale</b>: +8 to 16 Maximum Life, more on higher-level items (head, chest, hands, legs, feet and charm)</li>
+</ul></div><div><h3>Avoid</h3><ul>
+<li>Any weapon that is not a crossbow. Without one Quarrel is Cleave again, and The Long Shadow keeps its life, its speed, Ghost Wave and Umbra but none of the damage it gives your shots.</li>
+<li>Standing still. The Veil only works after you move.</li>
+<li>Armour to make up for the keystone. Life does more for you.</li>
+</ul></div></div>
+</section>
+<section id="strengths" aria-labelledby="strengths-title">
+<h2 id="strengths-title">Strengths and weak spots</h2>
+<div class="two"><div><h3>Strong at</h3><ul>
+<li>Getting going. It was the slowest build to reach level 10.</li>
+<li>Getting out of trouble. No build moves as much or as often.</li>
+<li>The boss, once it is grown. Played steadily it won 100% of its fights at level 15.</li>
+</ul></div><div><h3>Weak at</h3><ul>
+<li>The boss at level 10. Played steadily it won 67% of its fights there. Get a few more levels before you go.</li>
+<li>Fights you cannot step out of. If you are held in place, your low armour shows.</li>
+</ul></div></div>
+</section>
+
+<section id="numbers" aria-labelledby="numbers-title">
+<h2 id="numbers-title">Measured</h2>
+<p>Played steadily, this build reached level 20 in about 1 h 25 min of play and died 1.7 times an hour. Played carelessly it died 27.9 times an hour and won 83% of its fights with the boss at level 10.</p>
+<div class="charts">
+<figure class="bars">
+<figcaption><b>Time to level 15</b> <span>shorter is faster</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:84%"></span></span><span class="bar-value">43 min</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:85%"></span></span><span class="bar-value">43 min</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:98%"></span></span><span class="bar-value">50 min</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">51 min</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:79%"></span></span><span class="bar-value">41 min</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10</b> <span>seconds to win, shorter is better</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:39%"></span></span><span class="bar-value">22 s</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:68%"></span></span><span class="bar-value">39 s</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">57 s</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:51%"></span></span><span class="bar-value">29 s</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">27 s</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>The boss at level 10, played carelessly</b> <span>share of fights won</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">100%</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">90%</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:83%"></span></span><span class="bar-value">83%</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:33%"></span></span><span class="bar-value">33%</span></li></ul>
+</figure>
+<figure class="bars">
+<figcaption><b>Deaths an hour, played carelessly</b> <span>fewer is safer</span></figcaption>
+<ul><li><span class="bar-name"><a href="/guide/builds/stormcaller/">Stormcaller</a></span><span class="bar-track"><span class="bar-fill" style="width:47%"></span></span><span class="bar-value">13</span></li><li><span class="bar-name"><a href="/guide/builds/bulwark/">Emberwarden</a></span><span class="bar-track"><span class="bar-fill" style="width:19%"></span></span><span class="bar-value">5.2</span></li><li><span class="bar-name"><a href="/guide/builds/whirlwind/">Maelstrom</a></span><span class="bar-track"><span class="bar-fill" style="width:37%"></span></span><span class="bar-value">10.2</span></li><li class="here"><span class="bar-name"><a href="/guide/builds/windrunner/">Nightshot</a></span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">27.9</span></li><li><span class="bar-name"><a href="/guide/builds/echo-weaver/">The Echo</a></span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span><span class="bar-value">25</span></li></ul>
+</figure>
+</div>
+<div class="table wide"><table><thead><tr><th scope="col">Build</th><th scope="col" class="num">Level 10</th><th scope="col" class="num">Level 15</th><th scope="col" class="num">Level 20</th><th scope="col" class="num">Kills a minute</th><th scope="col" class="num">Boss at 10</th><th scope="col" class="num">Boss at 10, careless</th><th scope="col" class="num">Deaths an hour, careless</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="/guide/builds/stormcaller/">Stormcaller</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 10 min</td><td class="num">5.2</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 42% life left</td><td class="num">13</td></tr>
+<tr><th scope="row"><a href="/guide/builds/bulwark/">Emberwarden</a></th><td class="num">22 min</td><td class="num">43 min</td><td class="num">1 h 15 min</td><td class="num">4.9</td><td class="num">100% won, 100% life left</td><td class="num">100% won, 84% life left</td><td class="num">5.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/whirlwind/">Maelstrom</a></th><td class="num">25 min</td><td class="num">50 min</td><td class="num">1 h 29 min</td><td class="num">4.1</td><td class="num">100% won, 89% life left</td><td class="num">90% won, 35% life left</td><td class="num">10.2</td></tr>
+<tr><th scope="row"><a href="/guide/builds/windrunner/">Nightshot</a></th><td class="num">28 min</td><td class="num">51 min</td><td class="num">1 h 25 min</td><td class="num">4.4</td><td class="num">67% won, 87% life left</td><td class="num">83% won, 51% life left</td><td class="num">27.9</td></tr>
+<tr><th scope="row"><a href="/guide/builds/echo-weaver/">The Echo</a></th><td class="num">22 min</td><td class="num">41 min</td><td class="num">1 h 13 min (75% of runs)</td><td class="num">4.8</td><td class="num">100% won, 100% life left</td><td class="num">33% won, 28% life left</td><td class="num">25</td></tr>
+</tbody></table></div>
+<p>These numbers come from the game's own rules, played by a simulated player 4 times per build from a fresh character. The steady player steps out of attacks it can see coming, drinks a life flask at 30% life and never rolls. The careless player never steps out of anything, drinks a life flask at 15% life and never rolls. Both follow the route on the page and wear whatever raises their damage and toughness most.</p>
+<p>A simulated player walks straight to the next fight and never stops to read an item, so a person takes longer to reach each level. Compare the builds with each other, not with your own clock.</p>
+<p>They were measured on balance 28ecc70fb41f3cb3. The game is now at balance 4a7f20f2ff16086a.</p>
+</section>
+<section id="questions" aria-labelledby="questions-title">
+<h2 id="questions-title">Questions</h2>
+<div class="guide-questions"><div><h3>What weapon and Skill Tree paths does Nightshot use?</h3>
+<p>Nightshot focuses on crossbow and shadow. Its level 20 route allocates 42 places across The Long Shadow (42).</p></div>
+<div><h3>What is the main skill and keystone for Nightshot?</h3>
+<p>The build leans on Quarrel. Its keystone is Never Still (+20% Attack Speed, +15% Movement Speed, -40% Armour, -30% cooldown for movement skills, +50% damage for crossbow shots).</p></div>
+<div><h3>Which legendary should Nightshot chase first?</h3>
+<p>Chase the Quietshot (weapon) first: Quarrels pass through two more enemies, and for 3 s after a Dodge Roll you deal +60% damage. Every area can drop it. Most likely drop areas: Hourfall Caves, the Columned Hall, the Shared Threshold, the Uncounted Shore and the Inner Hall.</p></div></div>
+</section>
+<nav class="next" aria-label="Next page"><a href="/guide/builds/echo-weaver/"><span>Next</span>The Echo</a></nav>
+</main>
+<footer class="foot">
+<p>Open beta guide. Every number on these pages is read from the game itself when the site is built, so a change to the game changes the guide with it.</p>
+<p><a href="/">Home</a><span aria-hidden="true">·</span><a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/guide/">Guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a></p>
+</footer>
+  </body>
+</html>

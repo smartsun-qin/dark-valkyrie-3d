@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <style>@view-transition{navigation:auto}</style>
+    <script>
+      (function () {
+        var quiet = function () {};
+        var guard = function (event) {
+          var transition = event.viewTransition;
+          if (!transition) return;
+          ['ready', 'finished', 'updateCallbackDone'].forEach(function (key) {
+            var promise = transition[key];
+            if (promise && typeof promise.catch === 'function') promise.catch(quiet);
+          });
+          if (document.visibilityState === 'hidden' && typeof transition.skipTransition === 'function') transition.skipTransition();
+        };
+        window.addEventListener('pageswap', guard);
+        window.addEventListener('pagereveal', guard);
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>暗夜女武神 · 3D版</title>
+    <meta name="description" content="暗夜女武神 · 3D版, a free open-source 3D action RPG in your browser. Battle through four voiced acts, hunt legendary loot and build a hero. No download required." />
+    <meta name="theme-color" content="#171411" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://theloststorm.com/" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/dark-valkyrie-3d/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/dark-valkyrie-3d/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/dark-valkyrie-3d/apple-touch-icon.png" />
+    <link rel="manifest" href="/dark-valkyrie-3d/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="暗夜女武神 · 3D版" />
+    <meta property="og:url" content="https://theloststorm.com/" />
+    <meta property="og:title" content="暗夜女武神 · 3D版" />
+    <meta property="og:description" content="暗夜女武神 · 3D版, a free open-source 3D action RPG in your browser. Battle through four voiced acts, hunt legendary loot and build a hero. No download required." />
+    <meta property="og:image" content="https://theloststorm.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words 暗夜女武神 · 3D版." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="暗夜女武神 · 3D版" />
+    <meta name="twitter:description" content="暗夜女武神 · 3D版, a free open-source 3D action RPG in your browser. Battle through four voiced acts, hunt legendary loot and build a hero. No download required." />
+    <meta name="twitter:image" content="https://theloststorm.com/og.jpg" />
+    <meta name="twitter:image:alt" content="The hero stands with a sword in a shaft of pale light in the mist, beside the words 暗夜女武神 · 3D版." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"The Lost Storm","url":"https://theloststorm.com/","@id":"https://theloststorm.com/#website","alternateName":["Lost Storm","theloststorm.com"],"description":"Play The Lost Storm, a free open-source 3D action RPG in your browser. Battle through four voiced acts, hunt legendary loot and build a hero. No download required.","inLanguage":"en","publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"},"potentialAction":{"@type":"SearchAction","target":"https://theloststorm.com/heroes/?name={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://theloststorm.com/#brand","name":"The Lost Storm","alternateName":["Lost Storm","theloststorm.com"],"url":"https://theloststorm.com/","logo":{"@type":"ImageObject","url":"https://theloststorm.com/icon-512.png","contentUrl":"https://theloststorm.com/icon-512.png","width":512,"height":512},"image":"https://theloststorm.com/og.jpg","sameAs":["https://discord.gg/XTRePF4HJs","https://github.com/marginsystems/the-lost-storm"],"parentOrganization":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"}},{"@type":"VideoGame","name":"The Lost Storm","url":"https://theloststorm.com/","@id":"https://theloststorm.com/#game","description":"Play The Lost Storm, a free open-source 3D action RPG in your browser. Battle through four voiced acts, hunt legendary loot and build a hero. No download required.","image":"https://theloststorm.com/og.jpg","genre":["Action role-playing game","Hack and slash"],"gamePlatform":"Web browser","availableOnDevice":["Desktop computer","Mobile phone"],"playMode":["SinglePlayer"],"operatingSystem":"Any","license":"https://opensource.org/licenses/MIT","applicationCategory":"GameApplication","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://theloststorm.com/play/"},"screenshot":[{"@type":"ImageObject","contentUrl":"https://theloststorm.com/landing/tree-1200.webp","url":"https://theloststorm.com/landing/tree-1200.webp","width":1200,"height":675,"caption":"The 1,293-place Skill Tree: five weapon paths spiral outward with an allocated build glowing across the Gathering Storm."},{"@type":"ImageObject","contentUrl":"https://theloststorm.com/landing/hideout-1200.webp","url":"https://theloststorm.com/landing/hideout-1200.webp","width":1200,"height":675,"caption":"The Hideout at night: roaring campfire flames, warm lanterns, wet reflective stone, the solid waypoint, and the Wardens."}],"trailer":{"@type":"VideoObject","name":"The Lost Storm gameplay in the Hourfall Caves","description":"The developer introduces a fire build as a pack of enemies closes in underground.","thumbnailUrl":["https://theloststorm.com/landing/fire.webp"],"uploadDate":"2026-12-17T20:45:15Z","duration":"PT9S","contentUrl":"https://theloststorm.com/landing/fire.mp4","width":1152,"height":648,"inLanguage":"en"},"sameAs":["https://discord.gg/XTRePF4HJs","https://github.com/marginsystems/the-lost-storm"],"publisher":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"}},{"@type":"SoftwareSourceCode","@id":"https://theloststorm.com/#source","name":"The Lost Storm","description":"Play The Lost Storm, a free open-source 3D action RPG in your browser. Battle through four voiced acts, hunt legendary loot and build a hero. No download required.","codeRepository":"https://github.com/marginsystems/the-lost-storm","license":"https://opensource.org/licenses/MIT","programmingLanguage":["TypeScript","GLSL"],"runtimePlatform":"Web browser","author":{"@type":"Organization","name":"Mergestorm","url":"https://mergestorm.ai"}},{"@type":"FAQPage","@id":"https://theloststorm.com/#faq","url":"https://theloststorm.com/","mainEntity":[{"@type":"Question","name":"Is there a free Diablo-like game I can play in my browser?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Lost Storm is a free 3D isometric action RPG in the same genre: you cut through packs of monsters, pick up gear with random affixes and level your hero across four voiced acts. It runs in a browser tab at theloststorm.com, with nothing to download and no account to make."}},{"@type":"Question","name":"Is there a game like Path of Exile with no download?","acceptedAnswer":{"@type":"Answer","text":"The Lost Storm has a large passive Skill Tree in that spirit: hundreds of nodes on five paths, some of which change how a skill works, such as Cleave turning into a burning Firewheel. It plays in the browser on desktop or phone, so there is no client to install."}},{"@type":"Question","name":"Is The Lost Storm really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The whole game is free to play in the browser, with no download and no account required. Your progress saves automatically in your browser."}},{"@type":"Question","name":"Can I play it on my phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. On a desktop you click to move and attack; on a phone you play with touch, in the same browser game."}},{"@type":"Question","name":"Is The Lost Storm open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. The client is open source under the MIT licence on GitHub (marginsystems/the-lost-storm), listed on Open Web Arcade, and built by Mergestorm. Models, animations and textures come from free libraries listed in the asset credits."}}]}]}</script>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/dark-valkyrie-3d/assets/cinzel-latin-700-normal-Dkw14w9r.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/dark-valkyrie-3d/assets/alegreya-sans-latin-400-normal-DtLlO8BS.woff2" />
+    <link rel="preload" as="image" type="image/webp" href="/dark-valkyrie-3d/landing/foundry.webp" fetchpriority="high" />
+    <script type="module" crossorigin src="/dark-valkyrie-3d/assets/landing-CNEG63sj.js"></script>
+    <link rel="modulepreload" crossorigin href="/dark-valkyrie-3d/assets/crest-icon-r2wpoUEh.js">
+    <link rel="modulepreload" crossorigin href="/dark-valkyrie-3d/assets/invite-link-DmBIDMSa.js">
+    <link rel="modulepreload" crossorigin href="/dark-valkyrie-3d/assets/leave-DKTlfD0D.js">
+    <link rel="modulepreload" crossorigin href="/dark-valkyrie-3d/assets/header-Dfl71Ogz.js">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/landing-DKVzQ6Je.css">
+    <link rel="stylesheet" crossorigin href="/dark-valkyrie-3d/assets/fonts-CjGUjM0A.css">
+  </head>
+  <body>
+    <div class="site-header-mount" data-site-header></div>
+    <header class="hero" id="top">
+      <div class="dawn" aria-hidden="true">
+        <img src="/dark-valkyrie-3d/landing/foundry.webp" alt="" width="1983" height="793" fetchpriority="high" decoding="async" />
+      </div>
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-body">
+          <p class="kicker home-rise home-rise-1">
+            Open beta
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <a class="studio-credit" href="https://mergestorm.ai">Built by <strong>Mergestorm</strong><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+          </p>
+          <h1 class="home-rise home-rise-2"><span class="wordmark-the">The</span> <span class="wordmark-lost">Lost</span> <span class="wordmark-storm">Storm</span></h1>
+          <p class="lede home-rise home-rise-3">A <strong>100% free</strong> action RPG in your browser. Call down lightning, hunt legendary gear and take on the storm.</p>
+          <div class="actions home-rise home-rise-4">
+            <a class="play" href="/dark-valkyrie-3d/play/">Play free now</a>
+            <a class="watch" href="#gameplay"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" stroke="currentColor" fill="none"/><path d="M10 7v10l7-5z" fill="currentColor"/></svg> Watch gameplay</a>
+          </div>
+          <div class="hero-meta home-rise home-rise-5">
+            <p class="fine">No download · No account · No pay-to-win</p>
+            <p class="live-now" id="live-now" aria-live="polite"><span class="live-dot" aria-hidden="true"></span><b id="live-now-count">0</b> playing now</p>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <main>
+      <section id="gameplay" class="played" aria-labelledby="played-title" data-reveal>
+        <div class="reel-copy">
+          <p class="kicker">Recorded in game</p>
+          <h2 id="played-title">Into the fight</h2>
+          <p>Set the Hourfall Caves ablaze or take on an Echo in the Lava Depths. Both fights run right in a browser.</p>
+          <div class="shots" role="group" aria-label="Choose a gameplay clip">
+            <button type="button" aria-controls="fire" aria-pressed="true">
+              <img src="/dark-valkyrie-3d/landing/fire.webp" loading="lazy" alt="" width="112" height="63" />
+              <span>Fire build<small>With commentary · 0:09</small></span>
+            </button>
+            <button type="button" aria-controls="echo" aria-pressed="false">
+              <img src="/dark-valkyrie-3d/landing/echo.webp" loading="lazy" alt="" width="112" height="63" />
+              <span>Echo boss fight<small>Lava Depths · 0:12</small></span>
+            </button>
+          </div>
+        </div>
+        <div class="clip-frame">
+          <video id="fire" class="clip-video" controls muted loop playsinline preload="none" width="1152" height="648" data-poster="/landing/fire.webp" aria-label="A fire build in the Hourfall Caves with developer commentary">
+            <source src="/dark-valkyrie-3d/landing/fire.webm" type="video/webm; codecs=av01.0.05M.08,opus" />
+            <source src="/dark-valkyrie-3d/landing/fire.mp4" type="video/mp4" />
+            <track kind="captions" label="English" srclang="en" src="/dark-valkyrie-3d/landing/fire.vtt" />
+          </video>
+          <video id="echo" class="clip-video" controls muted loop playsinline preload="none" width="1600" height="900" data-poster="/landing/echo.webp" aria-label="Defeating an Echo in the Lava Depths" hidden>
+            <source src="/dark-valkyrie-3d/landing/echo.webm" type="video/webm; codecs=av01.0.08M.08" />
+            <source src="/dark-valkyrie-3d/landing/echo.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </section>
+
+      <section class="meet" data-reveal>
+        <div>
+          <p class="kicker">Choose your hero</p>
+          <h2>Steel or lightning?</h2>
+          <p>Spin through a pack with the Wayfarer’s Firewheel or cast Standing Storm as the Mage. Try both before you enter the Hall of Time.</p>
+          <div class="actions">
+            <a class="play" href="/heroes/">Heroes &amp; Skill Tree</a>
+            <a class="play quiet" href="https://discord.gg/XTRePF4HJs" target="_blank" rel="noopener">Join the Discord</a>
+          </div>
+        </div>
+        <div class="hero-stage" id="hero-stage" data-hero="man">
+          <div class="hero-portrait">
+            <picture class="hero-still" data-hero-still="man">
+              <source type="image/avif" srcset="/dark-valkyrie-3d/landing/hero-man.avif" />
+              <img src="/dark-valkyrie-3d/landing/hero-man.webp" width="840" height="1120" alt="The hero stands in a shaft of light on black rock, the mist drifting around him." loading="lazy" decoding="async" />
+            </picture>
+            <picture class="hero-still" data-hero-still="woman">
+              <source type="image/avif" data-srcset="/landing/hero-woman.avif" />
+              <img data-src="/landing/hero-woman.webp" width="840" height="1120" alt="The heroine, a red-haired mage in a black and gold top, shorts and fishnets, stands with a hand on her hip in a shaft of light on black rock, the mist drifting around her." decoding="async" />
+            </picture>
+            <video class="hero-loop" data-hero-loop="man" muted loop playsinline disablepictureinpicture preload="none" width="840" height="1120" aria-hidden="true">
+              <source data-src="/landing/hero-man.webm" type="video/webm; codecs=av01.0.05M.08" />
+              <source data-src="/landing/hero-man.mp4" type="video/mp4" />
+            </video>
+            <video class="hero-loop" data-hero-loop="woman" muted loop playsinline disablepictureinpicture preload="none" width="840" height="1120" aria-hidden="true">
+              <source data-src="/landing/hero-woman.webm" type="video/webm; codecs=av01.0.05M.08" />
+              <source data-src="/landing/hero-woman.mp4" type="video/mp4" />
+            </video>
+            <div class="hero-portrait-bar">
+              <div class="hero-pick" role="group" aria-label="Who wakes">
+                <button type="button" class="hero-pick-option" data-pick="man" aria-pressed="true">Wayfarer</button>
+                <button type="button" class="hero-pick-option" data-pick="woman" aria-pressed="false">Mage</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="blocks" aria-label="What you do">
+        <article class="block" data-reveal>
+          <picture>
+            <source type="image/avif" srcset="/dark-valkyrie-3d/assets/loot-640-DtqoJOeI.avif 640w, /dark-valkyrie-3d/assets/loot-1200-CXhSYofY.avif 1200w" sizes="(max-width: 760px) 100vw, 62vw" />
+            <source type="image/webp" srcset="/dark-valkyrie-3d/assets/loot-640-BozhCNAk.webp 640w, /dark-valkyrie-3d/assets/loot-1200-DUPHruff.webp 1200w" sizes="(max-width: 760px) 100vw, 62vw" />
+            <img src="/dark-valkyrie-3d/assets/loot-640-BozhCNAk.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Beams of golden and blue light rise from Legendary and Rare gear dropped across glowing stone in the Lava Depths." />
+          </picture>
+          <div class="block-text">
+            <h2>Fight, loot, level</h2>
+            <p>Click, WASD, or touch on mobile. Slay packs for gold and rolled rares or legendaries, then spend every level on the Skill Tree.</p>
+          </div>
+        </article>
+        <article class="block" data-reveal>
+          <picture>
+            <source type="image/avif" srcset="/dark-valkyrie-3d/landing/tree-640.avif 640w, /dark-valkyrie-3d/landing/tree-1200.avif 1200w" sizes="(max-width: 760px) 100vw, 62vw" />
+            <source type="image/webp" srcset="/dark-valkyrie-3d/landing/tree-640.webp 640w, /dark-valkyrie-3d/landing/tree-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 62vw" />
+            <img src="/dark-valkyrie-3d/landing/tree-640.webp" width="1200" height="675" loading="lazy" decoding="async" alt="The 1,293-place Skill Tree: five weapon paths spiral outward with an allocated build glowing across the Gathering Storm." />
+          </picture>
+          <div class="block-text">
+            <h2>Build and share your hero</h2>
+            <p>Chart five paths across 1,293 places to reshape Cleave into Firewheel or chain forked lightning. Plan routes on <a href="/heroes/">Heroes &amp; Skill Tree</a> or read the <a href="/dark-valkyrie-3d/guide/">player's guide</a>.</p>
+          </div>
+        </article>
+        <article class="block" data-reveal>
+          <picture>
+            <source type="image/avif" srcset="/dark-valkyrie-3d/landing/hideout-640.avif 640w, /dark-valkyrie-3d/landing/hideout-1200.avif 1200w" sizes="(max-width: 760px) 100vw, 62vw" />
+            <source type="image/webp" srcset="/dark-valkyrie-3d/landing/hideout-640.webp 640w, /dark-valkyrie-3d/landing/hideout-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 62vw" />
+            <img src="/dark-valkyrie-3d/landing/hideout-640.webp" width="1200" height="675" loading="lazy" decoding="async" alt="The Hideout at night: roaring campfire flames, warm lanterns, wet reflective stone, the solid waypoint, and the Wardens." />
+          </picture>
+          <div class="block-text">
+            <h2>At the Hideout fire</h2>
+            <p>Trade with the Wardens, share stash across six characters, appraise drops, and jump straight to any unlocked waypoint.</p>
+            
+            <aside class="live" id="live" aria-label="Players and ladder">
+              <div class="live-panel">
+                <div class="live-card">
+                  <p class="live-head"><span class="live-dot" aria-hidden="true"></span><b id="live-online">0</b> playing now</p>
+                  <h3>Ladder</h3>
+                  <ol class="live-top" id="live-top"></ol>
+                  <p class="live-empty" id="live-empty" hidden>No one on the ladder yet. Be the first.</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </article>
+      </section>
+
+      <section class="quickstart" aria-labelledby="quickstart-title" data-reveal>
+        <p class="section-title">How to play</p>
+        <div class="quickstart-head">
+          <h2 id="quickstart-title">From first strike to level 80</h2>
+          <div class="quickstart-actions">
+            <a class="play quiet" href="/dark-valkyrie-3d/guide/start/">Starter guide</a>
+            <a class="play quiet" href="/heroes/">Skill Tree planner</a>
+          </div>
+        </div>
+        <div class="quickstart-grid home-card-stagger">
+          <article class="quickstart-card home-card">
+            <p class="quickstart-step">01 · Controls</p>
+            <h3>Click, WASD, or touch</h3>
+            <p>Move and swing with click, WASD, or touch. Press Space to dodge slams and 1-2 for flasks.</p>
+          </article>
+          <article class="quickstart-card home-card">
+            <p class="quickstart-step">02 · Campaign</p>
+            <h3>Four voiced acts</h3>
+            <p>Fight from the Hall of Time and Lava Depths to the Uncounted Shore, solo or in 4-player live co-op.</p>
+          </article>
+          <article class="quickstart-card home-card">
+            <p class="quickstart-step">03 · Builds</p>
+            <h3>1,293-place tree</h3>
+            <p>Unlock keystones that reshape skills, then inspect builds and gear on <a href="/heroes/">Heroes</a>.</p>
+          </article>
+          <article class="quickstart-card home-card">
+            <p class="quickstart-step">04 · Community</p>
+            <h3>Hideout, Auction &amp; Forums</h3>
+            <p>Explore the <a href="/armory/">Armory</a>, browse the <a href="/auction/">Auction House</a> and share builds or feedback on the <a href="/forums/">Forums</a>.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="changelog" aria-labelledby="changelog-title" data-reveal>
+        <h2 id="changelog-title" class="section-title">Latest update</h2>
+        <div class="changelog-latest" data-changelog>
+<div class="changelog-head">
+<p class="changelog-date"><span class="changelog-version">Beta 1.11</span><time datetime="2026-12-28">28 December 2026</time></p>
+<h3 class="changelog-name"><a href="/changelog/#update-2026-12-28">The Reckoner’s clock</a></h3>
+<a class="changelog-more" href="/changelog/#update-2026-12-28">Read the full notes</a>
+</div>
+<div class="changelog-body"><p class="changelog-summary">Roll under a flying clock hand at the Last Gate, plant your feet and turn the opening into a three-cut counterattack.</p><ul class="changelog-picks" aria-label="Highlights"><li class="changelog-pick changelog-pick-pictured"><img class="changelog-pick-image" src="/changelog/beta-1-11/the-reckoner.webp" width="1200" height="675" loading="lazy" decoding="async" alt="A red-cloaked Warrior rolls past the Reckoner as a brass clock hand streaks across the flooded dial." /><div class="changelog-pick-copy"><h3 class="changelog-pick-title">Watch the Reckoner’s hand</h3><p class="changelog-pick-text">A brass hand gathers in the Reckoner’s palm before he flings it across the flooded dial. His shoulder tips forward just before he commits.</p></div></li><li class="changelog-pick changelog-pick-pictured"><img class="changelog-pick-image" src="/changelog/beta-1-11/cleave.webp" width="1200" height="675" loading="lazy" decoding="async" alt="The Warrior steps in from the right, sword extended against the Reckoner’s blue plate." /><div class="changelog-pick-copy"><h3 class="changelog-pick-title">Carry the cut through</h3><p class="changelog-pick-text">The Warrior steps into Cleave, draws the sword back across the body and turns from the hips for the final blow. Sparks show where the edge caught the armour.</p></div></li></ul></div>
+</div>
+      </section>
+
+      <section class="opensource" aria-labelledby="opensource-title" data-reveal>
+        <p class="section-title">Open source &amp; community</p>
+        <div class="opensource-layout">
+          <div class="opensource-copy">
+            <h2 id="opensource-title">Explore the source code</h2>
+            <p>MIT-licensed TypeScript and Three.js with no closed launcher and zero pay-to-win. Read the simulation, inspect every number, or fork the repo on GitHub.</p>
+            <div class="opensource-metrics">
+              <a class="opensource-metric" href="https://github.com/marginsystems/the-lost-storm/stargazers">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+                <span>
+                  <span class="opensource-metric-value" data-github-stars>18</span>
+                  <span class="opensource-metric-label">GitHub Stars</span>
+                </span>
+              </a>
+              <a class="opensource-metric" href="https://github.com/marginsystems/the-lost-storm/forks">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/></svg>
+                <span>
+                  <span class="opensource-metric-value" data-github-forks>11</span>
+                  <span class="opensource-metric-label">GitHub Forks</span>
+                </span>
+              </a>
+              <a class="opensource-metric" href="https://github.com/marginsystems/the-lost-storm/blob/main/LICENSE">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg>
+                <span>
+                  <span class="opensource-metric-value">MIT</span>
+                  <span class="opensource-metric-label">Open Licence</span>
+                </span>
+              </a>
+            </div>
+            <div class="actions">
+              <a class="play quiet" href="https://github.com/marginsystems/the-lost-storm">Star on GitHub</a>
+              <a class="play quiet" href="/forums/">Visit the Forums</a>
+              <a class="play quiet" href="/support/">Supporter Packs</a>
+            </div>
+          </div>
+          <div class="opensource-cards home-card-stagger">
+            <a class="opensource-card home-card" href="https://openwebarcade.com/games/the-lost-storm">
+              <span class="opensource-card-kicker">Open Web Arcade</span>
+              <strong>Playable on Open Web Arcade</strong>
+              <span>Instant, zero-install browser gaming built for the open web.</span>
+            </a>
+            <a class="opensource-card home-card" href="/forums/">
+              <span class="opensource-card-kicker">Community Noticeboard</span>
+              <strong>Builds, Feedback &amp; Bugs</strong>
+              <span>Discuss Skill Tree routes and report bugs with your game account.</span>
+            </a>
+            <a class="opensource-card home-card" href="https://mergestorm.ai">
+              <span class="opensource-card-kicker">Built by Mergestorm</span>
+              <strong>From code to combat</strong>
+              <span>See how Mergestorm takes each update from code review to the game you play.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title" data-reveal>
+        <div class="faq-shell">
+          <div class="faq-aside">
+            <p class="section-title">FAQ</p>
+            <h2 id="faq-title">Questions players ask</h2>
+            <p>Find a build in the guide or ask another player in the forums.</p>
+            <div class="faq-aside-links">
+              <a class="play quiet" href="/dark-valkyrie-3d/guide/">Player's guide</a>
+              <a class="play quiet" href="/forums/">Forums</a>
+            </div>
+          </div>
+          <div class="faq-list"><details class="faq-item"><summary class="faq-trigger"><h3>Is there a free Diablo-like game I can play in my browser?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. The Lost Storm is a free 3D isometric action RPG in the same genre: you cut through packs of monsters, pick up gear with random affixes and level your hero across four voiced acts. It runs in a browser tab at theloststorm.com, with nothing to download and no account to make.</p><p class="faq-more"><a href="/guide/games-like-diablo/">How it compares with a game you install</a></p></div></details><details class="faq-item"><summary class="faq-trigger"><h3>Is there a game like Path of Exile with no download?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-body"><p>The Lost Storm has a large passive Skill Tree in that spirit: hundreds of nodes on five paths, some of which change how a skill works, such as Cleave turning into a burning Firewheel. It plays in the browser on desktop or phone, so there is no client to install.</p></div></details><details class="faq-item"><summary class="faq-trigger"><h3>Is The Lost Storm really free?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. The whole game is free to play in the browser, with no download and no account required. Your progress saves automatically in your browser.</p><p class="faq-more"><a href="/guide/free-browser-action-rpg/">What is free and how to start</a></p></div></details><details class="faq-item"><summary class="faq-trigger"><h3>Can I play it on my phone?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. On a desktop you click to move and attack; on a phone you play with touch, in the same browser game.</p><p class="faq-more"><a href="/guide/play-on-phone/">How it plays on a phone</a></p></div></details><details class="faq-item"><summary class="faq-trigger"><h3>Is The Lost Storm open source?</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. The client is open source under the MIT licence on GitHub (marginsystems/the-lost-storm), listed on Open Web Arcade, and built by Mergestorm. Models, animations and textures come from free libraries listed in the asset credits.</p></div></details></div>
+        </div>
+      </section>
+
+      <section class="alpha" aria-labelledby="alpha-title" data-reveal>
+        <div class="alpha-head">
+          <h2 id="alpha-title">The whole game is free.</h2>
+          <a class="play" href="/dark-valkyrie-3d/play/">Play free</a>
+        </div>
+        <div class="alpha-copy">
+          <p>Play all four voiced acts. At level 60, take on the Descent. Your progress saves in your browser.</p>
+          <p>Open source under the MIT licence on <a href="https://github.com/marginsystems/the-lost-storm">GitHub</a> with open <a href="https://github.com/marginsystems/the-lost-storm/blob/main/ASSETS.md">asset credits</a>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="legal" aria-label="Guide and legal">
+        <a href="/heroes/">Heroes &amp; Tree</a><span aria-hidden="true">·</span><a href="/forums/">Forums</a><span aria-hidden="true">·</span><a href="/dark-valkyrie-3d/guide/">Player's guide</a><span aria-hidden="true">·</span><a href="/story/">Story</a><span aria-hidden="true">·</span><a href="/changelog/">Updates</a><span aria-hidden="true">·</span><a href="/support/">Support</a><span aria-hidden="true">·</span><a href="/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="/terms.html">Terms</a><span aria-hidden="true">·</span><a href="https://openwebarcade.com/games/the-lost-storm">Listed on Open Web Arcade</a><span aria-hidden="true">·</span><a href="https://mergestorm.ai">Built by Mergestorm</a>
+      </nav>
+      <nav class="socials" aria-label="Elsewhere">
+        <button class="copy" type="button" data-copy="https://theloststorm.com/?utm_source=friend"><span class="copy-idle">Copy link</span><span class="copy-done" aria-hidden="true">Copied</span></button>
+        <a class="icon-link" href="https://discord.gg/XTRePF4HJs" target="_blank" rel="noopener" aria-label="Discord"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a>
+        <a class="icon-link" href="https://github.com/marginsystems/the-lost-storm" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        
+      </nav>
+    </footer>
+  </body>
+</html>
