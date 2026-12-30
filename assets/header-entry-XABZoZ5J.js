@@ -1,4 +1,4 @@
-import { t as mountSiteHeader } from "./header-2WKvOSmy.js";
+import { t as mountSiteHeader } from "./header-2ksLEJAy.js";
 // src/site/header-entry.ts
 var mount = document.querySelector("[data-site-header]");
 if (mount !== null) mountSiteHeader(mount);

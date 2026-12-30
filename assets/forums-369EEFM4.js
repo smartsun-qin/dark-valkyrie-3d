@@ -1,6 +1,6 @@
-import { Yf as parseSupporterTier, lp as isFields, yp as readServerUrl } from "./crest-icon-Bk1EVhFd.js";
+import { Xf as parseSupporterTier, bp as readServerUrl, up as isFields } from "./crest-icon-BnAYLYAk.js";
 /* empty css               */
-import { a as createPixelAvatarSvg, n as createSupporterBadge, r as createSupporterMark, t as mountSiteHeader } from "./header-2WKvOSmy.js";
+import { a as createPixelAvatarSvg, n as createSupporterBadge, r as createSupporterMark, t as mountSiteHeader } from "./header-2ksLEJAy.js";
 // src/forums/forums-api.ts
 var FORUM_CATEGORY_INFO = [
 	{

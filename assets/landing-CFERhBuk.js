@@ -1,8 +1,8 @@
-import { D as fetchSiteGitHubEndpoint, yp as readServerUrl } from "./crest-icon-Bk1EVhFd.js";
+import { D as fetchSiteGitHubEndpoint, bp as readServerUrl } from "./crest-icon-BnAYLYAk.js";
 /* empty css               */
-import { S as createLobbyApi, c as sanitizeInviteName } from "./invite-link-BZQHFEbC.js";
+import { S as createLobbyApi, c as sanitizeInviteName } from "./invite-link-ClFfpDPU.js";
 import { a as gateUrls, c as acquisitionSource, i as whenIdle, r as wireLeave, s as gateView, t as LEAVE } from "./leave-DQNNQVt0.js";
-import { t as mountSiteHeader } from "./header-2WKvOSmy.js";
+import { t as mountSiteHeader } from "./header-2ksLEJAy.js";
 // src/landing/changelog.ts
 var REVEAL = {
 	armedClass: "armed",
