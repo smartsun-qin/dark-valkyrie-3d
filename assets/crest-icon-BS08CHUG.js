@@ -4254,7 +4254,6 @@ var APPEARANCE_LIMITS = {
 function plainHero(hero) {
 	return hero === "man" || hero === "woman";
 }
-/** Heroes selectable at character creation (苍蓝大陆 4职业全开; wight forms were oath-only upstream). */
 function starterHero(hero) {
 	return hero === "man" || hero === "woman" || hero === "wight_man" || hero === "wight_woman";
 }

@@ -1,6 +1,6 @@
-import { Cd as key, Ed as t, bp as readServerUrl } from "./crest-icon-BnAYLYAk.js";
-import { n as normaliseTypedCode, t as createDeviceApi } from "./device-api-BM3lWDbf.js";
-import { t as mountSiteHeader } from "./header-2ksLEJAy.js";
+import { Cd as key, Ed as t, bp as readServerUrl } from "./crest-icon-BS08CHUG.js";
+import { n as normaliseTypedCode, t as createDeviceApi } from "./device-api-D3v9KQDs.js";
+import { t as mountSiteHeader } from "./header-BZBkqYhV.js";
 // src/link/approve-step.ts
 function codeFromQuery(search) {
 	const raw = new URLSearchParams(search).get("code");

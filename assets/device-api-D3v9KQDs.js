@@ -1,4 +1,4 @@
-import { A as readSession, M as succeeded, O as headers, T as exchange, up as isFields, w as errorCodeOf } from "./crest-icon-BnAYLYAk.js";
+import { A as readSession, M as succeeded, O as headers, T as exchange, up as isFields, w as errorCodeOf } from "./crest-icon-BS08CHUG.js";
 // src/backend/device-api.ts
 var DEVICE_API = {
 	codePattern: /^[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/,

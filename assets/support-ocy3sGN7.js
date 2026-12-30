@@ -1,7 +1,7 @@
-import { Yf as SUPPORTER_PERKS, bp as readServerUrl, ep as tierReaches, t as createCrestIcon } from "./crest-icon-BnAYLYAk.js";
+import { Yf as SUPPORTER_PERKS, bp as readServerUrl, ep as tierReaches, t as createCrestIcon } from "./crest-icon-BS08CHUG.js";
 /* empty css               */
-import { i as isSafeCheckoutUrl, n as createSupporterApi, r as formatPackPrice, t as OFFLINE_PACKS_PAYLOAD } from "./supporter-api-Cmo4Oi6J.js";
-import { a as createPixelAvatarSvg, i as supporterTierLabel, r as createSupporterMark, t as mountSiteHeader } from "./header-2ksLEJAy.js";
+import { i as isSafeCheckoutUrl, n as createSupporterApi, r as formatPackPrice, t as OFFLINE_PACKS_PAYLOAD } from "./supporter-api-We6j-5bS.js";
+import { a as createPixelAvatarSvg, i as supporterTierLabel, r as createSupporterMark, t as mountSiteHeader } from "./header-BZBkqYhV.js";
 import { a as unfold, i as swapText, n as crossfade, t as createFold } from "./motion-CsPstU4H.js";
 // src/support/dom.ts
 function byId(id, kind) {

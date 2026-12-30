@@ -1,4 +1,4 @@
-import { Xf as parseSupporterTier, up as isFields } from "./crest-icon-BnAYLYAk.js";
+import { Xf as parseSupporterTier, up as isFields } from "./crest-icon-BS08CHUG.js";
 var OFFLINE_PACKS_PAYLOAD = {
 	enabled: false,
 	testMode: false,

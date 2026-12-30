@@ -1,6 +1,6 @@
-import "./crest-icon-BnAYLYAk.js";
+import "./crest-icon-BS08CHUG.js";
 /* empty css               */
-import "./header-entry-XABZoZ5J.js";
+import "./header-entry-D5_MFjio.js";
 // src/story/chapters.ts
 function chapterLabel(open, act) {
 	return open ? `Close ${act}` : `Read ${act}`;

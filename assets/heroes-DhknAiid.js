@@ -1,9 +1,9 @@
-import { Cc as canRefund, Fc as startingPlaces, Ju as describeMod, Qu as statLabel, Sc as canAllocate, Xu as isRatio, Yu as describeSkillMod, ad as ITEM_SLOTS, bp as readServerUrl, kc as placeLinks, qu as describeExactMod, zc as armTip } from "./crest-icon-BnAYLYAk.js";
+import { Cc as canRefund, Fc as startingPlaces, Ju as describeMod, Qu as statLabel, Sc as canAllocate, Xu as isRatio, Yu as describeSkillMod, ad as ITEM_SLOTS, bp as readServerUrl, kc as placeLinks, qu as describeExactMod, zc as armTip } from "./crest-icon-BS08CHUG.js";
 /* empty css               */
-import { t as loadContent } from "./content-stQUV4jB.js";
-import { S as createLobbyApi } from "./invite-link-ClFfpDPU.js";
-import { n as BUILD_SHARE, o as decodeBuild, s as encodeBuild, t as createProfileApi } from "./profile-api-JfyO5FS9.js";
-import { n as createSupporterBadge, t as mountSiteHeader } from "./header-2ksLEJAy.js";
+import { t as loadContent } from "./content-CTY2fjhh.js";
+import { S as createLobbyApi } from "./invite-link-BB3dmsrm.js";
+import { n as BUILD_SHARE, o as decodeBuild, s as encodeBuild, t as createProfileApi } from "./profile-api-ZQzBmg4I.js";
+import { n as createSupporterBadge, t as mountSiteHeader } from "./header-BZBkqYhV.js";
 // src/heroes/profile-view.ts
 var SLOT_LABELS = {
 	weapon: "Weapon",
